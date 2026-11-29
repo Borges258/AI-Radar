@@ -1,0 +1,1007 @@
+{
+  "date": "2026-11-29",
+  "stats": {
+    "scraped": 170,
+    "deduped": 36,
+    "scored": 36
+  },
+  "summary": "今日雷达聚焦AI安全与本地化实践：警示Hugging Face上含隐形恶意软件的LLM模型已波及数千用户；展示Fleetlayer框架解决多机并行运行AI代理的资源管理痛点；探讨LLM为何在实用计算机科学领域尚未取得突破性进展；并推介开源WebBrain浏览器代理及趣味化AI模型管理工具。",
+  "recommendations": [
+    {
+      "url": "https://fleetlayer.ai/",
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "Hi HN! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs (which Anthropic terms allow.)<p>Running so many different accounts meant that I couldn&#x27;t use claude.ai artifacts anymore, because the browser has to be signed in to the same account in order to access them. It&#x27;s a pain to keep signing in and out of accounts. This also broke the Claude in Chrome extension because that can also only be signed into a single account.<p>Then I needed to manage AI agents that run on my laptop, a VM on my laptop, and multiple VMs on my home server. Claude Code has a messaging feature which is very useful, but agents can&#x27;t see each other when they run on different machines. The Claude in Chrome extension only works for agents running on the same machine, so my remote agents couldn&#x27;t help me with anything in the browser. It&#x27;s really handy when they can access services that I&#x27;m already signed into.<p>I set out to solve all of these problems and I ended up building Fleetlayer. It&#x27;s a control plane and a node binary that you run on all your machines and VMs to connect them all together. It connects to Herdr (and other session managers soon), and it makes it possible for all your AI agents to message each other and access tools and resources on other machines (with permission.)<p>It has a lot more features too: routing webhooks to agents, single sign-on, access rules, approvals, audit logs, remote terminals, remote browser sharing, centralized AI account sign-ins, session summaries, secrets management, and pages and apps (our own self-hosted version of claude.ai artifacts).<p>A few ways to think of it:<p>- The &quot;Nextcloud&quot; of claude.ai features (your own self-hosted artifacts, remote control, browser use, etc.)<p>- The &quot;Arch Linux&quot; of OpenClaw (build your own agentic systems from swappable components and plugins)<p>You can run everything on your laptop to try it out, then easily move any component to a different machine. If you want to build a proper production-grade home server to run many AI agents, Rust builds, and CI runners, I&#x27;ve also open sourced my own setup as a boilerplate IaC example repo. You just need to install Proxmox and then point your AI agent at the guide [1].<p>I&#x27;d be interested to know if anyone else would find Fleetlayer useful. Please let me know if you have any feature requests!<p>[1] <a href=\"https:&#x2F;&#x2F;fleetlayer.ai&#x2F;docs&#x2F;guides&#x2F;server-setup&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;fleetlayer.ai&#x2F;docs&#x2F;guides&#x2F;server-setup&#x2F;</a>",
+      "author": "nathan_f77",
+      "publishedAt": "2026-11-28T08:37:09Z",
+      "engagement": 31,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://fleetlayer.ai/",
+      "titleHash": "ccad54bda7efe37fdbefcc5a4f47fb5835953b4cd21a2be54e80ce8557b42c94",
+      "contentHash": "5605f08b6778ca49a51d56694ab77198e52adede3d1aa0011b094b0d90f80bac",
+      "score": 80,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.8362120715993921,
+        "engagement": 0.5017166594399687
+      },
+      "rank": 1,
+      "reasons": [
+        "多机并行AI代理管理神器"
+      ],
+      "overview": "Fleetlayer是一个用于在多台机器上并行运行大量AI代理（如Claude Code会话）的框架，旨在解决资源耗尽与账号限制等痛点，提升开发效率。"
+    },
+    {
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "homarp",
+      "publishedAt": "2026-11-28T11:57:04Z",
+      "engagement": 275,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+      "titleHash": "c8266984899ca36d9083132ab708a9c3311eb204dbbba0814a95b1ad04122a95",
+      "contentHash": "c8266984899ca36d9083132ab708a9c3311eb204dbbba0814a95b1ad04122a95",
+      "score": 78,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.8634698912896651,
+        "engagement": 0.813636360688406
+      },
+      "rank": 2,
+      "reasons": [
+        "警示模型供应链安全隐患"
+      ],
+      "overview": "Hugging Face上发现大量GGUF格式LLM模型携带隐藏恶意软件，已影响约2400名用户，提醒开发者下载模型时需注意安全风险与来源验证。"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50680919",
+      "title": "Ask HN: Why haven't LLMs made any CS breakthroughs?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "We keep seeing stories about SOTA models making mathematical breakthroughs. However there doesn&#x27;t seem to be the same sort of advancements being made for <i>practical</i> computer science data structures.<p>Perhaps I&#x27;m not noticing it on HN or it&#x27;s just not as glamorous and not making headlines as much.<p>Still I&#x27;ve using Claude and Codex to implement structures based on radix-balanced trees following Immer, a library for persistent immutable collections in C++. Even working with Astra 6.2 on MAX it really doesn&#x27;t appear to suggest any novel sort of arrangements on its own. I&#x27;m curious if there&#x27;s been any practical developments aside from just making better Lean models or making it more efficient to port existing ideas.",
+      "author": "elcritch",
+      "publishedAt": "2026-11-28T19:03:21Z",
+      "engagement": 5,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50680919",
+      "titleHash": "9efc6d99e34e1bf6bb9d4928a082a9c8324a8f3c2e061234e6ec092c0931f14c",
+      "contentHash": "5bf0ada149ab387b37447de5424e95363fa47dcf7f9923d850fcedcab6362fb2",
+      "score": 78,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.9245956468847552,
+        "engagement": 0.25938375012788123
+      },
+      "rank": 3,
+      "reasons": [
+        "引发对AI科研价值的深度思考"
+      ],
+      "overview": "文章探讨LLM虽在数学等领域取得进展，但在实用计算机科学问题上缺乏突破的原因，引发社区对AI实际科研贡献与局限性的深入讨论。"
+    },
+    {
+      "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
+      "title": "What If Every AI Model Was a Pokémon? I Built It.",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Every week, there's a new AI model.  GPT, Claude, Gemini, DeepSeek... and then comes Pro, Flash,...",
+      "author": "Mohamed Ismail",
+      "publishedAt": "2026-11-28T10:30:51Z",
+      "engagement": 36,
+      "tags": [
+        "ai",
+        "showdev",
+        "nextjs",
+        "webdev",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
+      "titleHash": "beb18ba05536173d04cbc682f2552906f634a2a37736c02fa2921946af7e5fc8",
+      "contentHash": "45191aa69766dde7a83146b3e823dc4f3652f2103a641c2f1572ea4e6a2cff9c",
+      "score": 76,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.6,
+        "timeliness": 0.8516072966199999,
+        "engagement": 0.5227339080223317
+      },
+      "rank": 4,
+      "reasons": [
+        "游戏化简化AI模型选择过程"
+      ],
+      "overview": "开发者构建了一个将每个AI模型比作宝可梦的应用，通过捕捉、升级等游戏化机制管理GPT、Claude等模型，让追踪和选择AI模型变得有趣且直观。"
+    },
+    {
+      "url": "https://github.com/webbrain-one/webbrain",
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "webbrain-one",
+      "publishedAt": "2026-11-29T02:52:45Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/webbrain-one/webbrain",
+      "titleHash": "5ff28d487c8b21bfcb78cbd8ad8c208b6bc062d91c67dc0ac533e93f86ad5cbf",
+      "contentHash": "5ff28d487c8b21bfcb78cbd8ad8c208b6bc062d91c67dc0ac533e93f86ad5cbf",
+      "score": 73,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.9969215482256922,
+        "engagement": 0.28169934667141894
+      },
+      "rank": 5,
+      "reasons": [
+        "本地隐私安全的浏览器AI代理"
+      ],
+      "overview": "WebBrain是一款开源浏览器代理，支持本地运行Ollama和llama.cpp等大语言模型，让用户能在保护隐私的前提下使用AI进行网页自动化操作。"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "RiccardoSottini",
+      "publishedAt": "2026-11-28T14:09:39Z",
+      "engagement": 109,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/RiccardoSottini/AffrescoUI",
+      "titleHash": "d27fb09fe3233a5c71f2f22462a84aca3503ebcf1874ad7a5de2f8175eae955f",
+      "contentHash": "d27fb09fe3233a5c71f2f22462a84aca3503ebcf1874ad7a5de2f8175eae955f",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8820353414514296,
+        "engagement": 0.680464228386075
+      }
+    },
+    {
+      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "title": "AI Isn't That Dangerous",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "pretext",
+      "publishedAt": "2026-11-28T14:42:41Z",
+      "engagement": 59,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "titleHash": "1f434952f63fba4cbee2b2c1f77f4ecc888b8832173e9c6f04e0f20d43e075e1",
+      "contentHash": "1f434952f63fba4cbee2b2c1f77f4ecc888b8832173e9c6f04e0f20d43e075e1",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8867227362944996,
+        "engagement": 0.5927170834612145
+      }
+    },
+    {
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "haunter",
+      "publishedAt": "2026-11-28T20:10:36Z",
+      "engagement": 57,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ",
+      "titleHash": "28fd0d550b13c2e1bf87ac4f10fb4805716e179719c2f3ff4f049078e05fe257",
+      "contentHash": "28fd0d550b13c2e1bf87ac4f10fb4805716e179719c2f3ff4f049078e05fe257",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9346263447420878,
+        "engagement": 0.5878093311876458
+      }
+    },
+    {
+      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "title": "If AI takes every job who will buy things?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "coryalthoff",
+      "publishedAt": "2026-11-28T16:09:11Z",
+      "engagement": 54,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "titleHash": "b9a58959f000986317735c3c284f0cc80b843c15815db43ec53fddeae3dfd00e",
+      "contentHash": "b9a58959f000986317735c3c284f0cc80b843c15815db43ec53fddeae3dfd00e",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8991153506674245,
+        "engagement": 0.5801208964980813
+      }
+    },
+    {
+      "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "abijahkaj",
+      "publishedAt": "2026-11-28T14:06:19Z",
+      "engagement": 47,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://koppar.ai/blog/lte-modem-bring-up",
+      "titleHash": "1601d03f1f667cb74f70ef72c3db2a42d53387a593926308aadcda6e7656513b",
+      "contentHash": "1601d03f1f667cb74f70ef72c3db2a42d53387a593926308aadcda6e7656513b",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8815637235153261,
+        "engagement": 0.5604137457918624
+      }
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "title": "AI labs sitting on 'bombshell' revelations, experts warn",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tempestn",
+      "publishedAt": "2026-11-28T06:43:19Z",
+      "engagement": 37,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "titleHash": "5b57ca1837cf94bda878c6e4689daf253544bbc0f7ccedc0350662be5050542a",
+      "contentHash": "5b57ca1837cf94bda878c6e4689daf253544bbc0f7ccedc0350662be5050542a",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8210775910252267,
+        "engagement": 0.5265945322056034
+      }
+    },
+    {
+      "url": "https://fleetlayer.ai/",
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "Hi HN! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs (which Anthropic terms allow.)<p>Running so many different accounts meant that I couldn&#x27;t use claude.ai artifacts anymore, because the browser has to be signed in to the same account in order to access them. It&#x27;s a pain to keep signing in and out of accounts. This also broke the Claude in Chrome extension because that can also only be signed into a single account.<p>Then I needed to manage AI agents that run on my laptop, a VM on my laptop, and multiple VMs on my home server. Claude Code has a messaging feature which is very useful, but agents can&#x27;t see each other when they run on different machines. The Claude in Chrome extension only works for agents running on the same machine, so my remote agents couldn&#x27;t help me with anything in the browser. It&#x27;s really handy when they can access services that I&#x27;m already signed into.<p>I set out to solve all of these problems and I ended up building Fleetlayer. It&#x27;s a control plane and a node binary that you run on all your machines and VMs to connect them all together. It connects to Herdr (and other session managers soon), and it makes it possible for all your AI agents to message each other and access tools and resources on other machines (with permission.)<p>It has a lot more features too: routing webhooks to agents, single sign-on, access rules, approvals, audit logs, remote terminals, remote browser sharing, centralized AI account sign-ins, session summaries, secrets management, and pages and apps (our own self-hosted version of claude.ai artifacts).<p>A few ways to think of it:<p>- The &quot;Nextcloud&quot; of claude.ai features (your own self-hosted artifacts, remote control, browser use, etc.)<p>- The &quot;Arch Linux&quot; of OpenClaw (build your own agentic systems from swappable components and plugins)<p>You can run everything on your laptop to try it out, then easily move any component to a different machine. If you want to build a proper production-grade home server to run many AI agents, Rust builds, and CI runners, I&#x27;ve also open sourced my own setup as a boilerplate IaC example repo. You just need to install Proxmox and then point your AI agent at the guide [1].<p>I&#x27;d be interested to know if anyone else would find Fleetlayer useful. Please let me know if you have any feature requests!<p>[1] <a href=\"https:&#x2F;&#x2F;fleetlayer.ai&#x2F;docs&#x2F;guides&#x2F;server-setup&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;fleetlayer.ai&#x2F;docs&#x2F;guides&#x2F;server-setup&#x2F;</a>",
+      "author": "nathan_f77",
+      "publishedAt": "2026-11-28T08:37:09Z",
+      "engagement": 31,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://fleetlayer.ai/",
+      "titleHash": "ccad54bda7efe37fdbefcc5a4f47fb5835953b4cd21a2be54e80ce8557b42c94",
+      "contentHash": "5605f08b6778ca49a51d56694ab77198e52adede3d1aa0011b094b0d90f80bac",
+      "score": 80,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.8362120715993921,
+        "engagement": 0.5017166594399687
+      }
+    },
+    {
+      "url": "https://github.com/earendil-works/pi/pull/12614",
+      "title": "Google adding official Google AI plan support to Pi coding agent",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mtford",
+      "publishedAt": "2026-11-28T05:42:49Z",
+      "engagement": 30,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/earendil-works/pi/pull/12614",
+      "titleHash": "6bc2170ccf2a72264fe4c1036fcf8e66248f2901af8f532c137e29f5a9a72b33",
+      "contentHash": "6bc2170ccf2a72264fe4c1036fcf8e66248f2901af8f532c137e29f5a9a72b33",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8131457301749642,
+        "engagement": 0.49712056461142423
+      }
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+      "title": "GTA 6: The AI race to clone the biggest video game for PC",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rwmj",
+      "publishedAt": "2026-11-28T09:59:57Z",
+      "engagement": 20,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+      "titleHash": "92b3b18e2d4ba2dd5a4281ba21c47cb848283fbd126239d8669b8447fcee2fde",
+      "contentHash": "92b3b18e2d4ba2dd5a4281ba21c47cb848283fbd126239d8669b8447fcee2fde",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8473955408616509,
+        "engagement": 0.44073976491130645
+      }
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "simonw",
+      "publishedAt": "2026-11-28T17:46:08Z",
+      "engagement": 10,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "titleHash": "3de644682966a22efa25ccf1d6a32a219e63a636f85a2badca0eb3b78f8ed7c9",
+      "contentHash": "3de644682966a22efa25ccf1d6a32a219e63a636f85a2badca0eb3b78f8ed7c9",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9132110684514111,
+        "engagement": 0.34713089505274164
+      }
+    },
+    {
+      "url": "https://ivankahl.com/blog/what-it-takes-to-let-ai-agents-work-while-you-walk-away/",
+      "title": "What It Takes to Let AI Agents Work While You Walk Away",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ivankahl",
+      "publishedAt": "2026-11-28T04:32:38Z",
+      "engagement": 9,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://ivankahl.com/blog/what-it-takes-to-let-ai-agents-work-while-you-walk-away",
+      "titleHash": "435b19104a7be66c8c7066599f9144b683130b2eb8560442e6421f3eed776f83",
+      "contentHash": "435b19104a7be66c8c7066599f9144b683130b2eb8560442e6421f3eed776f83",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8040402868025771,
+        "engagement": 0.3333333333333333
+      }
+    },
+    {
+      "url": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
+      "title": "LA schools block Google's AI features, consider dropping tech giant's products",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Teever",
+      "publishedAt": "2026-11-28T14:56:01Z",
+      "engagement": 9,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
+      "titleHash": "7a36376096804fbbe74e434cb5682dcd18b66240fece64927ef9e6e13d30a006",
+      "contentHash": "7a36376096804fbbe74e434cb5682dcd18b66240fece64927ef9e6e13d30a006",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8886217711255193,
+        "engagement": 0.3333333333333333
+      }
+    },
+    {
+      "url": "https://www.chosun.com/english/industry-en/2026/11/26/6TSYNQAYTJGF7ATXYVJQIV2IHU/",
+      "title": "Tencent's AI Drug Outperforms Wegovy at 1/10th Dosage in Animal Tests (Mice)",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "inglor_cz",
+      "publishedAt": "2026-11-28T08:53:29Z",
+      "engagement": 9,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.chosun.com/english/industry-en/2026/11/26/6TSYNQAYTJGF7ATXYVJQIV2IHU",
+      "titleHash": "9fd9b46cf03d173d42aec9cfe76db13aa9bf2938ea0c71bb9f5f14316f7dce3c",
+      "contentHash": "9fd9b46cf03d173d42aec9cfe76db13aa9bf2938ea0c71bb9f5f14316f7dce3c",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8384064027751036,
+        "engagement": 0.3333333333333333
+      }
+    },
+    {
+      "url": "https://pluralistic.net/2026/11/27/taylor-made/",
+      "title": "Cory Doctorow: Taylorism and AI's shared sales-pitch",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "catab",
+      "publishedAt": "2026-11-28T06:57:51Z",
+      "engagement": 9,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://pluralistic.net/2026/11/27/taylor-made",
+      "titleHash": "0215308bdb6792373b05cd7e8e4023c1d1d8ef99dce2b22599530cba7413bee5",
+      "contentHash": "0215308bdb6792373b05cd7e8e4023c1d1d8ef99dce2b22599530cba7413bee5",
+      "score": 58,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8229944828660102,
+        "engagement": 0.3333333333333333
+      }
+    },
+    {
+      "url": "https://www.abc.net.au/news/2026-11-28/ai-microdramas-disrupt-china-entertainment-industry/107421952",
+      "title": "AI micro dramas turn China's entertainment industry on its head",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ahonhn",
+      "publishedAt": "2026-11-28T04:01:59Z",
+      "engagement": 8,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.abc.net.au/news/2026-11-28/ai-microdramas-disrupt-china-entertainment-industry/107421952",
+      "titleHash": "352e4664394737ffedcd766d9e7638a8a776e0502ada3b63a6e93cbc3dbbf9e9",
+      "contentHash": "352e4664394737ffedcd766d9e7638a8a776e0502ada3b63a6e93cbc3dbbf9e9",
+      "score": 58,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8000958722668656,
+        "engagement": 0.318080836479775
+      }
+    },
+    {
+      "url": "https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features",
+      "title": "Los Angeles schools block Google's AI features, consider dropping products",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "geox",
+      "publishedAt": "2026-11-28T21:24:12Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features",
+      "titleHash": "56523a1eaabd475952a48665df39b8b95e91691c165dd9331155818009e867a3",
+      "contentHash": "56523a1eaabd475952a48665df39b8b95e91691c165dd9331155818009e867a3",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9457289372444196,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://x.com/i/trending/2126384772712648849",
+      "title": "The NYT's new AI columnist was paid by an Anthropic investor",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "analyst74",
+      "publishedAt": "2026-11-28T20:42:10Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://x.com/i/trending/2126384772712648849",
+      "titleHash": "831114291ae2ee562cc825210cf06420b51ecf22cb8d12bd0e3777c7c38bdce0",
+      "contentHash": "831114291ae2ee562cc825210cf06420b51ecf22cb8d12bd0e3777c7c38bdce0",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9393721347686343,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2",
+      "title": "China Has Matched Anthropic in Cybersecurity, Resetting AI Race",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "yogthos",
+      "publishedAt": "2026-11-28T18:35:21Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2",
+      "titleHash": "202660bc1ecbbbbe9c6d2d8252cd01dee3c7b399d3a86df8164712103dc1ecc1",
+      "contentHash": "202660bc1ecbbbbe9c6d2d8252cd01dee3c7b399d3a86df8164712103dc1ecc1",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9204511063164499,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://github.com/posix4e/growing-verified-systems",
+      "title": "Started writing book on how ai changes development.formals, docs, tests",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "alexnewman",
+      "publishedAt": "2026-11-28T15:48:05Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/posix4e/growing-verified-systems",
+      "titleHash": "25177974eca1034e20a32f97ae2d51df335630873bbaa78defa7a14c3451e477",
+      "contentHash": "25177974eca1034e20a32f97ae2d51df335630873bbaa78defa7a14c3451e477",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8960765306565986,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "homarp",
+      "publishedAt": "2026-11-28T11:57:04Z",
+      "engagement": 275,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+      "titleHash": "c8266984899ca36d9083132ab708a9c3311eb204dbbba0814a95b1ad04122a95",
+      "contentHash": "c8266984899ca36d9083132ab708a9c3311eb204dbbba0814a95b1ad04122a95",
+      "score": 78,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.8634698912896651,
+        "engagement": 0.813636360688406
+      }
+    },
+    {
+      "url": "https://twitter.com/superalesha/status/2125682626056839259",
+      "title": "54% faster LLM token generation by removing the Linux OS and llama.cpp",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ivewonyoung",
+      "publishedAt": "2026-11-28T05:30:51Z",
+      "engagement": 16,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://twitter.com/superalesha/status/2125682626056839259",
+      "titleHash": "6af46876552dd8a42a87da69cb2e609351d2a8879e39d8fa088d836efcd30bf4",
+      "contentHash": "6af46876552dd8a42a87da69cb2e609351d2a8879e39d8fa088d836efcd30bf4",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8115859369518508,
+        "engagement": 0.41014964045942465
+      }
+    },
+    {
+      "url": "https://wikivectors.com/",
+      "title": "Show HN: WikiVectors – makes any LLM smarter",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "I have a number of projects that I needed to streamline cost, without giving up anything.  It turned out that was only one of the benefits.",
+      "author": "bidwellm",
+      "publishedAt": "2026-11-28T05:06:05Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://wikivectors.com/",
+      "titleHash": "38f4538c2b880362d21a9ab41711ff6c566d936612b2011f9c89ef57154615da",
+      "contentHash": "571ff11d5f9114b63db8d555d439f63ce142891d44073ef5feab3ba97b847e04",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.8083672320170348,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://github.com/webbrain-one/webbrain",
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "webbrain-one",
+      "publishedAt": "2026-11-29T02:52:45Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/webbrain-one/webbrain",
+      "titleHash": "5ff28d487c8b21bfcb78cbd8ad8c208b6bc062d91c67dc0ac533e93f86ad5cbf",
+      "contentHash": "5ff28d487c8b21bfcb78cbd8ad8c208b6bc062d91c67dc0ac533e93f86ad5cbf",
+      "score": 73,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.9969215482256922,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50680919",
+      "title": "Ask HN: Why haven't LLMs made any CS breakthroughs?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "We keep seeing stories about SOTA models making mathematical breakthroughs. However there doesn&#x27;t seem to be the same sort of advancements being made for <i>practical</i> computer science data structures.<p>Perhaps I&#x27;m not noticing it on HN or it&#x27;s just not as glamorous and not making headlines as much.<p>Still I&#x27;ve using Claude and Codex to implement structures based on radix-balanced trees following Immer, a library for persistent immutable collections in C++. Even working with Astra 6.2 on MAX it really doesn&#x27;t appear to suggest any novel sort of arrangements on its own. I&#x27;m curious if there&#x27;s been any practical developments aside from just making better Lean models or making it more efficient to port existing ideas.",
+      "author": "elcritch",
+      "publishedAt": "2026-11-28T19:03:21Z",
+      "engagement": 5,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50680919",
+      "titleHash": "9efc6d99e34e1bf6bb9d4928a082a9c8324a8f3c2e061234e6ec092c0931f14c",
+      "contentHash": "5bf0ada149ab387b37447de5424e95363fa47dcf7f9923d850fcedcab6362fb2",
+      "score": 78,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.9245956468847552,
+        "engagement": 0.25938375012788123
+      }
+    },
+    {
+      "url": "https://github.com/Ri4dH/ramgod",
+      "title": "Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ri4dh",
+      "publishedAt": "2026-11-28T16:02:11Z",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/Ri4dH/ramgod",
+      "titleHash": "7a0d3473c3cad1f8ba3005af6a063b50539492d4dc49352f0e5dde1837ce1f19",
+      "contentHash": "7a0d3473c3cad1f8ba3005af6a063b50539492d4dc49352f0e5dde1837ce1f19",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8981060691205041,
+        "engagement": 0.23299000144533963
+      }
+    },
+    {
+      "url": "https://www-cs-faculty.stanford.edu/%7Eknuth/moratorium.html",
+      "title": "Knuth pauses bug bounty because of too many LLM submissions",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gwern",
+      "publishedAt": "2026-11-28T22:58:04Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www-cs-faculty.stanford.edu/%7Eknuth/moratorium.html",
+      "titleHash": "b2493c93d9dd2f0b878cdb3b6c255ade784f4e15754e3116f685d95726d30c82",
+      "contentHash": "b2493c93d9dd2f0b878cdb3b6c255ade784f4e15754e3116f685d95726d30c82",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9600803370726447,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://enduser.fun/",
+      "title": "Show HN: A daily game where four LLMs try to predict your answer",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "retrolover83",
+      "publishedAt": "2026-11-28T22:13:41Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://enduser.fun/",
+      "titleHash": "0cb4df96358487714c8631cd52c3285d62d08338e6cd13d25615eff1f74cc283",
+      "contentHash": "0cb4df96358487714c8631cd52c3285d62d08338e6cd13d25615eff1f74cc283",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9532675668086046,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon",
+      "title": "LLM.asm: Ring -1 Kernel Surgeon",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "porridgeraisin",
+      "publishedAt": "2026-11-28T19:30:22Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon",
+      "titleHash": "3fa69d9d5777d8899f27dbb194672a0f2611a29a45b018711a527aac128141bb",
+      "contentHash": "3fa69d9d5777d8899f27dbb194672a0f2611a29a45b018711a527aac128141bb",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.928612324375724,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "title": "Knuth: Moratorium on Bug Reports",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "reverendpaco",
+      "publishedAt": "2026-11-28T15:55:08.846-06:00",
+      "engagement": 32,
+      "tags": [
+        "ai",
+        "art",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "titleHash": "558291f8ac3c1af3ea1e2312eac1838129c647c02218dbde4fd234da3397ffa4",
+      "contentHash": "558291f8ac3c1af3ea1e2312eac1838129c647c02218dbde4fd234da3397ffa4",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.8,
+        "timeliness": 0.950436666655332,
+        "engagement": 0.5061713132926292
+      }
+    },
+    {
+      "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
+      "title": "Native regions: a borrow-checked sublanguage inside Clojure",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "Yogthos",
+      "publishedAt": "2026-11-28T14:50:35.186-06:00",
+      "engagement": 6,
+      "tags": [
+        "clojure",
+        "programming",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://yogthos.net/posts/2026-11-28-native-regions.html",
+      "titleHash": "1767929093a8094ffe02913caacc588fe100da370f1e3114ad02fd80dec2ce4d",
+      "contentHash": "1767929093a8094ffe02913caacc588fe100da370f1e3114ad02fd80dec2ce4d",
+      "score": 55,
+      "breakdown": {
+        "relevance": 0.3,
+        "authority": 0.8,
+        "timeliness": 0.9406420444482579,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://nexy.blog/2026/11/13/which-bio/",
+      "title": "Rotating bios in Matrix",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "gavinmorrow",
+      "publishedAt": "2026-11-28T12:53:02.192-06:00",
+      "engagement": 8,
+      "tags": [
+        "programming",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://nexy.blog/2026/11/13/which-bio",
+      "titleHash": "3a968b2bb4e4c5d89d075c71052ddf46884079559a5b916e0ad03c5170ea77a3",
+      "contentHash": "3a968b2bb4e4c5d89d075c71052ddf46884079559a5b916e0ad03c5170ea77a3",
+      "score": 55,
+      "breakdown": {
+        "relevance": 0.3,
+        "authority": 0.8,
+        "timeliness": 0.9230668881851064,
+        "engagement": 0.318080836479775
+      }
+    },
+    {
+      "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
+      "title": "What If Every AI Model Was a Pokémon? I Built It.",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Every week, there's a new AI model.  GPT, Claude, Gemini, DeepSeek... and then comes Pro, Flash,...",
+      "author": "Mohamed Ismail",
+      "publishedAt": "2026-11-28T10:30:51Z",
+      "engagement": 36,
+      "tags": [
+        "ai",
+        "showdev",
+        "nextjs",
+        "webdev",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
+      "titleHash": "beb18ba05536173d04cbc682f2552906f634a2a37736c02fa2921946af7e5fc8",
+      "contentHash": "45191aa69766dde7a83146b3e823dc4f3652f2103a641c2f1572ea4e6a2cff9c",
+      "score": 76,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.6,
+        "timeliness": 0.8516072966199999,
+        "engagement": 0.5227339080223317
+      }
+    },
+    {
+      "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857",
+      "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Why we don't code by majority vote, opening our 375-ticket empirical ledger (including what broke), Barry Boehm's $1 : $500 : $25,000 token defect curve, the 4-Layer Verification Stack that lets you ship languages you despise, and how four Dart scars caught a live bug in a Python flight recorder.",
+      "author": "Randal L. Schwartz",
+      "publishedAt": "2026-11-27T16:31:24Z",
+      "engagement": 43,
+      "tags": [
+        "ai",
+        "programming",
+        "architecture",
+        "softwareengineering",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857",
+      "titleHash": "963cd8b187eeff1ac95975468fe2d955f7f6cc6b267389b2ed8c2754134d186b",
+      "contentHash": "febebd10f16acef0b93aa94d52e871a728ccd28d4458afff884a072ea35ab1a4",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.6,
+        "timeliness": 0.7161767212382752,
+        "engagement": 0.5478175588287292
+      }
+    },
+    {
+      "url": "https://dev.to/startupcafe/how-one-blind-reply-on-x-took-me-to-deepminds-london-hq-twice-31ff",
+      "title": "How One Blind Reply on X Took Me to DeepMind's London HQ Twice",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Why I Stopped Overthinking Replies (and Deployments)   For the first time, I'm not writing...",
+      "author": "Ananya Soni",
+      "publishedAt": "2026-11-24T07:16:26Z",
+      "engagement": 62,
+      "tags": [
+        "ai",
+        "career",
+        "discuss",
+        "startup",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/startupcafe/how-one-blind-reply-on-x-took-me-to-deepminds-london-hq-twice-31ff",
+      "titleHash": "c040f17674216ff23a2230f6704f4bcd9ff4ded7f62ef67295a768007aeccb2f",
+      "contentHash": "259f43d4c78400fc8bf097140c90fc4c2b282e2513300edba81eba1473385172",
+      "score": 49,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.6,
+        "timeliness": 0.32758087234939876,
+        "engagement": 0.5997801831511939
+      }
+    },
+    {
+      "url": "https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54",
+      "title": "Your MCP tool is an API for an unreliable caller",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Five named tools with typed inputs and stable error codes beat one ledger_admin tool hiding twelve actions.",
+      "author": "Shubham",
+      "publishedAt": "2026-11-28T16:47:07Z",
+      "engagement": 14,
+      "tags": [
+        "ai",
+        "mcp",
+        "agents",
+        "llm",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54",
+      "titleHash": "250fd8d0325fa0de623d927ffbf469407b631ed7ab657e193e7841eb203e40d6",
+      "contentHash": "dedfe10c35213f7cd8d278e085aa5d142481b4f8c9e3d5e4b660208a5062ea23",
+      "score": 69,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.6,
+        "timeliness": 0.9046044395696533,
+        "engagement": 0.3920304196852271
+      }
+    },
+    {
+      "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+      "title": "ai-sage/GigaChat4-708B-A41B",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "text-generation · 146 likes · 644 downloads",
+      "engagement": 146,
+      "tags": [
+        "model",
+        "text-generation"
+      ],
+      "normalizedUrl": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+      "titleHash": "d2d84c5304f5883232d380217fc4f79c28ec27d52beb59937fbd724dac7949a2",
+      "contentHash": "532ef1478add49b8c49130443abec717d215897d1fbb2b397259d0c3dc9ac514",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.7224391115827253
+      }
+    }
+  ]
+}
