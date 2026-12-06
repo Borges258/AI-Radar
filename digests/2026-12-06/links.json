@@ -1,0 +1,991 @@
+{
+  "date": "2026-12-06",
+  "stats": {
+    "scraped": 170,
+    "deduped": 36,
+    "scored": 36
+  },
+  "summary": "今日资讯聚焦AI前沿：D20 Bench创新LLM游戏大师测试，Ibex为Polars带来高性能C++引擎。安全方面，巴西起诉YouTube虚假AI医生，AI代理低成本大规模画像引发隐私担忧。技术层面，Plato's Key探索LLM表征共享机制。涵盖性能优化、合规风险及模型创新，值得开发者与从业者关注。",
+  "recommendations": [
+    {
+      "url": "https://d20bench.com",
+      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "johnpolacek",
+      "publishedAt": "2026-12-05T21:38:56Z",
+      "engagement": 25,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://d20bench.com/",
+      "titleHash": "1a3c3af9d18dc4e78098123a50f7e17a8c5ca603ec22b7e340464f5e9ae64a67",
+      "contentHash": "1a3c3af9d18dc4e78098123a50f7e17a8c5ca603ec22b7e340464f5e9ae64a67",
+      "score": 69,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9457315042320339,
+        "engagement": 0.4716577826569393
+      },
+      "rank": 1,
+      "reasons": [
+        "创新评估维度，助力AI游戏应用开发"
+      ],
+      "overview": "D20 Bench是一款针对LLM作为5E游戏大师的代码评分基准，通过自动化测试评估模型在角色扮演和规则遵循上的能力，为开发沉浸式AI游戏助手提供量化参考。"
+    },
+    {
+      "url": "https://ibexlang.org/polars.html",
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF&#x27;s. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame:<p><pre><code>    from ibex_polars import IbexEngine\n\n    df = query.collect(engine=IbexEngine())  # df: pl.DataFrame\n</code></pre>\nThe results below are against Polars 2.2 streaming:<p>- h2o groupby: 2.2x faster on 1 core, 1.6x on 8<p>- PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores)<p>- h2o joins: 27% faster on 1 core, 13% slower on 8<p>Of 3,519 queries from Polars&#x27; test suite, 2,320 match Polars exactly. The remaining 1,199 are rejected. Ibex doesn&#x27;t support columns containing lists and supports a smaller number of int types, forcing most of the refusals. In practice, this shouldn&#x27;t matter too much. Unsupported plans raise NotImplementedError before query execution so you don&#x27;t waste time with late runtime errors. For a quick start:<p><pre><code>    try:\n\n        df = query.collect(engine=IbexEngine())\n\n    except NotImplementedError:\n\n        df = query.collect(engine=&quot;streaming&quot;)\n</code></pre>\nCaveats: experimental, single person, LLM&#x27;s, and pinned to exactly Polars 2.2.0 because it uses Polars&#x27; internal plan format. Wheels for Linux, Windows and macOS:<p><pre><code>    pip install ibex-polars --find-links https:&#x2F;&#x2F;github.com&#x2F;bobjansen&#x2F;Ibex&#x2F;releases&#x2F;expanded_assets&#x2F;v0.6.0\n</code></pre>\nThe Ibex DSL itself is a statically typed DataFrame language (without loops) written in C++, with a REPL and C++23 code generation. I think Ibex itself is amazing but the Polars engine is the quickets way to try it on your existing projects.",
+      "author": "Bootvis",
+      "publishedAt": "2026-12-05T18:37:56Z",
+      "engagement": 24,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://ibexlang.org/polars.html",
+      "titleHash": "1a843038240ee0a6d8d0f251e04f7bc916a3328e963a99d4e0e530494919afe4",
+      "contentHash": "edc3deb5296407b544d86e5b19cfc75f0507829d10671c755e0fe8165ca21b81",
+      "score": 69,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.9186609500079874,
+        "engagement": 0.46598000289067926
+      },
+      "rank": 2,
+      "reasons": [
+        "显著提升Polars数据处理性能"
+      ],
+      "overview": "Ibex是Polars的替代C++执行引擎，采用类似cuDF的架构，允许用户在保留Polars惰性管道API的同时，通过collect()调用IbexEngine()获得更高的数据处理性能与扩展性。"
+    },
+    {
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gnabgib",
+      "publishedAt": "2026-12-05T21:20:56Z",
+      "engagement": 169,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+      "titleHash": "5a95bf364346584bdf14e480d0f87f5aea7fa9fb7a75f6a17fdbdf77ae682077",
+      "contentHash": "5a95bf364346584bdf14e480d0f87f5aea7fa9fb7a75f6a17fdbdf77ae682077",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9430040650140299,
+        "engagement": 0.7434829737927581
+      },
+      "rank": 3,
+      "reasons": [
+        "AI医疗合规重要风向标"
+      ],
+      "overview": "巴西政府向谷歌发出账单，追究其平台上虚假AI医生内容的责任，这一举措标志着监管机构开始对生成式AI在医疗领域的误导性应用采取法律行动，强调平台合规义务。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02638",
+      "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "datascientist",
+      "publishedAt": "2026-12-05T17:34:14Z",
+      "engagement": 12,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://arxiv.org/abs/2612.02638",
+      "titleHash": "7f5fe16fef8039acab5119b410938399c0d3c1fe5696e3787576d993995fc194",
+      "contentHash": "7f5fe16fef8039acab5119b410938399c0d3c1fe5696e3787576d993995fc194",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9093194034977551,
+        "engagement": 0.3713144507689456
+      },
+      "rank": 4,
+      "reasons": [
+        "揭示AI代理隐私威胁新路径"
+      ],
+      "overview": "研究揭示AI代理能够以18倍更低成本进行大规模个人身份信息匹配与画像，展示了自动化网络爬虫与身份聚合工具在隐私保护领域的巨大威胁，凸显数据脱敏的紧迫性。"
+    },
+    {
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tomrod",
+      "publishedAt": "2026-12-06T02:30:00Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "titleHash": "2213e236dfce3cda21099ed261f950c51764d7e97a21ae9101e3bb1258b4dc71",
+      "contentHash": "2213e236dfce3cda21099ed261f950c51764d7e97a21ae9101e3bb1258b4dc71",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9909465203776601,
+        "engagement": 0.28169934667141894
+      },
+      "rank": 5,
+      "reasons": [
+        "探索LLM间表征共享新机制"
+      ],
+      "overview": "Plato's Key提出一种通过密钥旋转和全局缩放的技术，使大型语言模型能够利用其他模型的内部表征，探索模型间知识共享与协作的新范式，可能提升多模态或异构LLM系统的效率。"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gnabgib",
+      "publishedAt": "2026-12-05T21:20:56Z",
+      "engagement": 169,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+      "titleHash": "5a95bf364346584bdf14e480d0f87f5aea7fa9fb7a75f6a17fdbdf77ae682077",
+      "contentHash": "5a95bf364346584bdf14e480d0f87f5aea7fa9fb7a75f6a17fdbdf77ae682077",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9430040650140299,
+        "engagement": 0.7434829737927581
+      }
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rbanffy",
+      "publishedAt": "2026-12-05T14:23:49Z",
+      "engagement": 124,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "titleHash": "319be6a3f9a67be60ecdff89302bb94afedced451419f47a774d06223997e3c1",
+      "contentHash": "319be6a3f9a67be60ecdff89302bb94afedced451419f47a774d06223997e3c1",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8819575424925628,
+        "engagement": 0.6989700043360187
+      }
+    },
+    {
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ClearwayLaw",
+      "publishedAt": "2026-12-05T15:34:07Z",
+      "engagement": 78,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+      "titleHash": "d1d88ad9c10ffb44ab6d1fe41a7b44fce54d0df470475366f13bde728623761c",
+      "contentHash": "d1d88ad9c10ffb44ab6d1fe41a7b44fce54d0df470475366f13bde728623761c",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8919620651726478,
+        "engagement": 0.6325423637634805
+      }
+    },
+    {
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "sdko",
+      "publishedAt": "2026-12-05T17:04:27Z",
+      "engagement": 56,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa",
+      "titleHash": "835ac4907047bd8f66d697dc7acb60a883868466ff800557883ca503b44b25ae",
+      "contentHash": "835ac4907047bd8f66d697dc7acb60a883868466ff800557883ca503b44b25ae",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9049843526697122,
+        "engagement": 0.5852916185574971
+      }
+    },
+    {
+      "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+      "title": "AI data centers are paying up to 20x more than homebuilders for land",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gwu78",
+      "publishedAt": "2026-12-05T15:23:40Z",
+      "engagement": 30,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+      "titleHash": "529d41c3dc9d2721505a42a3d476535975b1b8219b191769177bb897e71b6aa8",
+      "contentHash": "529d41c3dc9d2721505a42a3d476535975b1b8219b191769177bb897e71b6aa8",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8904677563970298,
+        "engagement": 0.49712056461142423
+      }
+    },
+    {
+      "url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
+      "title": "AI is to academic research what the tractor was to farming",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "chmaynard",
+      "publishedAt": "2026-12-05T19:11:37Z",
+      "engagement": 18,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win",
+      "titleHash": "c94e4b85c955cfb0d7ced46a6959b12f44cbedeb38efee45a94bab9ff23ae3f0",
+      "contentHash": "c94e4b85c955cfb0d7ced46a6959b12f44cbedeb38efee45a94bab9ff23ae3f0",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9236393106327252,
+        "engagement": 0.4262512003176096
+      }
+    },
+    {
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "title": "Collection of AI-checked math and CS formalizations in Lean 4",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gmays",
+      "publishedAt": "2026-12-05T18:38:28Z",
+      "engagement": 15,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/google-deepmind/formal-papers",
+      "titleHash": "ac10e0963341ca2254515d6c8c040452e6a471712d35c202e67080a9ef568a40",
+      "contentHash": "ac10e0963341ca2254515d6c8c040452e6a471712d35c202e67080a9ef568a40",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9187395690689896,
+        "engagement": 0.4013733275519749
+      }
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+      "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gwu78",
+      "publishedAt": "2026-12-05T04:02:45Z",
+      "engagement": 12,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+      "titleHash": "eb38e4a052af893c53dae8f5f347e8ab5f6928d91ab1073a7c5f8c4f5b25ad7f",
+      "contentHash": "eb38e4a052af893c53dae8f5f347e8ab5f6928d91ab1073a7c5f8c4f5b25ad7f",
+      "score": 58,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.7983070622014505,
+        "engagement": 0.3713144507689456
+      }
+    },
+    {
+      "url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/",
+      "title": "DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "317070",
+      "publishedAt": "2026-12-05T22:28:08Z",
+      "engagement": 12,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers",
+      "titleHash": "a098dfe67f5b9a5281b77f0c2314fa4d1dfb4961f06a0c016bac54addf36b01c",
+      "contentHash": "a098dfe67f5b9a5281b77f0c2314fa4d1dfb4961f06a0c016bac54addf36b01c",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9532268211379765,
+        "engagement": 0.3713144507689456
+      }
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02638",
+      "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "datascientist",
+      "publishedAt": "2026-12-05T17:34:14Z",
+      "engagement": 12,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://arxiv.org/abs/2612.02638",
+      "titleHash": "7f5fe16fef8039acab5119b410938399c0d3c1fe5696e3787576d993995fc194",
+      "contentHash": "7f5fe16fef8039acab5119b410938399c0d3c1fe5696e3787576d993995fc194",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9093194034977551,
+        "engagement": 0.3713144507689456
+      }
+    },
+    {
+      "url": "https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom",
+      "title": "OpenAI growth stalls, reigniting fears about the AI boom",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gwu78",
+      "publishedAt": "2026-12-05T04:22:13Z",
+      "engagement": 11,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom",
+      "titleHash": "d3f95e08f1b01612bc9483e0fb1cee6514f0ed093213e21ee538d1a920a44be2",
+      "contentHash": "d3f95e08f1b01612bc9483e0fb1cee6514f0ed093213e21ee538d1a920a44be2",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8008044253620884,
+        "engagement": 0.35972708201587494
+      }
+    },
+    {
+      "url": "https://onemileatatime.com/news/air-france-crew-told-secretly-track-passengers-didnt-eat-drink/",
+      "title": "Air France Crew Told to Track Passengers Who Didn't Eat or Drink",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "malshe",
+      "publishedAt": "2026-12-06T01:23:33Z",
+      "engagement": 10,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://onemileatatime.com/news/air-france-crew-told-secretly-track-passengers-didnt-eat-drink",
+      "titleHash": "cb14e201955d9be35aac6ff917cb13bc8e5102b5b1899e6badd3a7df46f38ba9",
+      "contentHash": "cb14e201955d9be35aac6ff917cb13bc8e5102b5b1899e6badd3a7df46f38ba9",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9804372210891227,
+        "engagement": 0.34713089505274164
+      }
+    },
+    {
+      "url": "https://www.ibtimes.sg/5-year-old-cant-sleep-microsofts-ai-data-center-runs-24-7-families-sue-over-noise-vibrations-97039",
+      "title": "5-Yr-Old Can't Sleep as Microsoft's AI Data Center Runs 24/7: Microsoft Lawsuit",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Skywalker19",
+      "publishedAt": "2026-12-05T08:54:27Z",
+      "engagement": 8,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.ibtimes.sg/5-year-old-cant-sleep-microsofts-ai-data-center-runs-24-7-families-sue-over-noise-vibrations-97039",
+      "titleHash": "7899ac5452a24f56eef5eeaef3a2deba72e3910f582faaab73d0edbc65294071",
+      "contentHash": "7899ac5452a24f56eef5eeaef3a2deba72e3910f582faaab73d0edbc65294071",
+      "score": 58,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8365587850099521,
+        "engagement": 0.318080836479775
+      }
+    },
+    {
+      "url": "https://uikits.tech",
+      "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "vietlinhh02",
+      "publishedAt": "2026-12-05T05:39:49Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://uikits.tech/",
+      "titleHash": "686914a3dd456b54d8d931adf374014af817a40d6701b3279e4d2c12d98bffee",
+      "contentHash": "686914a3dd456b54d8d931adf374014af817a40d6701b3279e4d2c12d98bffee",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8108375544635213,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://www.fastcompany.com/91652528/duolingo-ai-push-made-app-worse-tanked-stock-lawsuit-says",
+      "title": "Duolingo is facing a lawsuit from investors who say AI made the app worse",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gwu78",
+      "publishedAt": "2026-12-05T11:31:09Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.fastcompany.com/91652528/duolingo-ai-push-made-app-worse-tanked-stock-lawsuit-says",
+      "titleHash": "cde94f50a2c7330e89346f765c8e5bb7c90fa9005739ddb67a27e080687c9f83",
+      "contentHash": "cde94f50a2c7330e89346f765c8e5bb7c90fa9005739ddb67a27e080687c9f83",
+      "score": 58,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8578587194584121,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
+      "title": "Effective Altruism Is Too Tied to the AI Industry to Stop It",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bagacrap",
+      "publishedAt": "2026-12-06T02:26:00Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
+      "titleHash": "24d49846e003868f3580f34193e4abff06302c52fc6885e07d08a30ce99f7509",
+      "contentHash": "24d49846e003868f3580f34193e4abff06302c52fc6885e07d08a30ce99f7509",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9903107320298219,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://www.euronews.com/2026/12/04/are-nvidias-ai-chips-still-reaching-china-what-jensen-huangs-admission-shows",
+      "title": "Are Nvidia's AI chips still reaching China? What Jensen Huang's admission shows",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "devonnull",
+      "publishedAt": "2026-12-05T19:28:07Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.euronews.com/2026/12/04/are-nvidias-ai-chips-still-reaching-china-what-jensen-huangs-admission-shows",
+      "titleHash": "b910acb2e188a3106b433eb34c8143e1195a504a43a87cb9d79f558ecd30fce2",
+      "contentHash": "b910acb2e188a3106b433eb34c8143e1195a504a43a87cb9d79f558ecd30fce2",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9260878273719859,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jo_in_europe",
+      "publishedAt": "2026-12-05T09:49:01Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+      "titleHash": "8c10a931acf291fc5f562fa4b7847404a16ca703a71da46ed25183d67f7769b8",
+      "contentHash": "8c10a931acf291fc5f562fa4b7847404a16ca703a71da46ed25183d67f7769b8",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8439152330402779,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50776838",
+      "title": "Ask HN: Why aren't we also seeing major AI breakthroughs from Chinese models?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "daoboy",
+      "publishedAt": "2026-12-05T19:17:10Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50776838",
+      "titleHash": "1d73a4f2e7293993b69c62c3a086dbbb36d11e38af71d8e4258ffc70a1b4a386",
+      "contentHash": "1d73a4f2e7293993b69c62c3a086dbbb36d11e38af71d8e4258ffc70a1b4a386",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9244621792323804,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50775759",
+      "title": "Ask HN: AI was supposed to give us time to think, do you have it?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "franze",
+      "publishedAt": "2026-12-05T17:33:50Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50775759",
+      "titleHash": "036536855527430c6e07aee4f0581466f3493461cafd59fedcae2a778bee4f08",
+      "contentHash": "036536855527430c6e07aee4f0581466f3493461cafd59fedcae2a778bee4f08",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9092610449834008,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://d20bench.com",
+      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "johnpolacek",
+      "publishedAt": "2026-12-05T21:38:56Z",
+      "engagement": 25,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://d20bench.com/",
+      "titleHash": "1a3c3af9d18dc4e78098123a50f7e17a8c5ca603ec22b7e340464f5e9ae64a67",
+      "contentHash": "1a3c3af9d18dc4e78098123a50f7e17a8c5ca603ec22b7e340464f5e9ae64a67",
+      "score": 69,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9457315042320339,
+        "engagement": 0.4716577826569393
+      }
+    },
+    {
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tomrod",
+      "publishedAt": "2026-12-06T02:30:00Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "titleHash": "2213e236dfce3cda21099ed261f950c51764d7e97a21ae9101e3bb1258b4dc71",
+      "contentHash": "2213e236dfce3cda21099ed261f950c51764d7e97a21ae9101e3bb1258b4dc71",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9909465203776601,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "title": "What We Learned Running an LLM Honeypot Network",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mlenhard",
+      "publishedAt": "2026-12-05T22:53:27Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://vectoral.com/blog/llm-honeypot-network",
+      "titleHash": "35e500d981d262a325bfb45240790623d076ff13fe32b1fcd3437c97c74f51a1",
+      "contentHash": "35e500d981d262a325bfb45240790623d076ff13fe32b1fcd3437c97c74f51a1",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9571067776595852,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://github.com/Flotrpy/sieve-df",
+      "title": "Sieve-df: a Rust fuzzer for LLM structured-output engines (llguidance, outlines)",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "affanshaik",
+      "publishedAt": "2026-12-05T18:11:18Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/Flotrpy/sieve-df",
+      "titleHash": "d12265f33886a1577430bdd687b215dcbeca41daa19e91d1653fbd105f39f89c",
+      "contentHash": "d12265f33886a1577430bdd687b215dcbeca41daa19e91d1653fbd105f39f89c",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9147435798506701,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://unbreakinglab.org/project/blunderbuss",
+      "title": "Blunderbuss: The non-toxic LLM coding harness",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "blainehansen",
+      "publishedAt": "2026-12-05T19:46:49Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://unbreakinglab.org/project/blunderbuss",
+      "titleHash": "7216ff26080f97ea9bafe527258ed990f5820ff5eabbec56b28f73073b666154",
+      "contentHash": "7216ff26080f97ea9bafe527258ed990f5820ff5eabbec56b28f73073b666154",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9288706606895006,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://www.alignmentforum.org/posts/c9woewdY9ddsPqf3J/the-continual-constitutional-convention-how-language-models",
+      "title": "Continual Constitutional Convention: LLMs revise the documents that govern them",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "extraextra",
+      "publishedAt": "2026-12-06T00:08:18Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.alignmentforum.org/posts/c9woewdY9ddsPqf3J/the-continual-constitutional-convention-how-language-models",
+      "titleHash": "69d263afe0a908d9ae65597bfb2d1d54920d363b9848b2bc0294ffca04eaae62",
+      "contentHash": "69d263afe0a908d9ae65597bfb2d1d54920d363b9848b2bc0294ffca04eaae62",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9686706796442375,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://medium.com/the-pipeline-ai-ml-and-cloud/llm-serving-on-cpu-only-kubernetes-with-llama-cpp-15x-faster-ttft-0c9800f76706",
+      "title": "LLM Serv on CPU-Only K8s:How Prefix-Affinity Routing Cut Time to First Token 15x",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mtshomsky",
+      "publishedAt": "2026-12-05T18:20:25Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://medium.com/the-pipeline-ai-ml-and-cloud/llm-serving-on-cpu-only-kubernetes-with-llama-cpp-15x-faster-ttft-0c9800f76706",
+      "titleHash": "6cf1c1ec613d0c39634ec0d7880498338b5e5067f920bb2e8ae7ce60059f0b2e",
+      "contentHash": "6cf1c1ec613d0c39634ec0d7880498338b5e5067f920bb2e8ae7ce60059f0b2e",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9160826238163395,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://github.com/topics/quantization",
+      "title": "Quantization topic on GitHub – The Key to run larger LLM's on lesser hardware",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "peter_d_sherman",
+      "publishedAt": "2026-12-05T06:58:09Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/topics/quantization",
+      "titleHash": "f76170d319c2bec872cf5ddcd60635268ca20a2354714d4434cd3af7e0322866",
+      "contentHash": "f76170d319c2bec872cf5ddcd60635268ca20a2354714d4434cd3af7e0322866",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8210929940641267,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://blog.thepixelary.com/post/835211620290609152/how-to-properly-measure-llm-speed-finale",
+      "title": "How to properly measure local LLM speed",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mikepan",
+      "publishedAt": "2026-12-06T02:06:48Z",
+      "engagement": 1,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://blog.thepixelary.com/post/835211620290609152/how-to-properly-measure-llm-speed-finale",
+      "titleHash": "c0ad17995fe9fd458b8a89d458f4cb58f7d0763ab66e88e9be4a1d59334c745a",
+      "contentHash": "c0ad17995fe9fd458b8a89d458f4cb58f7d0763ab66e88e9be4a1d59334c745a",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9872646215928776,
+        "engagement": 0.10034333188799373
+      }
+    },
+    {
+      "url": "https://ibexlang.org/polars.html",
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF&#x27;s. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame:<p><pre><code>    from ibex_polars import IbexEngine\n\n    df = query.collect(engine=IbexEngine())  # df: pl.DataFrame\n</code></pre>\nThe results below are against Polars 2.2 streaming:<p>- h2o groupby: 2.2x faster on 1 core, 1.6x on 8<p>- PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores)<p>- h2o joins: 27% faster on 1 core, 13% slower on 8<p>Of 3,519 queries from Polars&#x27; test suite, 2,320 match Polars exactly. The remaining 1,199 are rejected. Ibex doesn&#x27;t support columns containing lists and supports a smaller number of int types, forcing most of the refusals. In practice, this shouldn&#x27;t matter too much. Unsupported plans raise NotImplementedError before query execution so you don&#x27;t waste time with late runtime errors. For a quick start:<p><pre><code>    try:\n\n        df = query.collect(engine=IbexEngine())\n\n    except NotImplementedError:\n\n        df = query.collect(engine=&quot;streaming&quot;)\n</code></pre>\nCaveats: experimental, single person, LLM&#x27;s, and pinned to exactly Polars 2.2.0 because it uses Polars&#x27; internal plan format. Wheels for Linux, Windows and macOS:<p><pre><code>    pip install ibex-polars --find-links https:&#x2F;&#x2F;github.com&#x2F;bobjansen&#x2F;Ibex&#x2F;releases&#x2F;expanded_assets&#x2F;v0.6.0\n</code></pre>\nThe Ibex DSL itself is a statically typed DataFrame language (without loops) written in C++, with a REPL and C++23 code generation. I think Ibex itself is amazing but the Polars engine is the quickets way to try it on your existing projects.",
+      "author": "Bootvis",
+      "publishedAt": "2026-12-05T18:37:56Z",
+      "engagement": 24,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://ibexlang.org/polars.html",
+      "titleHash": "1a843038240ee0a6d8d0f251e04f7bc916a3328e963a99d4e0e530494919afe4",
+      "contentHash": "edc3deb5296407b544d86e5b19cfc75f0507829d10671c755e0fe8165ca21b81",
+      "score": 69,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.9186609500079874,
+        "engagement": 0.46598000289067926
+      }
+    },
+    {
+      "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+      "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn't want...",
+      "author": "Puneet Kumar Mishra",
+      "publishedAt": "2026-12-05T12:22:36Z",
+      "engagement": 80,
+      "tags": [
+        "ai",
+        "buildinpublic",
+        "opensource",
+        "javascript",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+      "titleHash": "1255acc68c2e76e6bc8f128d10ac37736918bfdf50215bc307a519ae1ba3f88d",
+      "contentHash": "8e6a25c7b7d508ec523f5f8eb75f39a763aa17342b2a4d119b54b93fbef175aa",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.6,
+        "timeliness": 0.8649698155448108,
+        "engagement": 0.63616167295955
+      }
+    },
+    {
+      "url": "https://dev.to/danilop/teaching-inkling-2-mini-to-think-less-in-pi-4m63",
+      "title": "Teaching Inkling 2 Mini to think less in Pi",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Originally published on danilop.net.  A week ago I switched my local coding to Inkling 2 Mini, the...",
+      "author": "Danilo Poccia",
+      "publishedAt": "2026-12-03T13:09:59Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "llm",
+        "opensource",
+        "agents",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/danilop/teaching-inkling-2-mini-to-think-less-in-pi-4m63",
+      "titleHash": "e04cf12312d7ce6ec0d4ef04e5634cd65f9093e464e5c89af8fa4e55f23f2e64",
+      "contentHash": "6b1478b46e859ccaa4eb01f149768b0ffd2d9133f1d960ecf51d8b8f70a629a9",
+      "score": 58,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.6,
+        "timeliness": 0.5490553089553586,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://dev.to/xknk/your-prompt-cache-is-block-granular-four-controlled-experiments-with-deepseeks-prefix-cache-56da",
+      "title": "Your prompt cache is block-granular: four controlled experiments with DeepSeek's prefix cache",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Four controlled experiments show DeepSeek's prompt cache is block-granular: ~11.3K tokens of tools+system+summary as one unit — one wrong byte kills it all.",
+      "author": "xknk",
+      "publishedAt": "2026-12-03T00:38:08Z",
+      "engagement": 10,
+      "tags": [
+        "ai",
+        "llm",
+        "performance",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/xknk/your-prompt-cache-is-block-granular-four-controlled-experiments-with-deepseeks-prefix-cache-56da",
+      "titleHash": "59b0cb3c32c1e71f30be99daf73f13503c9b0aa2d3a6647283d9aa9b2f3e8b8e",
+      "contentHash": "d937f1224f34cb2c9ccea34559b9e5ce1f772a47371cbe9c51c1f337298cfe04",
+      "score": 54,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.6,
+        "timeliness": 0.4866593030993795,
+        "engagement": 0.34713089505274164
+      }
+    },
+    {
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "title": "black-forest-labs/flung-8b",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "text-generation · 224 likes · 621 downloads",
+      "engagement": 224,
+      "tags": [
+        "model",
+        "text-generation"
+      ],
+      "normalizedUrl": "https://huggingface.co/black-forest-labs/flung-8b",
+      "titleHash": "732b831d8a04af55e29b4086e9f28ec224631871666026631b6f67c2669d3b06",
+      "contentHash": "63ed447daf0a66ca974c76e4fada7f41cb6958f296fd684c4a0077a7d35146ba",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.7840608393704542
+      }
+    },
+    {
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "title": "strata-engine/Qwen4-35B-A3B-Strata",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "text-generation · 220 likes · 273879 downloads",
+      "engagement": 220,
+      "tags": [
+        "model",
+        "text-generation"
+      ],
+      "normalizedUrl": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "titleHash": "eacc6bd0bc2ecc45645f60f406b9d1f7a5db452958bf7171a8d4eb05baa490b9",
+      "contentHash": "39e62c4a565b6388024dbc0ac7fccb815c664abd749b29d0ba5d5641e1b5357a",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.7814640912283702
+      }
+    },
+    {
+      "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "title": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "image-text-to-text · 309 likes · 3018 downloads",
+      "engagement": 309,
+      "tags": [
+        "model",
+        "image-text-to-text"
+      ],
+      "normalizedUrl": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "titleHash": "e3f3652a46834aed4ee12929aa525568ed1b9392c0e0ddcdc84e805f7d3bd71d",
+      "contentHash": "a800b0ea1b8d8d564e1366566778fb1397b2d3bd6270d0cbf09384b706f64966",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.8304538979447575
+      }
+    }
+  ]
+}
