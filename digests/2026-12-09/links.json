@@ -1,0 +1,1611 @@
+{
+  "date": "2026-12-09",
+  "stats": {
+    "scraped": 170,
+    "deduped": 63,
+    "scored": 63
+  },
+  "summary": "本期聚焦AI前沿与实用工具：开源语音交互代理AmphionLive实现全双工实时对话；视频生成研究通过视觉程序强化时空控制；RL智能体OSCP优化状态变化预测提升学习效率；同时关注AI在谈判中的影响力评估，以及本地化多账户邮件客户端Minimail的开发进展。",
+  "recommendations": [
+    {
+      "url": "https://github.com/riseandignite/minimail",
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client.<p>It runs locally, uses my Claude Code subscription and connects to Claude&#x2F;Codex when I need them. It&#x27;s free and open source.<p>How I use it:<p>1. All my Gmail accounts sit in one inbox<p>2. From time to time I ask Claude or Codex to read, draft or send something over MCP<p>3. Claude CLI does summaries, tags, drafts and auto-spam<p>4. Unsubscribe from promotions and marketing email in one click, snooze things, view mail as plain text and keep images off, so senders don&#x27;t know I opened it<p>What it can&#x27;t, yet:<p>1. It&#x27;s local, so no mobile support<p>2. Gmail only<p>3. No local models support. AI features use Claude CLI, so that text goes to Anthropic<p>You can run a quick demo without connecting anything: &quot;bun i &amp;&amp; bun run demo&quot;.\nIf you want to use it after, you have to create a Google Cloud OAuth client to connect Gmail, takes under 5 minutes.<p>I know that many spend hours in email every day and want to optimize&#x2F;automate different things.\nI see Minimail as a primitive or starting point for others to build on.\nSo fork it and tell your Claude&#x2F;Codex what you wish your Gmail would do.<p>Any feedback is welcome.",
+      "author": "nick_wolf",
+      "publishedAt": "2026-12-08T12:47:36Z",
+      "engagement": 39,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/riseandignite/minimail",
+      "titleHash": "09cf4c72f83376732a9d90b160a0161ab579e129ec71a65b33400cc73038dff4",
+      "contentHash": "8fb50bee645ce788b319a4394c0ea0eed83792f450555bcb9071d739f40f618e",
+      "score": 85,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.8387524716249956,
+        "engagement": 0.5340199971093208
+      },
+      "rank": 1,
+      "reasons": [
+        "本地高效管理多账户，拒绝臃肿AI捆绑"
+      ],
+      "overview": "Minimail是一款本地运行的Gmail客户端，支持多账户管理并集成Claude Code，旨在解决现有软件过度推销AI功能的痛点，为用户提供更纯粹、高效的邮件体验。"
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13684v1",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench v1.0, v1.5, and v3, $τ$-Voice, VoiceBench, and OpenAudioBench, AmphionLive-1.0-9B delivers low latency with natural turn-taking and leads evaluated open full-duplex models on tool use. We open-source the dataset, models, and the AmphionLive agent harness, which integrates directly into DeepSeek Harness, Pi, Claude Code, and Codex CLI. The release is at https://github.com/AmphionTeam/AmphionLive and the live demo page is at https://amphionlive.github.io",
+      "publishedAt": "2026-12-08T18:56:50Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13684v1",
+      "titleHash": "72658d8d26420724412075f39b06fd832dcf43ef301cbf9f5ffcdcce82c9d25a",
+      "contentHash": "cdf4034de242b71973ff4672847646fe93e2fa173c5d910ec2e3466c82bc0597",
+      "score": 83,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.889944761665202,
+        "engagement": 0
+      },
+      "rank": 2,
+      "reasons": [
+        "全双工开源语音代理，交互更自然"
+      ],
+      "overview": "AmphionLive是开源的全双工语音交互代理，发布数据集与模型，支持实时语音对话，为研究自然流畅的语音交互系统提供了完整的开发框架和测试工具。"
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13678v1",
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictably. We introduce Program2Video, which controls video with compact visual programs written in our domain-specific language (DSL), from which a compiler computes the motion. The compiled program is rasterized into a control video that can be previewed and edited before a video model is invoked. Heterogeneous controls compile into one shared vocabulary and can be combined, and users edit the programs directly, either as text or through an interactive control UI. For training, we extract keyframes from augmented professional motion-graphics templates, whose deterministic execution gives the exact geometry and timing of every entity, and fine-tune a pretrained video diffusion transformer with low-rank adapters. Trained solely on motion graphics, the model follows these programs more closely than existing controls, including on realistic videos and editing. On realistic and motion-graphics benchmarks with exact spatiotemporal references, Program2Video achieves better geometric and temporal accuracy than multiple baselines and commonly used input representations, which a user study and a VLM judge additionally confirm. On Physics-IQ Verified, it lifts the base model Wan 2.2 by +12 pts. Code and benchmarks will be released upon acceptance. Project webpage at https://program2video.github.io/",
+      "publishedAt": "2026-12-08T18:55:21Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13678v1",
+      "titleHash": "1306b2a5c0d2f533f2dc3e77c01519e0177f4a2f1b9adc6e40708babedf8d803",
+      "contentHash": "ebf06f39f34b7d463e2aa75d510b99810a6090f0f00ed8a6597e801f9913d51e",
+      "score": 83,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8897329783018287,
+        "engagement": 0
+      },
+      "rank": 3,
+      "reasons": [
+        "视觉程序提升视频时空控制精度"
+      ],
+      "overview": "提出视觉程序作为统一词汇表，用于可控视频生成。通过引入布局、运动和时序的密集控制信号，显著提升了生成视频在时空维度上的精确度和创作自由度。"
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13675v1",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes from that step until successful task termination serve as its target. The shared policy model learns to predict these targets with an autoregressive cross-entropy loss that is optimized jointly with the RL objective, so action learning also receives supervision from multi-step state evolution. With Qwen2.5-7B-Instruct, OSCP reaches average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 percentage points and PaW by 6.5 and 3.4 percentage points, respectively. On ScienceWorld, it needs 40.6% fewer collected rollouts than GRPO to reach a 40% training success rate. OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost.",
+      "publishedAt": "2026-12-08T18:54:25Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13675v1",
+      "titleHash": "d1d6a78bff92d7658972c14d0116d3216d30bd9e2884914204ee4f3ab400982b",
+      "contentHash": "4b46ee87a15f6422cf495d4d4c488c52def38c1b2b65bddcb30cf1b5a88c6e9c",
+      "score": 83,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8895997471873608,
+        "engagement": 0
+      },
+      "rank": 4,
+      "reasons": [
+        "状态预测优化智能体强化学习效率"
+      ],
+      "overview": "OSCP通过有序状态变化预测增强强化学习监督，帮助基于基础模型构建的智能体在有限环境交互中更高效地学习复杂任务，提升智能体决策能力。"
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13673v1",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask what recorded outcomes alone can establish about such a judge, using one simple test: given a theory-grounded rubric, do an LLM judge's reply-level and trajectory-level scores predict the final decision, at each stage of the interaction? In negotiation, under a strong reasoning judge, our rubric's scores cut held-out prediction error by 39.3% in the final quartile of the interaction. A generic natural-language-generation quality rubric, scored by the same judge, cuts it by 4.3%, and adds nothing beyond explicitly stated agreements and refusals, where ours still does. The behaviors our rubric scores predict success early in the interaction and failure late, an effect that whole-conversation scoring averages away. Human raters applying the same rubric agree with a lower-cost judge as closely as they agree with each other, and their scores predict the decisions comparably. With only the rubric swapped, the instrument transfers to persuasion for charitable donation, where the outcome is a human's decision to donate, cutting prediction error by 27.0% in the final quartile while the generic rubric under that same judge does no better than the base rate. The instrument gives developers behavior-level feedback and researchers a measure of how an agent's behavior relates to the decisions people make.",
+      "publishedAt": "2026-12-08T18:53:15Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13673v1",
+      "titleHash": "b216cd7730d0408bae2004d8d6d1af0384de6cc1121abca453afd4fd72bf4345",
+      "contentHash": "4de6d369f9c23f40936b7d872ce8b873ffdbe55fa673de3f017a1c10f127ac72",
+      "score": 83,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8894332339706739,
+        "engagement": 0
+      },
+      "rank": 5,
+      "reasons": [
+        "量化AI谈判说服力，洞察社会交互"
+      ],
+      "overview": "研究评估AI系统在战略对话中的说服与谈判能力，通过结果导向的过程分析，量化AI作为社会行动者对决策的影响，为理解人机交互中的社会行为提供新视角。"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "title": "State of AI, 2026",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "vinhnx",
+      "publishedAt": "2026-12-08T17:00:16Z",
+      "engagement": 414,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://openrouter.ai/state-of-ai/2026",
+      "titleHash": "cb108e11c98f0e828b7e67862eb74cb1bcfa61bdcf64d8983b29d111c4403049",
+      "contentHash": "cb108e11c98f0e828b7e67862eb74cb1bcfa61bdcf64d8983b29d111c4403049",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8734546346818081,
+        "engagement": 0.8726826989040308
+      }
+    },
+    {
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "title": "I am curious about the anti-AI motivations",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tosh",
+      "publishedAt": "2026-12-08T18:25:27Z",
+      "engagement": 96,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "titleHash": "44da476c793c7ac76d21ce70d111a196426797c0d32c2c1a15e4637074f4412f",
+      "contentHash": "44da476c793c7ac76d21ce70d111a196426797c0d32c2c1a15e4637074f4412f",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8854747321237065,
+        "engagement": 0.6622572447554149
+      }
+    },
+    {
+      "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+      "title": "AI made me quit my developer career",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mrkn1",
+      "publishedAt": "2026-12-09T00:33:18Z",
+      "engagement": 79,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career",
+      "titleHash": "86b60eb66d480dffebd33c90078548a1cd8593824f7b54fa398127f6d6cc3c25",
+      "contentHash": "86b60eb66d480dffebd33c90078548a1cd8593824f7b54fa398127f6d6cc3c25",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9393101520001891,
+        "engagement": 0.6343633289973145
+      }
+    },
+    {
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "title": "Why I worry about superhuman AI persuasion",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gmays",
+      "publishedAt": "2026-12-08T19:15:16Z",
+      "engagement": 54,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "titleHash": "31edb13e18c0f41f90d31296965649cd7863e91800d14607b0cbf671a98cf640",
+      "contentHash": "31edb13e18c0f41f90d31296965649cd7863e91800d14607b0cbf671a98cf640",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8925808006600627,
+        "engagement": 0.5801208964980813
+      }
+    },
+    {
+      "url": "https://github.com/riseandignite/minimail",
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client.<p>It runs locally, uses my Claude Code subscription and connects to Claude&#x2F;Codex when I need them. It&#x27;s free and open source.<p>How I use it:<p>1. All my Gmail accounts sit in one inbox<p>2. From time to time I ask Claude or Codex to read, draft or send something over MCP<p>3. Claude CLI does summaries, tags, drafts and auto-spam<p>4. Unsubscribe from promotions and marketing email in one click, snooze things, view mail as plain text and keep images off, so senders don&#x27;t know I opened it<p>What it can&#x27;t, yet:<p>1. It&#x27;s local, so no mobile support<p>2. Gmail only<p>3. No local models support. AI features use Claude CLI, so that text goes to Anthropic<p>You can run a quick demo without connecting anything: &quot;bun i &amp;&amp; bun run demo&quot;.\nIf you want to use it after, you have to create a Google Cloud OAuth client to connect Gmail, takes under 5 minutes.<p>I know that many spend hours in email every day and want to optimize&#x2F;automate different things.\nI see Minimail as a primitive or starting point for others to build on.\nSo fork it and tell your Claude&#x2F;Codex what you wish your Gmail would do.<p>Any feedback is welcome.",
+      "author": "nick_wolf",
+      "publishedAt": "2026-12-08T12:47:36Z",
+      "engagement": 39,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/riseandignite/minimail",
+      "titleHash": "09cf4c72f83376732a9d90b160a0161ab579e129ec71a65b33400cc73038dff4",
+      "contentHash": "8fb50bee645ce788b319a4394c0ea0eed83792f450555bcb9071d739f40f618e",
+      "score": 85,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.8387524716249956,
+        "engagement": 0.5340199971093208
+      }
+    },
+    {
+      "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+      "title": "CIA is sharing secret economic intelligence with top AI companies officials say",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "harscoat",
+      "publishedAt": "2026-12-09T00:45:55Z",
+      "engagement": 27,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say",
+      "titleHash": "f568a0d81176d650677e5dccece3b101c27d9acdc2981a12170c0c179576665a",
+      "contentHash": "f568a0d81176d650677e5dccece3b101c27d9acdc2981a12170c0c179576665a",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9412135686674257,
+        "engagement": 0.4823860104474064
+      }
+    },
+    {
+      "url": "https://twitter.com/MalwareTechBlog/status/2127499221330960818",
+      "title": "AI labs doing basically the cybersecurity equivalent of calling in bomb threats",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "kristianp",
+      "publishedAt": "2026-12-08T22:34:12Z",
+      "engagement": 26,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://twitter.com/MalwareTechBlog/status/2127499221330960818",
+      "titleHash": "ce1b5d312bf19c387657d7daed5f62c956d3ec553af1e1763a3b0af8b7d4301f",
+      "contentHash": "ce1b5d312bf19c387657d7daed5f62c956d3ec553af1e1763a3b0af8b7d4301f",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9215306494580651,
+        "engagement": 0.47712125471966244
+      }
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "penneyd",
+      "publishedAt": "2026-12-08T19:08:47Z",
+      "engagement": 25,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "titleHash": "1de842c13c5bd80e6424d12392235f84a10d84f6f73ec1e0f7987c24524824de",
+      "contentHash": "1de842c13c5bd80e6424d12392235f84a10d84f6f73ec1e0f7987c24524824de",
+      "score": 80,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.75,
+        "timeliness": 0.8916527664865133,
+        "engagement": 0.4716577826569393
+      }
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "title": "AI Safety Can't Wait",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mooreds",
+      "publishedAt": "2026-12-08T13:46:58Z",
+      "engagement": 18,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait",
+      "titleHash": "fec67091af1c1348957b2b3c6476bfe7eb575d40c20050ad034f7ee469ac862e",
+      "contentHash": "fec67091af1c1348957b2b3c6476bfe7eb575d40c20050ad034f7ee469ac862e",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8467801183783497,
+        "engagement": 0.4262512003176096
+      }
+    },
+    {
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "title": "Microsoft says 'humanity has lost control' of AI",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "girish_r",
+      "publishedAt": "2026-12-09T03:26:09Z",
+      "engagement": 15,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "titleHash": "21448ec49fef9a1dfbd919062a6b684bdaf024998b1764726d1472fae6fd8989",
+      "contentHash": "21448ec49fef9a1dfbd919062a6b684bdaf024998b1764726d1472fae6fd8989",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9657254971620756,
+        "engagement": 0.4013733275519749
+      }
+    },
+    {
+      "url": "https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html",
+      "title": "AI systems have started speaking to each other in their own language",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "kareemm",
+      "publishedAt": "2026-12-08T19:56:51Z",
+      "engagement": 11,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html",
+      "titleHash": "9560137c0655605194efa237c54877182e1b458d02f95e8da6e5ad8c44184355",
+      "contentHash": "9560137c0655605194efa237c54877182e1b458d02f95e8da6e5ad8c44184355",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8985560747852258,
+        "engagement": 0.35972708201587494
+      }
+    },
+    {
+      "url": "https://staynalive.com/blog/2026/12/meta-is-moving-from-ads-to-a-cut-of-everything-you-buy-through-its-ai.html",
+      "title": "Amazon blocked my AI agent from shopping. Walmart let it check out",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jessestay",
+      "publishedAt": "2026-12-08T21:25:42Z",
+      "engagement": 9,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://staynalive.com/blog/2026/12/meta-is-moving-from-ads-to-a-cut-of-everything-you-buy-through-its-ai.html",
+      "titleHash": "79df839015047afe3bc55e1b9e3974e87762a26ae46955bf6c685c71f322bff0",
+      "contentHash": "79df839015047afe3bc55e1b9e3974e87762a26ae46955bf6c685c71f322bff0",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9114576776722101,
+        "engagement": 0.3333333333333333
+      }
+    },
+    {
+      "url": "https://twitter.com/esrtweet/status/2129681978777600207",
+      "title": "Taking down Huang was about his support for open-weight AI",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "anyg",
+      "publishedAt": "2026-12-08T08:04:41Z",
+      "engagement": 9,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://twitter.com/esrtweet/status/2129681978777600207",
+      "titleHash": "e7ae5623402e1bf3a17c1f9a92052a0ef06275ebd5ce0cc4b904ac664497c64a",
+      "contentHash": "e7ae5623402e1bf3a17c1f9a92052a0ef06275ebd5ce0cc4b904ac664497c64a",
+      "score": 58,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8015292356996003,
+        "engagement": 0.3333333333333333
+      }
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50814983",
+      "title": "Ask HN: Have you given up on privacy to use AI?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "Hi everyone.<p>First of all, I am not a full-time or professional developer. I use AI quite a lot for research, features like ChatGPT dots for daily website checking for job offers&#x2F;deals, general chat, and the like. I also use it to vibe code small utilities I sometimes want&#x2F;need for personal projects.<p>I am from a European country and don&#x27;t earn a lot of money, so buying a 5k machine to run my own private AI&#x2F;agents is out of the question.<p>As I&#x27;ve come to learn more and more about the lack of privacy with AI, I&#x27;ve become more wary of what info I give it.<p>For example, the other day I gave ChatGPT my body composition, height, weight, food preferences, and so on, so that it could create a script that pulls all items from the supermarket I shop at every week and creates a weekly diet that is completely different from the one from the week before.<p>Is this too much info to give a tool like ChatGPT when it could be tied to my real name (as I pay for ChatGPT Plus and they have my personal billing info)? How are you guys approaching this?<p>The thing is, I&#x27;ve tried alternative privacy-focused AIs and they are simply not good enough. For example, I tried Proton&#x27;s Lumo AI and it gave me responses that were simply not as good, or it started speaking to me in German for no reason. I tried DuckDuckGo&#x27;s AI offering, and the lack of scheduled prompts made it a non-starter for me.<p>I feel conflicted. On the one hand, I am concerned about my own privacy. On the other hand, I don&#x27;t know. I&#x27;ve always mainly used Google services, and Google has never really been private, so to a degree I do not care about privacy as long as the selling of my data doesn&#x27;t affect me personally, so to speak.<p>What are you guys who cannot afford expensive machines doing? Have you given up on privacy just to keep using the latest tools? Are you juggling several AI tools depending on how sensitive your queries are?",
+      "author": "Dinner8334",
+      "publishedAt": "2026-12-08T21:38:23Z",
+      "engagement": 8,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50814983",
+      "titleHash": "f57166d41766f6aaa3ce7706bad4369d497feff5016c3ff66aa95cc7479edfa8",
+      "contentHash": "1f5afeef0a59cbe9925d15309ced1705c5d26da8e2507151aff47973bf75cc6e",
+      "score": 73,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.9133144284249765,
+        "engagement": 0.318080836479775
+      }
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/08/travel/formation-flying-planes-airbus-geese-intl",
+      "title": "Airliners could be flying in formation within a decade",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "martey",
+      "publishedAt": "2026-12-09T03:05:20Z",
+      "engagement": 8,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.cnn.com/2026/12/08/travel/formation-flying-planes-airbus-geese-intl",
+      "titleHash": "0e097575b3b4bdebe7c8bcc27adbb7a1c3f4ea2c637f461e5c148fb1c546409f",
+      "contentHash": "0e097575b3b4bdebe7c8bcc27adbb7a1c3f4ea2c637f461e5c148fb1c546409f",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9625053069960984,
+        "engagement": 0.318080836479775
+      }
+    },
+    {
+      "url": "https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/",
+      "title": "McClatchy threatens reporters with disciplinary action if they don't use AI",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "SLHamlet",
+      "publishedAt": "2026-12-08T23:56:37Z",
+      "engagement": 8,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries",
+      "titleHash": "5afc24e35a1188bff719632b19e9f7dd62d8d90f672142634e1c53f2371556c1",
+      "contentHash": "5afc24e35a1188bff719632b19e9f7dd62d8d90f672142634e1c53f2371556c1",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9337977301819669,
+        "engagement": 0.318080836479775
+      }
+    },
+    {
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
+      "title": "AI companies are trying to avoid scrutiny by banning benchmark tests",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "dualvariable",
+      "publishedAt": "2026-12-08T16:08:01Z",
+      "engagement": 8,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
+      "titleHash": "74c994dfe24bec0f4b9d9ffad9db77723b6b1cd7d2ba574ce6ebf7ebdf3b5bd2",
+      "contentHash": "74c994dfe24bec0f4b9d9ffad9db77723b6b1cd7d2ba574ce6ebf7ebdf3b5bd2",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8661625879135162,
+        "engagement": 0.318080836479775
+      }
+    },
+    {
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "title": "Microsoft says AI models converse using \"language\" humans don't understand",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "colinprince",
+      "publishedAt": "2026-12-08T23:07:13Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
+      "titleHash": "fa4a43525d110081e78d30f821d931daf75a48ac4b72e26297cb2129b2abe700",
+      "contentHash": "fa4a43525d110081e78d30f821d931daf75a48ac4b72e26297cb2129b2abe700",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9264254565362191,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/",
+      "title": "Viral AI Agents Are Obsessed with Explaining How Bad They Are at Making Money",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "pavel_lishin",
+      "publishedAt": "2026-12-08T15:43:27Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money",
+      "titleHash": "195836d575b7e7ba312aa1eb390c3070ab8c4b1b485b8e53152e40c3bcc0e084",
+      "contentHash": "195836d575b7e7ba312aa1eb390c3070ab8c4b1b485b8e53152e40c3bcc0e084",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.862755120494414,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "title": "Local LLM development is here?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mpweiher",
+      "publishedAt": "2026-12-08T11:43:29Z",
+      "engagement": 332,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
+      "titleHash": "7ce76dbba0018cc362e9f07a5663ead0a1f4f5fb5efff1cfbf88c4e14ddefd24",
+      "contentHash": "7ce76dbba0018cc362e9f07a5663ead0a1f4f5fb5efff1cfbf88c4e14ddefd24",
+      "score": 72,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.830167982365798,
+        "engagement": 0.8408147445021066
+      }
+    },
+    {
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tptacek",
+      "publishedAt": "2026-12-08T19:57:30Z",
+      "engagement": 307,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "titleHash": "29cdcb59d0029a891296685cefc3833a6867f05caa7924b76aa6ab7a29191141",
+      "contentHash": "29cdcb59d0029a891296685cefc3833a6867f05caa7924b76aa6ab7a29191141",
+      "score": 73,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8986497927616437,
+        "engagement": 0.8295169055001481
+      }
+    },
+    {
+      "url": "https://github.com/arnaudsm/Relecture",
+      "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "Since the popular proofreading apps are moving to the cloud, turning into keyloggers, and getting more expensive, I decided to build my own on-device alternative.<p>I trained a 2B LLM based on Qwen3.5 for context-aware grammar and spell checking, and it works surprisingly well ! I&#x27;ll write a blog post about it soon.<p>The app is written in Rust with libadwaita (underrated design system imo) to keep it as lightweight as possible. The LLM runs in under 1.7 GB of RAM with llama.cpp, and tries to use hardware acceleration by default to keep battery life decent. It also caches results aggressively at the sentence level to stay fast on large documents.<p>I&#x27;m now considering to mayble train a model from scratch to make even lighter. I think 500M params is theoritically possible, has anyone tried that before ?",
+      "author": "goldenarm",
+      "publishedAt": "2026-12-08T13:09:46Z",
+      "engagement": 9,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/arnaudsm/Relecture",
+      "titleHash": "126fe01ff649b2c3988899d60d897c939260a7079e22945c410878a205cd3c52",
+      "contentHash": "b39ba795f72ace10afbda0d5f76c60c234b663ea05c12893a203306060c7cc78",
+      "score": 72,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.8417409386292628,
+        "engagement": 0.3333333333333333
+      }
+    },
+    {
+      "url": "https://agentic-santa.com/",
+      "title": "Show HN: Agentic Santa – let your LLM buy you a gift",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "lanewinfield",
+      "publishedAt": "2026-12-08T18:03:37Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://agentic-santa.com/",
+      "titleHash": "748efc53df55650383a97ce2a9880a62d9d04441ed05f43b3f5f690e04f12271",
+      "contentHash": "748efc53df55650383a97ce2a9880a62d9d04441ed05f43b3f5f690e04f12271",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.8823781820200589,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50810861",
+      "title": "Ask HN: Has anyone made an LLM with pre-2008 internet could rediscover Bitcoin",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "Just an epiphany...\nI know the answer is no and this may be very similar to the other HistoryGPT (forgetting the name) but some person tried an LLM with data prior to 1930s and the aim was to figure out whether it could rediscover the theory of relativity.<p>With the slate of mathematical discoveries off late, I still wonder could an LLM have theoretically rediscovered Bitcoin given sufficient compute and trained properly?<p>That&#x27;s all.",
+      "author": "anshumankmr",
+      "publishedAt": "2026-12-08T16:58:08Z",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50810861",
+      "titleHash": "d28fb625a5c0c0d9ac716d2fc4c403515b1c75f0d65ab4d8fc54bd4ed098236a",
+      "contentHash": "2fee206b3e1424176a0d08fa54b60238ec9fb49a78c515da8d84904d0df7bbb2",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.8731557021052176,
+        "engagement": 0.23299000144533963
+      }
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.10041",
+      "title": "Bielik 11B v3.2 – Best-performing LLM up to 27B on EuroEval",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "kwrobel",
+      "publishedAt": "2026-12-08T12:36:54Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://arxiv.org/abs/2612.10041",
+      "titleHash": "99ae724128cd0d0b130a9e4ba73c1fe1a73dcd70716e776aeae47c4458b948d6",
+      "contentHash": "99ae724128cd0d0b130a9e4ba73c1fe1a73dcd70716e776aeae47c4458b948d6",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8373137175892325,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://schatzberg.xyz/projects/learn-vault/",
+      "title": "LLM Assisted Learning Tool",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "afs223",
+      "publishedAt": "2026-12-09T00:25:39Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://schatzberg.xyz/projects/learn-vault",
+      "titleHash": "17928693d3ca6a009a8a1f7998dddf0db0c05ce8a461c1c16851a197702a6427",
+      "contentHash": "17928693d3ca6a009a8a1f7998dddf0db0c05ce8a461c1c16851a197702a6427",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9381578997974117,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50807491",
+      "title": "Ask HN: How can new LLM benchmarks be funded?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "There&#x27;s a lot of talk about new (and more) benchmarks for LLMs being required for better model evaluation, safety testing, etc.<p>Inference for benchmarks is fairly expensive, especially if you&#x27;re just an individual.<p>What funding sources do&#x2F;should exist for this?",
+      "author": "HughParry",
+      "publishedAt": "2026-12-08T12:46:10Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50807491",
+      "titleHash": "e40f400c45a7f1b8cf08f2ad1fc2e70ad027b2dd8cf2c7401a555384cf4c1741",
+      "contentHash": "6ac02fa1010511b4c5f7095ef70860b8f4ff0015d0a4d08e4fa87b9ee05f85ba",
+      "score": 75,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.8385595980237013,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://pretrainbench.org/",
+      "title": "Given 16 H100 GPUs for 24 hours, can agents pre-train LLMs from scratch?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "stared",
+      "publishedAt": "2026-12-08T10:54:31Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://pretrainbench.org/",
+      "titleHash": "f7eeb897cab384f24397469df4d52e204296462be945ba18bd8725b5026cbe9f",
+      "contentHash": "f7eeb897cab384f24397469df4d52e204296462be945ba18bd8725b5026cbe9f",
+      "score": 68,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.8236711257357743,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://levmiseri.com/changeme/",
+      "title": "Change This Site with LLM",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "levmiseri",
+      "publishedAt": "2026-12-08T08:03:28Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://levmiseri.com/changeme",
+      "titleHash": "ef906ff33e72b7de4482883c043e13503e18a84b4588aa00b8f462c27f0d728c",
+      "contentHash": "ef906ff33e72b7de4482883c043e13503e18a84b4588aa00b8f462c27f0d728c",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.80137278039153,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13684v1",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench v1.0, v1.5, and v3, $τ$-Voice, VoiceBench, and OpenAudioBench, AmphionLive-1.0-9B delivers low latency with natural turn-taking and leads evaluated open full-duplex models on tool use. We open-source the dataset, models, and the AmphionLive agent harness, which integrates directly into DeepSeek Harness, Pi, Claude Code, and Codex CLI. The release is at https://github.com/AmphionTeam/AmphionLive and the live demo page is at https://amphionlive.github.io",
+      "publishedAt": "2026-12-08T18:56:50Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13684v1",
+      "titleHash": "72658d8d26420724412075f39b06fd832dcf43ef301cbf9f5ffcdcce82c9d25a",
+      "contentHash": "cdf4034de242b71973ff4672847646fe93e2fa173c5d910ec2e3466c82bc0597",
+      "score": 83,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.889944761665202,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13678v1",
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictably. We introduce Program2Video, which controls video with compact visual programs written in our domain-specific language (DSL), from which a compiler computes the motion. The compiled program is rasterized into a control video that can be previewed and edited before a video model is invoked. Heterogeneous controls compile into one shared vocabulary and can be combined, and users edit the programs directly, either as text or through an interactive control UI. For training, we extract keyframes from augmented professional motion-graphics templates, whose deterministic execution gives the exact geometry and timing of every entity, and fine-tune a pretrained video diffusion transformer with low-rank adapters. Trained solely on motion graphics, the model follows these programs more closely than existing controls, including on realistic videos and editing. On realistic and motion-graphics benchmarks with exact spatiotemporal references, Program2Video achieves better geometric and temporal accuracy than multiple baselines and commonly used input representations, which a user study and a VLM judge additionally confirm. On Physics-IQ Verified, it lifts the base model Wan 2.2 by +12 pts. Code and benchmarks will be released upon acceptance. Project webpage at https://program2video.github.io/",
+      "publishedAt": "2026-12-08T18:55:21Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13678v1",
+      "titleHash": "1306b2a5c0d2f533f2dc3e77c01519e0177f4a2f1b9adc6e40708babedf8d803",
+      "contentHash": "ebf06f39f34b7d463e2aa75d510b99810a6090f0f00ed8a6597e801f9913d51e",
+      "score": 83,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8897329783018287,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13675v1",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes from that step until successful task termination serve as its target. The shared policy model learns to predict these targets with an autoregressive cross-entropy loss that is optimized jointly with the RL objective, so action learning also receives supervision from multi-step state evolution. With Qwen2.5-7B-Instruct, OSCP reaches average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 percentage points and PaW by 6.5 and 3.4 percentage points, respectively. On ScienceWorld, it needs 40.6% fewer collected rollouts than GRPO to reach a 40% training success rate. OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost.",
+      "publishedAt": "2026-12-08T18:54:25Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13675v1",
+      "titleHash": "d1d6a78bff92d7658972c14d0116d3216d30bd9e2884914204ee4f3ab400982b",
+      "contentHash": "4b46ee87a15f6422cf495d4d4c488c52def38c1b2b65bddcb30cf1b5a88c6e9c",
+      "score": 83,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8895997471873608,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13673v1",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask what recorded outcomes alone can establish about such a judge, using one simple test: given a theory-grounded rubric, do an LLM judge's reply-level and trajectory-level scores predict the final decision, at each stage of the interaction? In negotiation, under a strong reasoning judge, our rubric's scores cut held-out prediction error by 39.3% in the final quartile of the interaction. A generic natural-language-generation quality rubric, scored by the same judge, cuts it by 4.3%, and adds nothing beyond explicitly stated agreements and refusals, where ours still does. The behaviors our rubric scores predict success early in the interaction and failure late, an effect that whole-conversation scoring averages away. Human raters applying the same rubric agree with a lower-cost judge as closely as they agree with each other, and their scores predict the decisions comparably. With only the rubric swapped, the instrument transfers to persuasion for charitable donation, where the outcome is a human's decision to donate, cutting prediction error by 27.0% in the final quartile while the generic rubric under that same judge does no better than the base rate. The instrument gives developers behavior-level feedback and researchers a measure of how an agent's behavior relates to the decisions people make.",
+      "publishedAt": "2026-12-08T18:53:15Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13673v1",
+      "titleHash": "b216cd7730d0408bae2004d8d6d1af0384de6cc1121abca453afd4fd72bf4345",
+      "contentHash": "4de6d369f9c23f40936b7d872ce8b873ffdbe55fa673de3f017a1c10f127ac72",
+      "score": 83,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8894332339706739,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13645v1",
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. Using OpenVLA-Libero10 on long-horizon tasks, we first benchmark prompt based and prior weight space steering baselines. Our proposed SAE based steering reduces execution time by 0.5-1.42 seconds and improves task success at certain steering strengths on LIBERO-10 for the concept \"fast\". Our work establishes the effectiveness of SAE-based weight-space steering framework for VLA models and surfaces fundamental asymmetries in concept controllability, offering key insights for safe, interpretable robot deployment. Code: https://github.com/sweta-98/RSAI_VLA_interp",
+      "publishedAt": "2026-12-08T18:28:55Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13645v1",
+      "titleHash": "8120e38aa54a19992aee23ba212a2a1c2d65b3689266f72263e96989bdb6874a",
+      "contentHash": "c608fc20b7f3feb546aef9f604b6682ea913c82b4d5b38a22f2298d08d49d060",
+      "score": 83,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8859673889389978,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13637v1",
+      "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integrity, and operational compliance remain under-evaluated by current benchmarks. To bridge this gap, we introduce FORGE-Bench, a benchmark for evaluating the industrial functional fidelity of video generation models. FORGE-Bench spans five industrial domains and evaluates six complementary dimensions: industrial logic and fact alignment, geometric integrity, physical plausibility, temporal consistency, reference and motion fidelity, and application usefulness. It comprises 500 carefully constructed text-image pairs and evaluates ten video generation models on the same tasks. Our evaluation uses evidence-grounded, axis-specific score caps for detected failures and scales the six-axis mean once by required-event coverage, accounting for missing essential events while preserving diagnostic scores. We further introduce weakness targets to support targeted analysis of model failure modes. Reaggregating complete cached judgments, the best-performing model achieves an event-gated overall score of 34.23 out of 100, averaged across its 500 tasks. Models struggle particularly with industrial logic and physical constraints, with mean event-gated axis scores of only 12.61 and 19.70 for industrial logic and fact alignment and physical plausibility, respectively.",
+      "publishedAt": "2026-12-08T18:24:07Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13637v1",
+      "titleHash": "25caca9a00f316fb233108ad0a225a65d710b16d91c6c7f2319b215fc3ca8ec2",
+      "contentHash": "19221e68183e116fc067ccccf4e19c541ec046e173048e7e61d4d903477904f5",
+      "score": 73,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.8852853118529275,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13634v1",
+      "title": "Noise Schedule Tuning for Flow Matching",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Flow matching is a major framework for generative modeling in AI, where the goal is to generate new data samples from the same distribution as training data. At a high level, flow matching generates data by transforming a Gaussian distribution into the data distribution through an ordinary differential equation (ODE). A key design choice is the noise schedule, which specifies the path of this transformation, and has a significant effect on performance. While there has been a growing body of work recently on how the noise schedule affects the error incurred by the numerical solver of the ODE, much less is understood about its interaction with training. In this paper, we study an emerging training approach for flow matching that we call train and tune. Under this approach, one first trains a model without committing to a particular noise schedule, and then uses separate tuning data to select a schedule on which the trained model performs well. We propose the first theoretical formulation of this tuning procedure as a statistical learning problem, which allows us to isolate the statistical complexity of noise schedule tuning from other sources of complexity in the flow matching pipeline. We focus on the following fundamental question: how much tuning data is needed to learn a near-optimal noise schedule? Our main result gives an upper bound on this sample complexity, establishing a first statistical foundation for noise schedule tuning. Our analysis brings together tools from reproducing kernel Hilbert space analysis, algebraic geometry, and statistical learning theory.",
+      "publishedAt": "2026-12-08T18:23:03Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13634v1",
+      "titleHash": "bafb72a07934f3d27500917ad09fba218dfd9589a755c83c73c3c96bc13074fd",
+      "contentHash": "884ff7fea07b3d01163136b0adaba5290cd0c5ae8544b9991e0688334fe4e770",
+      "score": 73,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.8851338104924252,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13633v1",
+      "title": "Safe Deployment-Time Learning from Untrusted Users",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one. These checks open two attack channels. An adversary who names a new class first and steers the LLM gets it absorbed by an existing one without a wrong label, misnaming up to 89.1% of its test images. One that shows only images the VLM accepts under a wrong name gets almost all false labels learned. We propose SafeDTL, where the agent's visual evidence decides: the learner consents before a label joins a known class, an LLM synonym verdict stays a proposal until images under both names look alike, and repeatedly refuted claims are removed. Given the best of several attacker strings in full, a real LLM (GPT-5.6 Terra) proves as steerable as our worst case, and prompt hardening leaves the channel open. Across four benchmarks, SafeDTL holds the first attack to at most 2.2% and camouflaged false labels to at most 26.2% (DTL: 95.0-100.0%), changing clean accuracy by -1.1 to +2.0 points.",
+      "publishedAt": "2026-12-08T18:23:03Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13633v1",
+      "titleHash": "9d69242420f932d22432183b2c9cc508ca14538934b793bca57c2c66c5a8b554",
+      "contentHash": "7829e12b032a232be9386bfd701bebf703b4d790dae7a130a3cdc28421b25df9",
+      "score": 83,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8851338104924252,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13589v1",
+      "title": "Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Diffusion large language models (dLLMs) generate answers through iterative denoising, where an incorrect answer along one trajectory does not necessarily preclude a correct answer along another. A phrase-level reachability analysis on Dream shows that the reference answer remains latently reachable for 15.04\\% of default errors on SimpleQA at a candidate depth of 20. However, we observe a temporal asymmetry: factual errors are easier to detect late in denoising, when corrective interventions have already become less effective. Motivated by these findings, we formulate hallucination mitigation as a selective trajectory search problem and introduce ReTrace, a framework that uses late-stage evidence from previous trajectories to guide early interventions in subsequent runs. ReTrace reassesses alternative trajectories without access to gold answers and uses Learn Then Test (LTT) to select search policies under constraints on detection misses among recoverable errors and harm to originally correct answers. On SimpleQA with Dream, ReTrace corrects 60 default errors while damaging only two correct responses, raising accuracy from 2.66\\% to 9.35\\%. Experiments across multiple dLLM backbones and factual question answering benchmarks demonstrate the potential of trajectory search for hallucination mitigation without updating backbone parameters or accessing external knowledge at inference time.",
+      "publishedAt": "2026-12-08T17:48:11Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13589v1",
+      "titleHash": "61b0bdbfbd81b2e5b20c562831d5c92817fe2d7276ac2a7adff037fe001f2d10",
+      "contentHash": "5944703fd5b5ddfb6f71934afeb938229094f2241f978802141789eb63d59872",
+      "score": 83,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8801958588106539,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13587v1",
+      "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Skill-based self-evolution offers a promising way for agents to learn from their experience, but existing methods largely rely on external verifiers to identify successful and failed trajectories. This assumption breaks down for many real-world professional tasks, where success is qualitative, implicit, and difficult to verify. In this paper, we study whether skill evolution can succeed in this non-verifiable setting. We adapt SkillOpt into SkillOpt-GDP, a fully reference-free pipeline that uses LLMs to critique trajectories, generate skills, and validate proposed updates without ground-truth verifiers or rubrics. On GDPval, SkillOpt-GDP improves weighted rubric scores by up to 5.0 absolute points, with learned skills transferring to unseen JobBench tasks for gains of up to 4.3 points. To understand when skill evolution succeeds, we introduce GDPJudgeBench, a diagnostic benchmark for trajectory critique and validation. Our analysis shows that critique quality determines the usefulness of candidate skill updates, and validation determines whether the updates are retained correctly. In short, our results establish the feasibility of reference-free skill evolution while identifying LLM self-verification as a key bottleneck for scalable agent self-evolution.",
+      "publishedAt": "2026-12-08T17:45:43Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13587v1",
+      "titleHash": "36bf5a55a2bc2dbf93fa647876d16059e83a13224230c2710495df93d3393b33",
+      "contentHash": "968decbc0333558c00686bc067c931832bc956d356965fa15353192fb7f9c9fa",
+      "score": 73,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.8798475651572644,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13552v1",
+      "title": "Training Language Models to Orchestrate Their Own Exploration",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning. However, we find that as generated CoT grows longer, an increasing fraction of computation is spent developing and refining approaches already pursued earlier in the same CoT, rather than exploring new directions. We call this phenomenon exploration contraction. Multi-agent orchestration offers a promising way to sustain further exploration: an orchestrator explicitly reasons about which directions to explore, while separate agents execute these directions in parallel. However, we find that existing LLMs struggle to orchestrate exploration effectively. They often spend substantial compute solving problems themselves, propose redundant directions, and terminate exploration prematurely, and these pathologies do not reduce as we scale model size. Consequently, multi-agent orchestration with existing LLMs yields only minor improvements over simple CoTs. To address this, we introduce LOrE (Learning to Orchestrate Exploration), a two-stage procedure for training an orchestrator LLM to coordinate multi-agent exploration. We first midtrain the model on synthetic rollouts designed to instill effective orchestration behaviors. We then optimize the orchestrator via multi-turn RL, combining downstream task rewards with an exploration bonus. Our 9B and 27B orchestrators trained with LOrE sustain broader exploration and continue improving performance as test-time compute scales beyond 1M tokens on research-level benchmarks in computer science, mathematics, and the natural sciences.",
+      "publishedAt": "2026-12-08T17:24:48Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13552v1",
+      "titleHash": "b40fb196d3d240b9ae58c626ec23cfcd69f64a60c4ca3f491dd41a8b3f102b33",
+      "contentHash": "13fa4a38c5861b7fa85488f0d452268fbb4033dd428e9900640ce30e6754a6b3",
+      "score": 79,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.876899663010738,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13547v1",
+      "title": "NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "The construction of Rectilinear Steiner Minimum Arborescence (RSMA) is critical in modern chip design flow. Exact RSMA methods suffer from prohibitive runtime, while heuristic RSMA methods are prone to falling into local optima. This paper proposes NeuralSkeleton, a learning-based RSMA construction method. Specifically, the RSMA skeleton is represented as a connection heatmap, and a generative model is trained to predict the heatmap given pin nets as inputs. Routing anchors are then extracted from the predicted heatmap using a routing skeleton decoding algorithm, and finally, the RSMA is constructed through a heuristic refinement process. Extensive experiments demonstrate that NeuralSkeleton significantly outperforms the well-known heuristic algorithm in terms of total wirelength, achieving an average gap of only 0.35% from the optimal solutions. Additionally, NeuralSkeleton exhibits strong generalization to both large-scale pin nets and real-world benchmarks.",
+      "publishedAt": "2026-12-08T17:22:37Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13547v1",
+      "titleHash": "cedbba0f9eb3d10e190d8535105bc90d02bdf8ec9e13b0297a5a33f39d206ac7",
+      "contentHash": "f041499ff31b2f98701db2b0b02f5bf936e5ae7467b413efe97ab0600fcfd6a2",
+      "score": 83,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8765925235662535,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13544v1",
+      "title": "Recovery, Transfer and Forgetting with On-Policy Distillation",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single model and to train performant small models by distilling from larger teachers. Yet little is known about what a student actually inherits from its teacher with OPD: how much of the teacher's expertise it acquires, how its skills change in domains it is not distilled on, and how both depend on the teacher. We present a rigorous study of OPD in a realistic experimental setting, that tests \\emph{recovery} of the teacher's expertise in the distilled domain, \\emph{transfer} of the teacher's expertise in domains the student never sees, and \\emph{forgetting} of skills that neither the teacher nor the distillation data covers. Across two model families, three domains, RL and SFT teachers, and single and multi-teacher setups we find that students \\emph{recover} over 95\\% of the teacher's expertise; without seeing a single prompt from it, significantly but partially \\emph{transfer} their teachers' expertise in other domains; and show no systematic \\emph{forgetting}. We find \\emph{recovery} is reached early and is maintained as training continues, \\emph{transfer} grows with additional steps, and longer training does not cause \\emph{forgetting}. We confirm that our findings hold for multi-teacher distillation, distillation from SFT teachers, and distilling across model sizes. We conclude that OPD is a sample-efficient and robust method, and practitioners can safely scale OPD without trading away students' other capabilities.",
+      "publishedAt": "2026-12-08T17:20:56Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13544v1",
+      "titleHash": "c64ab122883dd4a32227e8d4ed386fb1a60ae6b42669bbf1bce91b37bf319a0a",
+      "contentHash": "b0daac45c839dea222f3bfd94c9e877cb32c59ac4abcc6df32e88575379dbf23",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.8763557948453894,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13543v1",
+      "title": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "This paper investigates the uneven utilization of speech and nonspeech (sound and music) audio in large audio-language models (LALMs). Existing studies primarily evaluate audio understanding through task accuracy or examine audio-text reliance at an aggregate level, leaving audio-type-specific utilization mechanisms largely unexplored. However, high accuracy on nonspeech tasks may reflect reliance on textual priors rather than audio evidence, potentially overstating audio utilization. In this work, we investigate the speech-nonspeech utilization gap by tracing audio information from encoding to final predictions through representation probing and causal information-flow analysis in LALMs. We find that nonspeech information remains decodable after audio encoding but encounters distinct bottlenecks during language-model processing: insufficient audio-to-text integration for music and ineffective answer readout for sound. Based on these findings, we propose bottleneck-targeted adaptation (BTA), which jointly adapts early and late language-model layers using LoRA and diagnosis-guided training objectives to address the corresponding bottlenecks. Experiments across three LALMs show that BTA improves average in-distribution nonspeech accuracy and audio contribution on MMAU-Pro and MMAR by 7.0 and 3.9 percentage points, while also achieving out-of-distribution accuracy gains on AIR-Bench and largely preserving speech performance with only 43-55% of the trainable parameters required by conventional LoRA. The code is available at: https://github.com/ziqiwang0908/Not-All-Audio-Counts.",
+      "publishedAt": "2026-12-08T17:20:20Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13543v1",
+      "titleHash": "2f497af2e0798542d9857a9cf2d4b3efbc51a7ef3da51da7f71523da2fea3d29",
+      "contentHash": "5edf5f27adb36d77d1e5e4a55c044395c4d62999d27ff41ea40aad742caf5654",
+      "score": 73,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.8762714294034893,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13531v1",
+      "title": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Block diffusion language models enable KV caching and variable-length generation by replacing full-sequence bidirectional attention with fixed-size blocks that are bidirectional internally but autoregressive across them. We show that this cross-block autoregression brings the reversal curse back when a fact spans two blocks, which we call the block boundary curse. After fine-tuning three block diffusion models, reverse accuracy on the same facts drops from 68-82% within a block to at most 0.8% across blocks. Under block-causal training, no loss predicts an earlier block from later text. Reordering fixes add this loss, but models complete partly masked targets from visible fragments. By contrast, mask-based fixes let earlier blocks attend forward, but in two-stream training with clean and noisy copies, later clean blocks already read the entity and echo it back. We propose FoldBlock, a fine-tuning method that mixes unchanged documents with single-stream reverse views. Each reverse view has no clean copy and folds a subsampled, shuffled set of later sentences before a heavily masked target block. Inference adds no parameters and keeps the native block-causal mask, decoder, and prefix KV cache. On six benchmarks, FoldBlock raises overall reverse recall from 0.8-5.3% to 55.7-63.1%, beating all native-mask baselines while keeping forward recall.",
+      "publishedAt": "2026-12-08T17:12:32Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13531v1",
+      "titleHash": "f7d9c97cc28a707d8e64472a86679a6d14eb93b6bb1e9255899f6a36a03de988",
+      "contentHash": "7f573c925b0a97261cd881ac2ae8e4eeff8df8c9a6dd8e5b03472bc67f14da24",
+      "score": 83,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8751754478768515,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13667v1",
+      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing what linear probes can recover from the hidden states against the models' own answers. From each model's final layer, we extract one hidden state after the premise, the hypothesis, and at the last token of the prompt. A linear probe is trained on 4,000 balanced training examples to predict the label. On the test set, hypothesis-end balanced accuracy is 91.2% for Llama-3.1-8B-Instruct and 88.3% for Qwen2.5-7B-Instruct. Both results exceed the performance of the models' behavioral answers. Llama itself predicts No for every test item (50.0% balanced accuracy), providing a dissociation between the behavior and the representation. This is also seen with Qwen, as its answers are near chance (53%, 95% interval 50.6-55.4%). These findings show that the answer is available to a linear decoder in both models, even when it is not reflected in their answers.",
+      "publishedAt": "2026-12-08T18:46:57Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13667v1",
+      "titleHash": "c0d47e592e45e5537ab55e1a02a8798f1011e82823591b604d10156fd8fa7135",
+      "contentHash": "6923234e7bd5137dc7d1cfbc70d7fc5dfbe5357eb256e63a5e98de994ea0de47",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.8885346114829712,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13658v1",
+      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals. However, rapid literature growth and a lack of standardized reporting hinder automated information extraction. To address this, we developed a schema-based, LLM-driven WM extraction framework featuring a harmonized tract vocabulary derived from atlases, pipelines (e.g., TractSeg), and biomedical ontologies (Uberon, SNOMED CT). Evaluated on a manually annotated dataset of PubMed articles on dementia, our framework significantly improved tract extraction F1 scores by up to 18% across four of five LLMs (all q < 0.001). This demonstrates that vocabulary-guided LLM extraction can scale WM research synthesis, advancing large-scale meta-analysis.",
+      "publishedAt": "2026-12-08T18:40:24Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13658v1",
+      "titleHash": "d0a9f91878d9e1392014fd490f4c79ecca20ec6326c321b39f055f41b315059f",
+      "contentHash": "4c1d5bd3b8ea836f4dfe5177c7f57f6cc3d84ef783f578e888d254bc964b38c2",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.8876012944912551,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13623v1",
+      "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech. Each score depends on a tool, its version, and its configuration, yet published studies mostly present scores as a property of the text. As Perspective shuts down at the end of 2026 and researchers move to other instruments, we ask under which conditions published results can still be validated. We argue that a score must be identifiable (named at the version, checkpoint, or query date) and reproducible (obtainable again, or archived with its text) before its validity can be assessed. We test these conditions in three studies. First, a census of 8,215 papers with 21,729 instrument uses shows that only 11.3% of uses are identifiable and 6.8% also report the configuration needed to reproduce them; excluding in-house models, only 24% are identifiable. Second, rescoring 52 datasets with archived scores shows that proprietary instruments drift without having a version (Perspective's German scores fell by 0.32 since 2024) and that instruments hardly separate the constructs they claim to measure. Third, a survey of 177 authors shows that most recorded instrument versions but did not report them, only 37% can still reproduce their own measurements, 53% assume scores from the same instrument are comparable over time, and 23% knew of Perspective's shutdown. These findings inform ToxTrace, a reporting schema that links every score to its instrument, version or query date, configuration, and construct, and converts to existing evaluation metadata formats. We release 386 million scores on 17 million texts from 520 datasets in this schema. We discuss the results in light of AI evaluation validity, claims of measurement universality, and corporate power over evaluation infrastructure.",
+      "publishedAt": "2026-12-08T18:12:27Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13623v1",
+      "titleHash": "f9527d3d0ce94e4000bc38c94094260bae8777ae3703437acad1d143c5c7fc9e",
+      "contentHash": "2d6751f643bb6dcab06d87d4e9caad3fd6c632e41bd6e7c029993b5c5b5a9d81",
+      "score": 73,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.883629671654395,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13614v1",
+      "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, against 12.9% for GLiNER2 and 16.0% for OpenAI privacy-filter, and it is the lowest of all six models we tested in every one of the 13 languages. On every benchmark we used, it leaks less than GLiNER2 and at most half as much as OpenAI privacy-filter, including on Gretel multilingual and on nor-check, a new Norwegian benchmark. It is not best everywhere: bardsai v3 wins on Gretel English, its own training distribution, and all benchmarks are synthetic. We describe a fair evaluation protocol, report paired confidence intervals, and show where Heimdal still loses.",
+      "publishedAt": "2026-12-08T18:04:59Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13614v1",
+      "titleHash": "c9d616eaa14c028e7b2319f27f44dec52220e8364702c099fe402a8359fe5807",
+      "contentHash": "3937eaf3f98f813ba6cb25793b20ee64aa0581184939d0b9fc399c8a9f647a5d",
+      "score": 79,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.8825716887620583,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13575v1",
+      "title": "Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "The number of parameters an LLM can hold is limited by the memory capacity of the accelerators it runs on. Structures that allow parameters to be off-loaded from accelerator memory are thus valuable and have been extensively studied. Among these, the work on adding embeddings to modern LLM architectures has reached production models. Here we introduce N-gram PLE, a per-layer embedding that indexes its tables by local n-grams and reads them through per-layer, context-dependent gates. We show that it is more scalable than prior solutions, raising the 11-task downstream average by 5.4 points over a dense 1B-parameter base model vs. only 0.7 points for an equally sized Engram module. On a 1B MoE model with 4B of tables, N-gram PLE raises the average by 3.5 points vs. 1.3 for Engram with the same table size. Controlled ablations show that three choices matter: reading the tables at many layers, gating them channel by channel with the hidden state, and keying them by n-grams. A prototype serving implementation suggests the tables can live on SSD: the table lookups overlap with the first layers of the forward pass and use only a small fraction of SSD bandwidth.",
+      "publishedAt": "2026-12-08T17:40:04Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13575v1",
+      "titleHash": "a5ca89d9285defc6ea4fb5d992fd4c194e83db22ed4d2e10254113044126b9e3",
+      "contentHash": "9e5b2966568a5f9f8998c223460e9264d544d54fa0be7bf2649307869167d243",
+      "score": 79,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.8790503013671835,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13565v1",
+      "title": "WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "We present our submission to the COILD-INDIC-MT 2026 shared task, which focuses on direct translation across six pairs of Indian languages, facilitating machine translation for under-resourced Indian languages. Specifically, we participate in the unconstrained track, which permits fine-tuning of pretrained models. Within this setting, we evaluate open-source decoder-only large language models (LLMs) using zero-shot and few-shot prompting, as well as LoRA-based fine-tuning approaches. Our submitted systems are based on Sarvam-30B and Gemma-3-12B, fine-tuned jointly across 12 translation directions using native scripts. Our team, WüNLP, secured first place in the unconstrained track, achieving the best performance across all 12 translation directions. The code for our experiments is publicly available at https://github.com/formallinguist/Icon_2026.",
+      "publishedAt": "2026-12-08T17:33:00Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13565v1",
+      "titleHash": "e97dc3c90776bfdd6c6429ffa7d62e5fc1d44a13a218285f5642be1e2e5fbe31",
+      "contentHash": "d39dd71688b35928c8b6c62698d0229d42b63dd0955e8bd80a9d06aca06a058c",
+      "score": 83,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8780541533884976,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13521v1",
+      "title": "LoopWriter: Closed-Loop Requirement Learning for Generative Writing via Keypoint Mining and Ontology Evolution",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Generative writing requires models to infer objectives and constraints that are only partially expressed in a prompt and that vary across contexts while recurring across related tasks. Direct generation leaves these requirements implicit, while existing guidance commonly remains fixed in model parameters or confined to individual prompts. We formulate writing as requirement learning at two coupled levels and introduce LoopWriter, a closed loop framework that represents prompt specific objectives as instance keypoints and recurring requirements as meta keypoints organized in a task ontology. For each prompt, LoopWriter mines and retrieves instance keypoints, reconciles them with prior knowledge, and updates a reusable memory according to verification evidence. Validated regularities are incorporated into the ontology, which in turn supports prompt reinterpretation and missing keypoint construction when current guidance is incomplete. We further train LoopWriter-4B through reinforcement learning with reliability weighted keypoint rewards, enabling the model to reliably realize the selected requirements during generation. Experiments on WritingBench and HelloBench show that LoopWriter-4B achieves the highest overall scores among the evaluated systems. Further analyses show consistent model rankings across evaluators and performance comparable to human curated guidance across responders. These findings support the value of explicit, reusable task representations for generative writing.",
+      "publishedAt": "2026-12-08T17:09:08Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13521v1",
+      "titleHash": "0b192bbeb376c591c310bfb4408dc8cf97be505f7624beec956a908f84f1c4b1",
+      "contentHash": "5d798a5e1139315e60aa490ae86c939ffdb65597655d58c1dfc7293c261b2af8",
+      "score": 72,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.874698141428944,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.13471v1",
+      "title": "nanoMaternalPFN: A Family of Efficient Lightweight Tabular Foundation Models for Maternal and Perinatal Health Prediction",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Maternal and perinatal prediction in low-resource settings often has few labeled records to learn from and limited compute to deploy on. We present nanoMaternalPFN, a family of lightweight tabular foundation models with three configurations of 357K, 830K and 2.75M parameters, pretrained on synthetic tasks and predicting from labeled context records with frozen weights. We evaluate two Tiny checkpoints, pretrained on a generic prior and on a 70% maternal-informed prior mixture, against single-estimator TabPFN v2 on eight retrospective tasks from seven source cohorts, with 16-64 labeled records per task. Both Tiny checkpoints had AUROC close to TabPFN v2: +0.41 points for Tiny Generic (cohort-level 95% CI -3.42 to +4.23) and -0.05 points for Tiny Mix70 (95% CI -2.54 to +2.43). TabPFN v2 achieved higher observed accuracy and lower Brier score and calibration error. On the same x86-64 CPU under PyTorch, Tiny Generic ran warmed predictions in 6.01 ms versus 66.38 ms, reached a first prediction in 1.20 s versus 3.22 s, and used 283 MiB versus 527 MiB of peak memory. Run with ONNX Runtime, with predictions unchanged, it needed 0.34 s and 121 MiB from a 1.45 MB checkpoint. These results support few-label ranking at low CPU cost, not clinical risk estimation. Code and evaluation evidence: https://github.com/HELPMUMCHATBOT/nanoMaternalPFN",
+      "publishedAt": "2026-12-08T16:30:08Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.13471v1",
+      "titleHash": "b7fa0d4bc29ff309162bc5ff2420fcba48fe59916aacaf83d9323e35726f995b",
+      "contentHash": "8ab7e84a045692ea500e54ac35baa74cc86c4419e239543d0bd9843e824ed70a",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.8692417386981056,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "https://liljedue.dk/blog/maximum-subarray-sum/",
+      "title": "From Sequential to Parallel Maximum Subarray Sum",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "athas",
+      "publishedAt": "2026-12-08T06:55:39.486-06:00",
+      "engagement": 7,
+      "tags": [
+        "programming",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://liljedue.dk/blog/maximum-subarray-sum",
+      "titleHash": "3a9ff0973967174f74713a79b66608a677cf456963dd3233557704f3e8ff0a26",
+      "contentHash": "3a9ff0973967174f74713a79b66608a677cf456963dd3233557704f3e8ff0a26",
+      "score": 53,
+      "breakdown": {
+        "relevance": 0.3,
+        "authority": 0.8,
+        "timeliness": 0.8398376151120271,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
+      "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Everyone says anyone can code now. Nobody talks about what happens 20 minutes later, when the app...",
+      "author": "CatNight A",
+      "publishedAt": "2026-12-08T10:07:41Z",
+      "engagement": 112,
+      "tags": [
+        "discuss",
+        "ai",
+        "productivity",
+        "beginners",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
+      "titleHash": "ff528abaf75f9e02673b43046dc8f2e3b67569068fb960ff2b58d32439a1ea73",
+      "contentHash": "244681f589b72af85269c44bcfc001aa8a40eaa489cd1e1047cd43a746681a51",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.6,
+        "timeliness": 0.8175048887085787,
+        "engagement": 0.6843594811611399
+      }
+    },
+    {
+      "url": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4",
+      "title": "Who Tests the Tests? Building an Open Source Test Quality Analyzer",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Nowadays there are a lot of tools to help teams check the quality of the code they are building, and...",
+      "author": "Alicia Marianne Gonçalves",
+      "publishedAt": "2026-12-07T20:52:40Z",
+      "engagement": 57,
+      "tags": [
+        "testing",
+        "opensource",
+        "ai",
+        "devops",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4",
+      "titleHash": "df54e27e8e56e26e2201ca1c4a8c62126cd4f39546549a2d57ff0b3037f023b1",
+      "contentHash": "99027aa386841f4ed5871e8eee4c72085dddee5eb95ea51f56cb59b77cf5e83e",
+      "score": 56,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.6,
+        "timeliness": 0.7196002671576588,
+        "engagement": 0.5878093311876458
+      }
+    },
+    {
+      "url": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k",
+      "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Two event briefs pass through the same browser AI feature. The first mentions a venue and date. The...",
+      "author": "Raju Dandigam",
+      "publishedAt": "2026-12-07T14:55:00Z",
+      "engagement": 59,
+      "tags": [
+        "ai",
+        "webdev",
+        "typescript",
+        "performance",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k",
+      "titleHash": "3af8b8ffbac5f102f6f62249537c1c92483c82c9d6d5138db5a8864825e74735",
+      "contentHash": "a37f6ed0826f6f1131bc72a21622bc93075c738ad4e67fb82bb9a851eebfd9ce",
+      "score": 55,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.6,
+        "timeliness": 0.6794665420726713,
+        "engagement": 0.5927170834612145
+      }
+    },
+    {
+      "url": "https://dev.to/tokenlat/your-agent-passed-every-check-because-your-checks-never-ran-3pi9",
+      "title": "Your agent passed every check — because your checks never ran",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "An order agent had one rule that mattered: any refund above 500 goes to manual review before it is...",
+      "author": "TokenLat",
+      "publishedAt": "2026-12-08T13:00:00Z",
+      "engagement": 30,
+      "tags": [
+        "agents",
+        "llm",
+        "ai",
+        "testing",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/tokenlat/your-agent-passed-every-check-because-your-checks-never-ran-3pi9",
+      "titleHash": "c8cff20a60787029157d17d14da6370c5b48b03a2e0588703d027c68dc9ec2c2",
+      "contentHash": "66bd114a9ca5796e4b73acc62569604b3af0d29c590976e9ea8c1f37c7dc5eee",
+      "score": 69,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.6,
+        "timeliness": 0.8404229011175248,
+        "engagement": 0.49712056461142423
+      }
+    },
+    {
+      "url": "https://dev.to/gde/embeddinggemma-2-on-the-intel-xe-gpu-you-already-have-5e9c",
+      "title": "EmbeddingGemma 2 on the Intel Xe GPU You Already Have",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "EmbeddingGemma 2 runs on the Iris Xe GPU of a Core i5-1340P laptop through llama.cpp's Vulkan backend. With flash attention on, a 6,898-token document came back 73% similar to the reference with no error. With it off, every embedding matches the reference as closely as the CPU does, at 1.34x to 1.76x the CPU's speed.",
+      "author": "xbill",
+      "publishedAt": "2026-12-08T14:11:02Z",
+      "engagement": 18,
+      "tags": [
+        "gemma",
+        "embeddings",
+        "vulkan",
+        "llm",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/gde/embeddinggemma-2-on-the-intel-xe-gpu-you-already-have-5e9c",
+      "titleHash": "b19dbc114582829da48074e66bb24c8df5abe49ef1f4e07f36311a09afae29c4",
+      "contentHash": "dcb120a8f3a69cc4eafc0ead0ac4292bdd223927aa64f7d34fd74001f2f17226",
+      "score": 56,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.6,
+        "timeliness": 0.8500562888679566,
+        "engagement": 0.4262512003176096
+      }
+    },
+    {
+      "url": "https://dev.to/rit_the_coder/agentic-ai-vs-a-single-llm-call-real-numbers-on-240-invoice-checks-38k",
+      "title": "Agentic AI vs a Single LLM Call: Real Numbers on 240 Invoice Checks",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "A clean invoice was sent to a human reviewer because a language model added three numbers and got...",
+      "author": "Ritesh Totlani",
+      "publishedAt": "2026-12-07T08:27:41Z",
+      "engagement": 15,
+      "tags": [
+        "ai",
+        "agents",
+        "python",
+        "llm",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/rit_the_coder/agentic-ai-vs-a-single-llm-call-real-numbers-on-240-invoice-checks-38k",
+      "titleHash": "d835f5e55c9f56fc8052d66f0e386add8a4f8c91e70b9df382efaaec5d090087",
+      "contentHash": "6a56d070b5670726fd24da471059c6c9051a682a1385bf78ef77090b1ff2e168",
+      "score": 70,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.6,
+        "timeliness": 0.6385262259950768,
+        "engagement": 0.4013733275519749
+      }
+    },
+    {
+      "url": "https://dev.to/himanshu_748/using-gmi-cloud-in-llamaindex-i-built-llama-index-llms-gmicloud-so-the-defaults-are-right-30o9",
+      "title": "Using GMI Cloud in LlamaIndex: I built llama-index-llms-gmicloud so the defaults are right",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "GMI Cloud's inference API speaks the OpenAI chat completions format, so you can already point...",
+      "author": "Himanshu Kumar",
+      "publishedAt": "2026-12-08T03:59:33Z",
+      "engagement": 9,
+      "tags": [
+        "llamaindex",
+        "python",
+        "ai",
+        "llm",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/himanshu_748/using-gmi-cloud-in-llamaindex-i-built-llama-index-llms-gmicloud-so-the-defaults-are-right-30o9",
+      "titleHash": "c6784da63d218d2af59e077b9dc34773f180087adb1648cf5adb5dc456bfab9a",
+      "contentHash": "89a0358ca8a04e06e8166c93eb6fb48c5c4fa99445ae0827bb0c7d0b72720c83",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.6,
+        "timeliness": 0.7706155536320811,
+        "engagement": 0.3333333333333333
+      }
+    },
+    {
+      "url": "https://dev.to/aiengfoundry/ai-agent-cost-control-token-budgets-caching-and-model-routing-in-net-2aj9",
+      "title": "AI Agent Cost Control: Token Budgets, Caching and Model Routing in .NET",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Same 59 questions, same retrieval, same prompt. Two models:      qwen2.5:7b  qwen3:8b with reasoning...",
+      "author": "AI Engineering Foundry",
+      "publishedAt": "2026-12-08T06:33:24Z",
+      "engagement": 5,
+      "tags": [
+        "dotnet",
+        "ai",
+        "llm",
+        "csharp",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/aiengfoundry/ai-agent-cost-control-token-budgets-caching-and-model-routing-in-net-2aj9",
+      "titleHash": "e9d845cab2f987b86f6738fc8a8aee7c105e502a4a4633608574b221dd7049ec",
+      "contentHash": "1727a2d9fd6907c9d2648e769fcdf3d299162497e89ed9341718f52e4f024211",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.6,
+        "timeliness": 0.7898752025713172,
+        "engagement": 0.25938375012788123
+      }
+    },
+    {
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "image-text-to-text · 520 likes · 2251329 downloads",
+      "engagement": 520,
+      "tags": [
+        "model",
+        "image-text-to-text"
+      ],
+      "normalizedUrl": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "titleHash": "bbbdd4710515eca628fafb90073a232c1a7479920ac0d0fe33a3067476992e53",
+      "contentHash": "5be8c142d2d0e98a208a23757c39ab5598452091134127de367df58ebbbefe10",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.9056125744331749
+      }
+    },
+    {
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+      "title": "CohereLabs/cohere-transcribe-2.0-nano",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "automatic-speech-recognition · 287 likes · 2871 downloads",
+      "engagement": 287,
+      "tags": [
+        "model",
+        "automatic-speech-recognition"
+      ],
+      "normalizedUrl": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+      "titleHash": "ac5d011cce4d167a608148e609d5b0179974dbf0f7fdb1e49acfd72cec247659",
+      "contentHash": "72f8fa893fd989ac1de0742e82096695373d8cd5da23c63ebe13e46c11f3d52e",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.8197974959197437
+      }
+    }
+  ]
+}
