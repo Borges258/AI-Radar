@@ -1,0 +1,950 @@
+{
+  "date": "2026-12-13",
+  "stats": {
+    "scraped": 170,
+    "deduped": 34,
+    "scored": 34
+  },
+  "summary": "今日资讯聚焦AI技术底层与医疗应用。重点推荐C++手写CPU推理引擎及免费LLM API，满足低成本开发需求；深入探讨临床LLM微调方法对比；同时关注AI代理破解HDMI加密带来的安全警示，平衡技术创新与风险。",
+  "recommendations": [
+    {
+      "url": "https://github.com/rithvik-708/turbo.cpp",
+      "title": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "Hi HN, I&#x27;m a final-year undergrad. I wrote Turbo.cpp to understand CPU inference from the bottom up: a GGUF loader, a tokenizer, the Llama forward pass, and quantized Q4_K&#x2F;Q6_K dot-product kernels written by hand with AVX2 intrinsics. It uses no third-party libraries.<p>I benchmarked it against llama.cpp (commit 9a0a0c9, native build) on my laptop (i7-13620H, 6P+4E cores). Both run the same Llama-3.2-3B-Instruct Q4_K_M GGUF with identical token IDs. Two small harnesses call each library the same way. Both runs were interleaved and repeated 5 times.<p>Where it does well:<p>Decode after a 512-token prompt, 8 threads: 19.5 tok&#x2F;s vs 15.5 for llama.cpp.<p>Best decode with a short prompt: 25.0 tok&#x2F;s at 12 threads, vs llama.cpp&#x27;s best of 19.6 tok&#x2F;s at 6 threads. At 16 threads (including the 4 E-cores) it&#x27;s 21.8 vs 12.8 tok&#x2F;s. Turbo splits rows between threads dynamically, so the slower E-cores don&#x27;t hold everyone up.<p>WikiText-2 perplexity is 10.798 vs llama.cpp&#x27;s 10.796 (40 chunks of 512 tokens, scored the same way as llama-perplexity).<p>Peak RSS is 2.47 GB vs 3.59 GB.<p>The fused kernels decode 4.5x faster than the dequantize-to-FP32-then-dot path (there&#x27;s a runtime switch to compare them).\nOn bandwidth: 25.0 tok&#x2F;s × 2.02 GB of weights comes to about 50.5 GB&#x2F;s, against 53 GB&#x2F;s measured with STREAM Copy on this machine. That&#x27;s roughly 95%, but it&#x27;s an estimate. It assumes the whole file is read for every token. That is close to true here because Llama-3.2 ties its embeddings, so the Q6_K output matrix is read each token. It also ignores KV-cache traffic.<p>Where it&#x27;s worse, and needs improvement :<p>Prompt processing is 2.2x slower (47.8 vs 106.1 tok&#x2F;s), so time to first token on a 512-token prompt is 10.7 s vs 4.8 s. My prefill path is basically decode run in batches and doesn&#x27;t do proper GEMM tiling yet.<p>Decode falls off with context. llama.cpp is ahead from about 2k tokens on, and at 8k it&#x27;s 1.73 vs 4.42 tok&#x2F;s. The KV cache is FP32 and attention isn&#x27;t optimized.\nIt needs AVX2 (there&#x27;s no scalar fallback) and it only supports Llama-family models.<p>So it beats llama.cpp at short-context decode on this one laptop, and loses at almost everything else. The most useful thing I learned was how much of decode speed depends on keeping the memory bus busy and on not letting E-cores become stragglers.<p>The repo has the benchmark scripts and raw output files if you want to reproduce it. I&#x27;d especially like feedback on the prefill path, which is the obvious next thing to fix.<p>This is the Repo : <a href=\"https:&#x2F;&#x2F;github.com&#x2F;rithvik-708&#x2F;turbo.cpp\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;rithvik-708&#x2F;turbo.cpp</a>",
+      "author": "mannerithvik708",
+      "publishedAt": "2026-12-12T16:12:51Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/rithvik-708/turbo.cpp",
+      "titleHash": "38a718762bd50a36d3f64cd12e1a2e891e382d1069fea98b12dbfd436df2ac59",
+      "contentHash": "86a822c8e2de4393cda63524587efc0aeff6b79fc11dd534882cbb2455ccc9ad",
+      "score": 80,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.8445813159248121,
+        "engagement": 0.20068666377598746
+      },
+      "rank": 1,
+      "reasons": [
+        "底层AVX2优化，CPU高效推理利器"
+      ],
+      "overview": "介绍Turbo.cpp项目，一个基于C++20和AVX2指令集实现的LLM CPU推理引擎。该项目包含GGUF加载器和量化支持，旨在通过底层代码理解并优化非GPU环境下的模型推理性能。"
+    },
+    {
+      "url": "https://kado.so",
+      "title": "Show HN: Kado–A free, ad-supported LLM API for consumer app developers",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "Hey HN! Vaishnav here again.<p>We posted Kado here a few months ago when we were building free search. We learned that people who want free search also want free LLMs.<p>So we built just that. Kado gives you a free, OpenAI compatible API that gives you DeepSeek V4.1 Flash. We also provide free web search, and hope to add to the roster as we can.<p>We will monetize with ads later. We have this new concept of &quot;value advertising&quot;, which is how we think ads will work in the future. Say you&#x27;re building a travel assistant. Someone asks for hotels in SF under $200 a night. We&#x27;ll make a deal with (say) Marriott to give the user a discounted rate (say, 180$) and show it to the agent. If the agent thinks it&#x27;s the best offer, the agent shows it to the user. If not (say another hotel is at 120$ and is just as good), the agent just ignores the ad.<p>If you instead ask to explain recursion, or how to bypass kado&#x27;s limits (someone actually did this :D), we inject nothing.<p>We&#x27;ll also share ad revenue with the developers.<p>You can try it with the OpenAI SDK by changing the base URL, using a Kado key and passing an opaque identifier for each user. We use that identifier to give each user their own usage limits.<p>Quickstart: <a href=\"https:&#x2F;&#x2F;kado.so&#x2F;docs\" rel=\"nofollow\">https:&#x2F;&#x2F;kado.so&#x2F;docs</a><p>I know people on here are not gonna like the ads, but I love the HN community so wanted to share it here regardless. Thoughts?",
+      "author": "vaishnavsm",
+      "publishedAt": "2026-12-12T14:17:36Z",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://kado.so/",
+      "titleHash": "19800bfb166efc393f3bec5ef599fbacdf1ad750c4a19d2e302472de7333e18d",
+      "contentHash": "a7ffff1686b63271f168f8a59952e9794d468ce566df838453c51d2f3c5f8d30",
+      "score": 76,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.8291068798819324,
+        "engagement": 0.23299000144533963
+      },
+      "rank": 2,
+      "reasons": [
+        "免费API接口，大幅降低开发成本"
+      ],
+      "overview": "发布Kado项目，这是一款面向消费者应用开发者的免费LLM API接口。该服务采用广告支持的商业模式，旨在降低开发者使用大模型的成本，为初创团队和个人提供无需付费的高可用LLM接入方案。"
+    },
+    {
+      "url": "https://www.jmir.org/2025/1/e76048",
+      "title": "Comparison of Fine-Tuning Methods for LLMs in Clinical Medicine by SFT and DPO",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "teleforce",
+      "publishedAt": "2026-12-12T17:21:53Z",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.jmir.org/2025/1/e76048",
+      "titleHash": "55d2cc07ce6f1b14a0e878d247cfc577e83938fd959e12c1c0b618bcee2d5377",
+      "contentHash": "55d2cc07ce6f1b14a0e878d247cfc577e83938fd959e12c1c0b618bcee2d5377",
+      "score": 69,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.8539882819158113,
+        "engagement": 0.23299000144533963
+      },
+      "rank": 3,
+      "reasons": [
+        "临床微调对比，助选最佳优化策略"
+      ],
+      "overview": "分析并比较了监督微调（SFT）与直接偏好优化（DPO）两种LLM微调方法在临床医学场景中的应用效果。研究探讨不同微调策略对模型理解专业医学知识及生成准确临床建议的具体影响。"
+    },
+    {
+      "url": "https://www.manning.com/books/llm-customization-and-fine-tuning",
+      "title": "LLM Customization and Fine-Tuning",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "teleforce",
+      "publishedAt": "2026-12-12T17:14:38Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.manning.com/books/llm-customization-and-fine-tuning",
+      "titleHash": "40eacfe1044d50d0ad3528af7d9b07030941a47109e7dcaea7d84ce9c3e9b20f",
+      "contentHash": "40eacfe1044d50d0ad3528af7d9b07030941a47109e7dcaea7d84ce9c3e9b20f",
+      "score": 69,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.8529954401136849,
+        "engagement": 0.20068666377598746
+      },
+      "rank": 4,
+      "reasons": [
+        "实操微调指南，适配垂直业务场景"
+      ],
+      "overview": "详解LLM定制化与微调技术的实施指南，涵盖参数高效微调及全量微调策略。内容适合希望将通用大模型适配到特定垂直领域或私有数据场景中的技术开发者与架构师参考使用。"
+    },
+    {
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "xnx",
+      "publishedAt": "2026-12-12T21:18:38Z",
+      "engagement": 17,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+      "titleHash": "3e12d112c1979ffe8ec1d94cd74055d04989ef7a1cbbd477de5c4af2dd8b6d4e",
+      "contentHash": "3e12d112c1979ffe8ec1d94cd74055d04989ef7a1cbbd477de5c4af2dd8b6d4e",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8870525135331024,
+        "engagement": 0.4184241683677687
+      },
+      "rank": 5,
+      "reasons": [
+        "揭示HDCP漏洞，警示硬件安全风险"
+      ],
+      "overview": "报道AI代理利用从303款显示器中获取的密钥成功破解HDMI的HDCP 2.x加密协议。该安全漏洞揭示了硬件指纹管理缺陷，可能影响流媒体内容的版权保护及数字内容分发安全性。"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tuct",
+      "publishedAt": "2026-12-12T18:35:46Z",
+      "engagement": 104,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/tuct/alpstuga-esphome",
+      "titleHash": "f561a74dcebd11263cc3e39af6b1c56a62fe3a35dd56c463152f9702345fa0b1",
+      "contentHash": "f561a74dcebd11263cc3e39af6b1c56a62fe3a35dd56c463152f9702345fa0b1",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8641722458121274,
+        "engagement": 0.673729766356646
+      }
+    },
+    {
+      "url": "https://100toolkit.com/blog/uvb-76/",
+      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "defly",
+      "publishedAt": "2026-12-12T21:12:56Z",
+      "engagement": 50,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://100toolkit.com/blog/uvb-76",
+      "titleHash": "3022ce59221e8692ee076d8aa6dd653f4abc9cd1a279452f7074089545cea26d",
+      "contentHash": "3022ce59221e8692ee076d8aa6dd653f4abc9cd1a279452f7074089545cea26d",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8862416134971026,
+        "engagement": 0.569190058699312
+      }
+    },
+    {
+      "url": "https://twitter.com/kjaved_/status/2131425163702874339",
+      "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "thoughtpeddler",
+      "publishedAt": "2026-12-12T22:03:58Z",
+      "engagement": 30,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://twitter.com/kjaved_/status/2131425163702874339",
+      "titleHash": "d5647a38c2f3f5e0735ff20fa7caf8bab7633ef97a382b518bec1af48b0c2965",
+      "contentHash": "d5647a38c2f3f5e0735ff20fa7caf8bab7633ef97a382b518bec1af48b0c2965",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8935282495207889,
+        "engagement": 0.49712056461142423
+      }
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "thevilish",
+      "publishedAt": "2026-12-12T18:52:38Z",
+      "engagement": 25,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
+      "titleHash": "b9a57f5f11ef8b3d951aef6d82279bf7264a2e15d9c0409dcd38d673b02e5222",
+      "contentHash": "b9a57f5f11ef8b3d951aef6d82279bf7264a2e15d9c0409dcd38d673b02e5222",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8665140958536286,
+        "engagement": 0.4716577826569393
+      }
+    },
+    {
+      "url": "https://cribbinsb.github.io/nanocodec/",
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bernandocribben",
+      "publishedAt": "2026-12-12T16:36:49Z",
+      "engagement": 20,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://cribbinsb.github.io/nanocodec",
+      "titleHash": "ba7e3955c4ad2d882ae12fe13d8fcd7ff9f318e83af4596384ac01579a527d88",
+      "contentHash": "ba7e3955c4ad2d882ae12fe13d8fcd7ff9f318e83af4596384ac01579a527d88",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8478353824159353,
+        "engagement": 0.44073976491130645
+      }
+    },
+    {
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "xnx",
+      "publishedAt": "2026-12-12T21:18:38Z",
+      "engagement": 17,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+      "titleHash": "3e12d112c1979ffe8ec1d94cd74055d04989ef7a1cbbd477de5c4af2dd8b6d4e",
+      "contentHash": "3e12d112c1979ffe8ec1d94cd74055d04989ef7a1cbbd477de5c4af2dd8b6d4e",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8870525135331024,
+        "engagement": 0.4184241683677687
+      }
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/AI_effect",
+      "title": "AI Effect",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "thunderbong",
+      "publishedAt": "2026-12-13T02:41:12Z",
+      "engagement": 10,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://en.wikipedia.org/wiki/AI_effect",
+      "titleHash": "eb930f3562c325e87bd099924c27672ef2bdc8d1d03dfd90f89f86683b492fd7",
+      "contentHash": "eb930f3562c325e87bd099924c27672ef2bdc8d1d03dfd90f89f86683b492fd7",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9341716896612164,
+        "engagement": 0.34713089505274164
+      }
+    },
+    {
+      "url": "https://www.ibtimes.com/air-force-restricts-platform-one-over-code-dependencies-3810786",
+      "title": "An AI Firm Found Chinese Code in 22 Security-Vetted US Military SW Packages",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "firesteelrain",
+      "publishedAt": "2026-12-13T02:51:49Z",
+      "engagement": 10,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.ibtimes.com/air-force-restricts-platform-one-over-code-dependencies-3810786",
+      "titleHash": "ee202d7ae90f877bcda23827c85b506cf4e48e9c4a78f9467ddfdc9ddcbca42a",
+      "contentHash": "ee202d7ae90f877bcda23827c85b506cf4e48e9c4a78f9467ddfdc9ddcbca42a",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9357643624141673,
+        "engagement": 0.34713089505274164
+      }
+    },
+    {
+      "url": "https://smist08.wordpress.com/2026/12/11/asahi-linux-on-an-m1-macbook-air/",
+      "title": "Asahi Linux on an M1 MacBook Air",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ingve",
+      "publishedAt": "2026-12-12T17:23:12Z",
+      "engagement": 10,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://smist08.wordpress.com/2026/12/11/asahi-linux-on-an-m1-macbook-air",
+      "titleHash": "d24330dda1fb5368b40859347ad80cfde98132d8bc29f3d0587f5a190806da0b",
+      "contentHash": "d24330dda1fb5368b40859347ad80cfde98132d8bc29f3d0587f5a190806da0b",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8541687146548856,
+        "engagement": 0.34713089505274164
+      }
+    },
+    {
+      "url": "https://www.rnz.co.nz/life/relationships/family/human-babies-are-better-than-ai-at-learning-language",
+      "title": "Human babies are better than AI at learning language",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "billybuckwheat",
+      "publishedAt": "2026-12-13T04:44:17Z",
+      "engagement": 9,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.rnz.co.nz/life/relationships/family/human-babies-are-better-than-ai-at-learning-language",
+      "titleHash": "f5e051c6c3240437a19ce9bfd89d1bca1efc0c082d8645d36f022874a4aec785",
+      "contentHash": "f5e051c6c3240437a19ce9bfd89d1bca1efc0c082d8645d36f022874a4aec785",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.952803846131652,
+        "engagement": 0.3333333333333333
+      }
+    },
+    {
+      "url": "https://tech.slashdot.org/story/26/12/12/0554208/since-ai-first-promise-duolingo-stock-plummets-68-investors-sue",
+      "title": "Since 'AI-First' Promise, Duolingo Stock Plummets 68%. Investors Sue",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "SockThief",
+      "publishedAt": "2026-12-12T19:11:27Z",
+      "engagement": 8,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://tech.slashdot.org/story/26/12/12/0554208/since-ai-first-promise-duolingo-stock-plummets-68-investors-sue",
+      "titleHash": "6ee17e7454246a649d2d95c2bec3ada231a03cfbae67948d9aca1876be5c341c",
+      "contentHash": "6ee17e7454246a649d2d95c2bec3ada231a03cfbae67948d9aca1876be5c341c",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8691341833964839,
+        "engagement": 0.318080836479775
+      }
+    },
+    {
+      "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+      "title": "The Superpowers plugin is probably making your AI coding agent worse",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rhiever",
+      "publishedAt": "2026-12-13T00:33:44Z",
+      "engagement": 8,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent",
+      "titleHash": "86788ea9b9ffde9a9412f3d459cc737ad71fed8e9a25d6a53d32c8f36dc7e76b",
+      "contentHash": "86788ea9b9ffde9a9412f3d459cc737ad71fed8e9a25d6a53d32c8f36dc7e76b",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9152599494893329,
+        "engagement": 0.318080836479775
+      }
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gargan",
+      "publishedAt": "2026-12-13T07:24:56Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "titleHash": "b6e879ef061e6223b3e21de1d3921ac41ca328b696bc673a19f5810a51bbcf53",
+      "contentHash": "b6e879ef061e6223b3e21de1d3921ac41ca328b696bc673a19f5810a51bbcf53",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.977682979330232,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://www.euronews.com/2026/12/12/stop-being-obsessed-with-the-two-ai-superpowers-says-former-google-china-president",
+      "title": "'Stop being obsessed' with the two AI Superpowers",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jruohonen",
+      "publishedAt": "2026-12-12T20:23:04Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.euronews.com/2026/12/12/stop-being-obsessed-with-the-two-ai-superpowers-says-former-google-china-president",
+      "titleHash": "17a7c225566430bca27958344f9a581114d8736283e039e00e217d141f240eae",
+      "contentHash": "17a7c225566430bca27958344f9a581114d8736283e039e00e217d141f240eae",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8791789596091307,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://www.the-independent.com/tech/anthropic-ai-risk-claude-rsi-amodei-b3100876.html",
+      "title": "Anthropic upgrades 'catastrophic risk' assessment for AI",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "nrsapt",
+      "publishedAt": "2026-12-12T12:32:32Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.the-independent.com/tech/anthropic-ai-risk-claude-rsi-amodei-b3100876.html",
+      "titleHash": "52d05caedac913d97250d60858cdda59f980812ca69b20d05a74a3e3341ca769",
+      "contentHash": "52d05caedac913d97250d60858cdda59f980812ca69b20d05a74a3e3341ca769",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8152469322882503,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html",
+      "title": "Meta to Ban Third-Party AI Agents via WhatsApp",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "kennethologist",
+      "publishedAt": "2026-12-13T03:32:38Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html",
+      "titleHash": "f3df0c93cbdb30e8ba2c0b9fe150195b5fdae2d767681984c936093cddca825f",
+      "contentHash": "f3df0c93cbdb30e8ba2c0b9fe150195b5fdae2d767681984c936093cddca825f",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9419128547759352,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://www.datagubbe.se/aisludge/",
+      "title": "Paintings, Creative Destruction and Generative AI",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "notfried",
+      "publishedAt": "2026-12-12T20:55:17Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.datagubbe.se/aisludge",
+      "titleHash": "6f522cc353d07c173c444488e5772cac92c5ead6bf5ce25f6c8aeb072baa8380",
+      "contentHash": "6f522cc353d07c173c444488e5772cac92c5ead6bf5ce25f6c8aeb072baa8380",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8837353671542257,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
+      "title": "Character.ai may have chat data from over 100M young users, watchdog says",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "thm",
+      "publishedAt": "2026-12-12T20:26:44Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11",
+      "titleHash": "7d2e11393dee52c4f37da830e3037020cba79752f23888ec6ff9e4e5fff6ad38",
+      "contentHash": "7d2e11393dee52c4f37da830e3037020cba79752f23888ec6ff9e4e5fff6ad38",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8796963497978492,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50866437",
+      "title": "Ask HN: How do you even read through the plan generated by LLMs?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "LLMs generate mountains of text, without a coherent flow. The sentences read like instructions list. The terminology it uses makes me question my judgement.<p>How do you go about approving the plan?\nDo you discuss beforehand, and again afterwards?\nDo you just discuss once, either before or after and the let it rip?\nHow do you make sure that it generates what it plans, and even more importantly that it plans to generate what you want?<p>Curious how you are managing this, what has worked well for you?",
+      "author": "joddystreet",
+      "publishedAt": "2026-12-12T15:39:03Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50866437",
+      "titleHash": "cbbe28fe436b863460d0812cf8f2f0b7f3b5afb4fcd44139c3a9c1d5b480626e",
+      "contentHash": "7a55b822dda0a09b6440d4cb9e24c7bd6fbe6aef44270cf61dabb4c7aec20ed9",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.8400133530851506,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "title": "US and Chinese LLMs Build on Each Other",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ibobev",
+      "publishedAt": "2026-12-12T15:21:53Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "titleHash": "1b00a71735985efd29075d67482c44abe9891e038cb4fb6234b463c8a2935209",
+      "contentHash": "1b00a71735985efd29075d67482c44abe9891e038cb4fb6234b463c8a2935209",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8377028002479029,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://urbit.org/blog/llms-on-urbit",
+      "title": "LLMs on Urbit",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "thinkingemote",
+      "publishedAt": "2026-12-12T18:10:34Z",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://urbit.org/blog/llms-on-urbit",
+      "titleHash": "9c23d34467ac9dd7b70868c2a3d6369ecab713a9aa683e8fbce5d3b17d6f80d6",
+      "contentHash": "9c23d34467ac9dd7b70868c2a3d6369ecab713a9aa683e8fbce5d3b17d6f80d6",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8606851421265977,
+        "engagement": 0.23299000144533963
+      }
+    },
+    {
+      "url": "https://github.com/NotYuSheng/TracePcap",
+      "title": "Show HN: TracePcap – Self-hosted PCAP forensics with Suricata and local LLMs",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "NotYuSheng",
+      "publishedAt": "2026-12-13T01:14:04Z",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/NotYuSheng/TracePcap",
+      "titleHash": "bf7473a52428b054ddf50a85011556aa0424355d2797da8a69262819a8a60295",
+      "contentHash": "bf7473a52428b054ddf50a85011556aa0424355d2797da8a69262819a8a60295",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9212022733510148,
+        "engagement": 0.23299000144533963
+      }
+    },
+    {
+      "url": "https://www.jmir.org/2025/1/e76048",
+      "title": "Comparison of Fine-Tuning Methods for LLMs in Clinical Medicine by SFT and DPO",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "teleforce",
+      "publishedAt": "2026-12-12T17:21:53Z",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.jmir.org/2025/1/e76048",
+      "titleHash": "55d2cc07ce6f1b14a0e878d247cfc577e83938fd959e12c1c0b618bcee2d5377",
+      "contentHash": "55d2cc07ce6f1b14a0e878d247cfc577e83938fd959e12c1c0b618bcee2d5377",
+      "score": 69,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.8539882819158113,
+        "engagement": 0.23299000144533963
+      }
+    },
+    {
+      "url": "https://kado.so",
+      "title": "Show HN: Kado–A free, ad-supported LLM API for consumer app developers",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "Hey HN! Vaishnav here again.<p>We posted Kado here a few months ago when we were building free search. We learned that people who want free search also want free LLMs.<p>So we built just that. Kado gives you a free, OpenAI compatible API that gives you DeepSeek V4.1 Flash. We also provide free web search, and hope to add to the roster as we can.<p>We will monetize with ads later. We have this new concept of &quot;value advertising&quot;, which is how we think ads will work in the future. Say you&#x27;re building a travel assistant. Someone asks for hotels in SF under $200 a night. We&#x27;ll make a deal with (say) Marriott to give the user a discounted rate (say, 180$) and show it to the agent. If the agent thinks it&#x27;s the best offer, the agent shows it to the user. If not (say another hotel is at 120$ and is just as good), the agent just ignores the ad.<p>If you instead ask to explain recursion, or how to bypass kado&#x27;s limits (someone actually did this :D), we inject nothing.<p>We&#x27;ll also share ad revenue with the developers.<p>You can try it with the OpenAI SDK by changing the base URL, using a Kado key and passing an opaque identifier for each user. We use that identifier to give each user their own usage limits.<p>Quickstart: <a href=\"https:&#x2F;&#x2F;kado.so&#x2F;docs\" rel=\"nofollow\">https:&#x2F;&#x2F;kado.so&#x2F;docs</a><p>I know people on here are not gonna like the ads, but I love the HN community so wanted to share it here regardless. Thoughts?",
+      "author": "vaishnavsm",
+      "publishedAt": "2026-12-12T14:17:36Z",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://kado.so/",
+      "titleHash": "19800bfb166efc393f3bec5ef599fbacdf1ad750c4a19d2e302472de7333e18d",
+      "contentHash": "a7ffff1686b63271f168f8a59952e9794d468ce566df838453c51d2f3c5f8d30",
+      "score": 76,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.8291068798819324,
+        "engagement": 0.23299000144533963
+      }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=aDiFBrINouA",
+      "title": "Jonathan Blow on Why LLMs Can't Reason About Code [video]",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "e12e",
+      "publishedAt": "2026-12-13T02:32:33Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.youtube.com/watch?v=aDiFBrINouA",
+      "titleHash": "862311507cbd2839d825726c67000934fe7978263a0e2e809002ad621f64c940",
+      "contentHash": "862311507cbd2839d825726c67000934fe7978263a0e2e809002ad621f64c940",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9328760506496959,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://www.manning.com/books/llm-customization-and-fine-tuning",
+      "title": "LLM Customization and Fine-Tuning",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "teleforce",
+      "publishedAt": "2026-12-12T17:14:38Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.manning.com/books/llm-customization-and-fine-tuning",
+      "titleHash": "40eacfe1044d50d0ad3528af7d9b07030941a47109e7dcaea7d84ce9c3e9b20f",
+      "contentHash": "40eacfe1044d50d0ad3528af7d9b07030941a47109e7dcaea7d84ce9c3e9b20f",
+      "score": 69,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.8529954401136849,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://github.com/rithvik-708/turbo.cpp",
+      "title": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "Hi HN, I&#x27;m a final-year undergrad. I wrote Turbo.cpp to understand CPU inference from the bottom up: a GGUF loader, a tokenizer, the Llama forward pass, and quantized Q4_K&#x2F;Q6_K dot-product kernels written by hand with AVX2 intrinsics. It uses no third-party libraries.<p>I benchmarked it against llama.cpp (commit 9a0a0c9, native build) on my laptop (i7-13620H, 6P+4E cores). Both run the same Llama-3.2-3B-Instruct Q4_K_M GGUF with identical token IDs. Two small harnesses call each library the same way. Both runs were interleaved and repeated 5 times.<p>Where it does well:<p>Decode after a 512-token prompt, 8 threads: 19.5 tok&#x2F;s vs 15.5 for llama.cpp.<p>Best decode with a short prompt: 25.0 tok&#x2F;s at 12 threads, vs llama.cpp&#x27;s best of 19.6 tok&#x2F;s at 6 threads. At 16 threads (including the 4 E-cores) it&#x27;s 21.8 vs 12.8 tok&#x2F;s. Turbo splits rows between threads dynamically, so the slower E-cores don&#x27;t hold everyone up.<p>WikiText-2 perplexity is 10.798 vs llama.cpp&#x27;s 10.796 (40 chunks of 512 tokens, scored the same way as llama-perplexity).<p>Peak RSS is 2.47 GB vs 3.59 GB.<p>The fused kernels decode 4.5x faster than the dequantize-to-FP32-then-dot path (there&#x27;s a runtime switch to compare them).\nOn bandwidth: 25.0 tok&#x2F;s × 2.02 GB of weights comes to about 50.5 GB&#x2F;s, against 53 GB&#x2F;s measured with STREAM Copy on this machine. That&#x27;s roughly 95%, but it&#x27;s an estimate. It assumes the whole file is read for every token. That is close to true here because Llama-3.2 ties its embeddings, so the Q6_K output matrix is read each token. It also ignores KV-cache traffic.<p>Where it&#x27;s worse, and needs improvement :<p>Prompt processing is 2.2x slower (47.8 vs 106.1 tok&#x2F;s), so time to first token on a 512-token prompt is 10.7 s vs 4.8 s. My prefill path is basically decode run in batches and doesn&#x27;t do proper GEMM tiling yet.<p>Decode falls off with context. llama.cpp is ahead from about 2k tokens on, and at 8k it&#x27;s 1.73 vs 4.42 tok&#x2F;s. The KV cache is FP32 and attention isn&#x27;t optimized.\nIt needs AVX2 (there&#x27;s no scalar fallback) and it only supports Llama-family models.<p>So it beats llama.cpp at short-context decode on this one laptop, and loses at almost everything else. The most useful thing I learned was how much of decode speed depends on keeping the memory bus busy and on not letting E-cores become stragglers.<p>The repo has the benchmark scripts and raw output files if you want to reproduce it. I&#x27;d especially like feedback on the prefill path, which is the obvious next thing to fix.<p>This is the Repo : <a href=\"https:&#x2F;&#x2F;github.com&#x2F;rithvik-708&#x2F;turbo.cpp\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;rithvik-708&#x2F;turbo.cpp</a>",
+      "author": "mannerithvik708",
+      "publishedAt": "2026-12-12T16:12:51Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/rithvik-708/turbo.cpp",
+      "titleHash": "38a718762bd50a36d3f64cd12e1a2e891e382d1069fea98b12dbfd436df2ac59",
+      "contentHash": "86a822c8e2de4393cda63524587efc0aeff6b79fc11dd534882cbb2455ccc9ad",
+      "score": 80,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.8445813159248121,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://github.com/arisAlexis/quiet-vault",
+      "title": "Show HN: Quiet Vault for local encrypted LLM assisted therapy and journaling",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "arisAlexis",
+      "publishedAt": "2026-12-12T12:36:51Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/arisAlexis/quiet-vault",
+      "titleHash": "1de2fa874cca7c99c02d82c3314ce96b7dcda76e41c5b0347801c474e059c7f9",
+      "contentHash": "1de2fa874cca7c99c02d82c3314ce96b7dcda76e41c5b0347801c474e059c7f9",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8158117757829282,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "title": "Advent of NT 4",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "indigo",
+      "publishedAt": "2026-12-12T13:49:52.730-06:00",
+      "engagement": 9,
+      "tags": [
+        "programming",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "titleHash": "eb1a51cfcd2dae6bd8e588058025254c0bff7b5d769a4431bf2c71b0e1502318",
+      "contentHash": "eb1a51cfcd2dae6bd8e588058025254c0bff7b5d769a4431bf2c71b0e1502318",
+      "score": 54,
+      "breakdown": {
+        "relevance": 0.3,
+        "authority": 0.8,
+        "timeliness": 0.8745097612994306,
+        "engagement": 0.3333333333333333
+      }
+    },
+    {
+      "url": "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg",
+      "title": "Why my developer agent never runs tests, and the rules that keep it on task",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "The developer agent never runs the tests. It builds the whole ticket, checks its diff for stubs, hands the change to QA, and stops with BLOCKED after the same…",
+      "author": "Shubham",
+      "publishedAt": "2026-12-09T01:44:41Z",
+      "engagement": 159,
+      "tags": [
+        "ai",
+        "programming",
+        "agents",
+        "productivity",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg",
+      "titleHash": "8b6fa00aab2db0da5eb5d9a57de92e7099d02c909c5f0b50326c1c7e47ebd8a9",
+      "contentHash": "b06cccc7dde3eec050c8d18d01d0c1edfbbcfa9ce67e14a939f97391915fee75",
+      "score": 57,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.6,
+        "timeliness": 0.3673796782955854,
+        "engagement": 0.7347066608853083
+      }
+    },
+    {
+      "url": "https://dev.to/yonka/do-hackathons-still-make-sense-in-the-ai-era-4pba",
+      "title": "Do Hackathons Still Make Sense in the AI Era?",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "A reflection on how AI is changing hackathons, what competitions should reward, and whether their...",
+      "author": "Yonka Ivanova",
+      "publishedAt": "2026-12-08T13:11:11Z",
+      "engagement": 38,
+      "tags": [
+        "hackathon",
+        "ai",
+        "discuss",
+        "community",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/yonka/do-hackathons-still-make-sense-in-the-ai-era-4pba",
+      "titleHash": "d06eacd8837199ce0a9d7b725649f7b54364df046acf705de3fc71139eff3488",
+      "contentHash": "6e6bda9d16b908cbddff7f736188c78042f744ebe6e800cbb075260676006f5a",
+      "score": 47,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.6,
+        "timeliness": 0.325543544278976,
+        "engagement": 0.530354869008833
+      }
+    },
+    {
+      "url": "https://dev.to/gde/the-adk-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-5a4o",
+      "title": "The ADK Hello World on Gemma 4, From a 4 GB Laptop GPU",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "The ADK 2.x hello world agent on Gemma 4 E2B and E4B, served by llama.cpp on a 4 GB GTX 1650 Ti and scored by code over 200 sessions per setting. E2B answers right 199 times in 200 with two small additions: a retry for empty turns and a tool for time differences.",
+      "author": "xbill",
+      "publishedAt": "2026-12-12T22:46:12Z",
+      "engagement": 10,
+      "tags": [
+        "gemma",
+        "adk",
+        "llamacpp",
+        "llm",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/gde/the-adk-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-5a4o",
+      "titleHash": "af4a70a67473a14622f960c62940a94454ba4077edcbe89e5d3e192ce72681a1",
+      "contentHash": "527b173803ff4d8055cf456d8c15b2f193de88ffc6e8f6f6075646667afc96ae",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.6,
+        "timeliness": 0.8996036860887205,
+        "engagement": 0.34713089505274164
+      }
+    },
+    {
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "title": "ukisai/Swift-Qwen4-35B-A3B",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "image-text-to-text · 340 likes · 829 downloads",
+      "engagement": 340,
+      "tags": [
+        "model",
+        "image-text-to-text"
+      ],
+      "normalizedUrl": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "titleHash": "9be095882a937b0edd4f7fe2632cf247362309307faa138286eafe7f4840d073",
+      "contentHash": "7eaefdcd35e2514b45f68806f1aad6644c91c7b2a0840a7a73087e5ac316302b",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.8442514596641658
+      }
+    },
+    {
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "title": "thinkingmachines/Inkling-2-Mini-Base",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "image-text-to-text · 236 likes · 828 downloads",
+      "engagement": 236,
+      "tags": [
+        "model",
+        "image-text-to-text"
+      ],
+      "normalizedUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "titleHash": "cf8e8bc0ef82e2c87bc990eeedc23c21be5c55fef019e2a29e0f1a9762b71925",
+      "contentHash": "4a2cf5b3b996fd0fb4475143d8706909078fb6e0f09551dc68b4ed3c34e9f80e",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.791582782003368
+      }
+    }
+  ]
+}
