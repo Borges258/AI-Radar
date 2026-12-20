@@ -1,0 +1,1052 @@
+{
+  "date": "2026-12-20",
+  "stats": {
+    "scraped": 140,
+    "deduped": 38,
+    "scored": 38
+  },
+  "summary": "今日资讯聚焦AI底层创新与生态争议：从裸机Rust内核直连GPU的技术突破，到LLM研究开放性的激烈讨论；同时涵盖模拟智能体与AI认知边界的深度思考，展现AI领域从硬件到理论的多维探索。",
+  "recommendations": [
+    {
+      "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+      "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia&#x27;s Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.<p>So you can, let&#x27;s say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over &#x2F;dev&#x2F;shm&#x2F; (fronted by Switchyard), which saves good latency.<p>Currently built it for 4 full models end-to-end, including PagedKV COW prefix caching, continuous batching, streaming tool calls, looping, and vision. We also made other unikernel tools on chaOS like a Valkey clone, a blobstore for our infra, and an Anubis clone.<p>Huge thanks to the nvdriver folks, wouldn&#x27;t have been possible without their work, and to the open-source inference and research community and everyone publishing endless open papers, software, and kernel breakdowns.<p>Happy to answer questions, but since most of it is LLM-built, I don&#x27;t understand most of the arcane code myself.<p>Everything is MIT-licensed:<p>- Primary repo (Blackwell): <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell</a><p>- Intel Arc Pro B70 repo: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage</a><p>- Base repo for chaOS: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS</a><p>- GitHub mirrors: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;</a><p>- Benchmarks &amp; writeups: <a href=\"https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub\" rel=\"nofollow\">https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub</a><p>- Built in-house by Sub-Net e.U.: <a href=\"https:&#x2F;&#x2F;sub-net.at\" rel=\"nofollow\">https:&#x2F;&#x2F;sub-net.at</a><p>--<p>Here are the stats the LLM wanted me to post:<p><i>Low-level sm_120a lessons from writing kernels from scratch:</i><p>- Static SASS PDL auditor enforces zero pre-wait LDG.CONSTANT loads before ACQBULK and zero stack spills across every kernel.<p>- On RTX 5090 GDDR7, L2::256B evict_first must match 256 B&#x2F;row (BK=512) 1:1; non-coalesced 16B-64B loads caused 4x-16x overfetch.<p>- For Muse-Glimmer&#x27;s 202,048-token vocab, we boot-pack a 400.8 MiB 2-bit LM-head proxy on-GPU in 2.2 ms, scan all 16 tokens in 423 us via INT8 Tensor Cores (mma.sync.aligned.m16n8k32), and rescore top-128 in exact NVFP4 (-3.5 ms&#x2F;step across target + DFlash-2, zero accuracy drop).<p><i>Blackwell GB202 (chaOS-sn-mc-blackwell, all at 450W cap):</i><p>1. RTX PRO 6000 (96 GB) - Mistral 5 NemoChonk-Nano-95B-A7B (MXFP4&#x2F;MXFP8 + MTP-3..7 + Pixtral-1540 ViT): 395.7 tok&#x2F;s verified solo (257 raw), 16.6K tok&#x2F;s prefill, 1,574 tok&#x2F;s GPU at B=8 (1,060 HTTP), 24.7 ms Ring-0 ViT, 93.3% &#x2F; 98.2% HumanEval-164, 256K ctx + 16 GiB host DDR5 prefix cache.<p>2. RTX PRO 6000 (96 GB) - Qwen3.8-Flash-Next NVFP4 (48L &#x2F; 512E &#x2F; K=10 + Looped T=2 + DFlash-2 + r=16 LoRA + Ring-0 ViT): 386.5 tok&#x2F;s solo (T=1), 9.7K tok&#x2F;s prefill, 17.3 ms Ring-0 ViT, 524K ctx (~2.38M token PagedKV pool), 77.1K 5-needle recall (0.31 s warm).<p>3. RTX 5090 (32 GB) - Meta Muse-Glimmer-1.5-30B-NVFP4 (30B dense + DFlash-2 block_size=16): 16.1-16.5 ms&#x2F;step (1,466 GB&#x2F;s GDDR7 on w_gu), 354.6 tok&#x2F;s verified cold (61.9 ms TTFT, 5.3K prefill), 155&#x2F;164 (94.5%) HumanEval-164 in 59.1 s (685.8 tok&#x2F;s GPU &#x2F; 526.5 E2E), 570 tok&#x2F;s tool calls, 314 tok&#x2F;s at B=4, 128K ctx in 31.0 GiB.<p>4. RTX 5090 (32 GB) - Qwen4-35B-A3B NVFP4 (Looped T=3 + DFlash-2 + Qwen4-VL Ring-0 ViT): 462.6 tok&#x2F;s verified solo, 13.8K tok&#x2F;s prefill, 18.8 ms Ring-0 ViT.<p><i>Intel Arc Pro B70 32 GB (chaOS-sn-mc-battlemage, Xe2-HPG &#x2F; BMG-G31):</i><p>5. Same chaOS Ring-0 OS bare-metal on Arc Pro B70: 119.4 TFLOPS FP16 XMX GEMM (131.6 active), 202.8 TOPS INT8 W8A8; runs Qwen3-4B (57-59 ms) + FLUX.2-klein-4B (MMDiT + LoRA) + 4-ch AlphaVAE in Ring-0 for 512x512 RGBA (18.8 s 20-step CFG=4 + 6-step RGBA, 1.37 s ConceptAttention masks).",
+      "author": "sub_net",
+      "publishedAt": "2026-12-19T05:22:59Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+      "titleHash": "556a97a1865a013f2dddca8859cfe9d77f506cc305f8944b96f500511995ead5",
+      "contentHash": "80076617339aa08043fdce7b0d572c4ceec03bf1b1a34e72724795815f9d5406",
+      "score": 75,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.8249300917740353,
+        "engagement": 0.1590404182398875
+      },
+      "rank": 1,
+      "reasons": [
+        "硬件底层创新，去中间化"
+      ],
+      "overview": "展示一款基于Rust的裸机Ring-0单内核系统，通过VFIO技术绕过Linux和CUDA，直接驱动Nvidia Blackwell GPU，实现极简高效的大模型推理。"
+    },
+    {
+      "url": "https://dumpclaude.com/",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "xains",
+      "publishedAt": "2026-12-19T21:29:21Z",
+      "engagement": 215,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://dumpclaude.com/",
+      "titleHash": "35f6543837c7ee181c9dfc03e9de8bc15cc48ef11bbd52b28fed25e85ceece3a",
+      "contentHash": "35f6543837c7ee181c9dfc03e9de8bc15cc48ef11bbd52b28fed25e85ceece3a",
+      "score": 74,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9632884419686679,
+        "engagement": 0.7781512503836435
+      },
+      "rank": 2,
+      "reasons": [
+        "关乎AI生态开放核心"
+      ],
+      "overview": "文章呼吁停止对AI研究的封锁，主张保持AI研究领域的开放性，反对将先进大模型研究视为专有工具或限制公众参与。"
+    },
+    {
+      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+      "title": "Anthropic Expands Blocks on LLM Research",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "nullbio",
+      "publishedAt": "2026-12-19T04:20:40Z",
+      "engagement": 23,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+      "titleHash": "8e630ca3226f0a4cc10c0b9476b0fdc9b4ae736e8a3f857e80f03fc56871923d",
+      "contentHash": "8e630ca3226f0a4cc10c0b9476b0fdc9b4ae736e8a3f857e80f03fc56871923d",
+      "score": 72,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.8167229169967991,
+        "engagement": 0.46007041390386866
+      },
+      "rank": 3,
+      "reasons": [
+        "洞察巨头研究壁垒"
+      ],
+      "overview": "探讨Anthropic在LLM研究领域设立的限制与壁垒，分析其对学术自由及社区共同研究大模型底层机制可能产生的影响。"
+    },
+    {
+      "url": "https://direct.mit.edu/isal/proceedings/isal2026/38/110/138198",
+      "title": "OpenLife: Toward Open-World Artificial Life with Autonomous LLM Agents",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "teleforce",
+      "publishedAt": "2026-12-19T23:22:23Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://direct.mit.edu/isal/proceedings/isal2026/38/110/138198",
+      "titleHash": "166551658fceceec8b043b24e51476eaa654faa1b9b80a8ca5641f64ec55fe5e",
+      "contentHash": "166551658fceceec8b043b24e51476eaa654faa1b9b80a8ca5641f64ec55fe5e",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.9809182965340877,
+        "engagement": 0.20068666377598746
+      },
+      "rank": 4,
+      "reasons": [
+        "前沿AI生命模拟"
+      ],
+      "overview": "介绍OpenLife项目，利用自主LLM智能体构建开放世界的人工生命模拟系统，探索AI在复杂社会交互中的涌现行为。"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50966033",
+      "title": "Ask HN: Are LLMs \"street smart\", not just \"book smart\"?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "I do have an &quot;AI-first&quot; approach (try AI first when I get a new kind of task). But I keep getting disappointed by even the most recent LLMs when it comes to certain tasks. It is hard to put into words, I am talking about tasks that require creative thinking or thinking outside the box.<p>For instance I would request&#x2F;prompt a short product demo video, give the AI access to our company&#x27;s second-brain, provide loops and verifications, multi-model reviews, etc. ...but after several rounds it often comes back with a 9.5&#x2F;10 and the result still feels naively stupid.<p>Last week, a newer model (in my case Astra 6.3 vs Neon and Fable) looked at the same video and instead of providing another rating it questioned my review setup itself. It pointed out that the AI reviewers would study static stills, whereas a human viewer has only about one second to scan a moving scene cold.<p>I would think we first need much more progress in this dimension before we see the first unicorn startup run by a single person (or just an AI :-)<p>I noticed a similar (small) jump when reviewing strategy texts. Are others seeing signs of &quot;street smartness&quot; like this as well lately?",
+      "author": "robertwer",
+      "publishedAt": "2026-12-19T15:35:35Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50966033",
+      "titleHash": "66d4c899324250e71e1ca0942bb4a485387471ee6924cde5a9df249054a4dd39",
+      "contentHash": "8b90026265a3524094a5a16a3c6dc76fb77003cd02c995d7fe030396996b3ffe",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.9101330217013368,
+        "engagement": 0.1590404182398875
+      },
+      "rank": 5,
+      "reasons": [
+        "直击LLM认知短板"
+      ],
+      "overview": "讨论当前LLM是否具备超越书本知识的“街头智慧”，分析其在处理实际复杂任务时的局限性及与人类直觉的差异。"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "surprisetalk",
+      "publishedAt": "2026-12-19T01:45:19Z",
+      "engagement": 756,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "titleHash": "85c81425a7c00d006f688c2cd8160fc390031680959f35978ac8a529b4225c64",
+      "contentHash": "85c81425a7c00d006f688c2cd8160fc390031680959f35978ac8a529b4225c64",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.7966168885017729,
+        "engagement": 0.9596986265000242
+      }
+    },
+    {
+      "url": "https://dumpclaude.com/",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "xains",
+      "publishedAt": "2026-12-19T21:29:21Z",
+      "engagement": 215,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://dumpclaude.com/",
+      "titleHash": "35f6543837c7ee181c9dfc03e9de8bc15cc48ef11bbd52b28fed25e85ceece3a",
+      "contentHash": "35f6543837c7ee181c9dfc03e9de8bc15cc48ef11bbd52b28fed25e85ceece3a",
+      "score": 74,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9632884419686679,
+        "engagement": 0.7781512503836435
+      }
+    },
+    {
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "taubek",
+      "publishedAt": "2026-12-19T17:41:33Z",
+      "engagement": 66,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "titleHash": "8dd2e139cff3e1465d20a0ede704c610f376bb33218810f615af4a235e427108",
+      "contentHash": "8dd2e139cff3e1465d20a0ede704c610f376bb33218810f615af4a235e427108",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9287152817193174,
+        "engagement": 0.6086916009002755
+      }
+    },
+    {
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "alephnerd",
+      "publishedAt": "2026-12-19T20:04:52Z",
+      "engagement": 54,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19",
+      "titleHash": "c1c7b9977bcced2934e29444f3a925c14f868adaf67b2f0183f6862ba53818b6",
+      "contentHash": "c1c7b9977bcced2934e29444f3a925c14f868adaf67b2f0183f6862ba53818b6",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9503187724775234,
+        "engagement": 0.5801208964980813
+      }
+    },
+    {
+      "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+      "title": "US retail investors' exposure to AI stocks grows to more than a third",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "thm",
+      "publishedAt": "2026-12-19T18:37:48Z",
+      "engagement": 21,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+      "titleHash": "11c4cf8fd13d222132c86b0fc740bec97870149e06c2cc800bc5088b2f20987f",
+      "contentHash": "11c4cf8fd13d222132c86b0fc740bec97870149e06c2cc800bc5088b2f20987f",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9371352050607156,
+        "engagement": 0.4474742269407354
+      }
+    },
+    {
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "title": "Notes from Atop the AI Summit",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "maxerickson",
+      "publishedAt": "2026-12-19T14:23:31Z",
+      "engagement": 19,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "titleHash": "0758b7f6aff00245e570b77ca787cdcf9d40bee1ba3c9f28797021dc47e70484",
+      "contentHash": "0758b7f6aff00245e570b77ca787cdcf9d40bee1ba3c9f28797021dc47e70484",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8996696311820382,
+        "engagement": 0.4336766652213271
+      }
+    },
+    {
+      "url": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
+      "title": "HSBC blocks customers from linking AI tools to accounts",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "saikatsg",
+      "publishedAt": "2026-12-19T17:39:15Z",
+      "engagement": 17,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
+      "titleHash": "cfc8d175dcc8e33fafcd2efca317fb2f5aa456fb979475d9b1129d3f75c3f7b4",
+      "contentHash": "cfc8d175dcc8e33fafcd2efca317fb2f5aa456fb979475d9b1129d3f75c3f7b4",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9283726149348821,
+        "engagement": 0.4184241683677687
+      }
+    },
+    {
+      "url": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089",
+      "title": "U.S. Bankers 'Rattled' by Wave of AI-Agent-Powered, Self-Directing Cyberattacks",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "extasetoi12",
+      "publishedAt": "2026-12-19T10:41:46Z",
+      "engagement": 15,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089",
+      "titleHash": "30ec3bfc5ee73bac151b5bfa9b636ad01126fe50aedee863403e900d6e0e54e4",
+      "contentHash": "30ec3bfc5ee73bac151b5bfa9b636ad01126fe50aedee863403e900d6e0e54e4",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8682221965494763,
+        "engagement": 0.4013733275519749
+      }
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50970720",
+      "title": "Improve HN: Hide all AI-related posts (including this one)",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "I&#x27;ve been reading HN since around 2009 and watched it survive numerous epochs, this one is obviously very different. Accordingly, quality has fallen off a cliff in a seemingly structural way. Everything epoch-relevant is being posted and ends up on the front page, regardless of whether it is genuinely novel, and each of these posts acts like a magnet for the least perceptive, most mundane commentary imaginable.<p>It&#x27;s not that these stories don&#x27;t have some informative value, but they consistently attract a huge amount of noise that detracts hugely from the general experience associated with reading HN. I&#x27;ve found that simply hiding all AI stories returns the site almost to a pre-epoch state.<p>Of course every other news outlet is just as saturated, and it&#x27;s still possible and likely to learn about important news through other means. But in the meantime, you are not exposed to the torrent of woefully low quality commentary that is currently strangling the site.<p>Hope this helps",
+      "author": "ytxm",
+      "publishedAt": "2026-12-19T22:07:12Z",
+      "engagement": 11,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50970720",
+      "titleHash": "e6beacd1844259f310b4e709664e9a5e4fefb53213e9e42843e465c3ff05e60d",
+      "contentHash": "936d83954dc9a76eb91477df3a8e57748ac89c44cefbb72fb9dd5e8eb777dfd3",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.969156348283071,
+        "engagement": 0.35972708201587494
+      }
+    },
+    {
+      "url": "https://www.reuters.com/legal/government/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-2026-12-19/",
+      "title": "FAA officials push for AI to take some air traffic control duties",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Tomte",
+      "publishedAt": "2026-12-19T11:49:07Z",
+      "engagement": 8,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.reuters.com/legal/government/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-2026-12-19",
+      "titleHash": "c8520c5b28084c54ef0d75a54901f9ff1527df9ceae6ef5fe67734c8ea054543",
+      "contentHash": "c8520c5b28084c54ef0d75a54901f9ff1527df9ceae6ef5fe67734c8ea054543",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.877655390734841,
+        "engagement": 0.318080836479775
+      }
+    },
+    {
+      "url": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd",
+      "title": "Anthropic debates whether AI chatbot might deserve rights",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "thm",
+      "publishedAt": "2026-12-19T20:01:54Z",
+      "engagement": 8,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd",
+      "titleHash": "0693301a63765561124d2f49ec6b882bd1af844cea4ff6cfa0cc60b62052f882",
+      "contentHash": "0693301a63765561124d2f49ec6b882bd1af844cea4ff6cfa0cc60b62052f882",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9498665221865531,
+        "engagement": 0.318080836479775
+      }
+    },
+    {
+      "url": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/",
+      "title": "Don't let Anthropic's fear drive us into a government-enforced AI oligopoly",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jacobgold",
+      "publishedAt": "2026-12-19T21:58:28Z",
+      "engagement": 8,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly",
+      "titleHash": "7e15f09674cb5af051eb09affb07be8109a7bd2c1267f71019892bb7f0a24f35",
+      "contentHash": "7e15f09674cb5af051eb09affb07be8109a7bd2c1267f71019892bb7f0a24f35",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9677992498490008,
+        "engagement": 0.318080836479775
+      }
+    },
+    {
+      "url": "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/",
+      "title": "Is the AI Takeover Just Six Months Away? Apocalyptic Turn of Events in 2027",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "achow",
+      "publishedAt": "2026-12-19T20:44:33Z",
+      "engagement": 8,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809",
+      "titleHash": "8ee33386c8a3f6aced1480f48ca8905601a1135c860e3504a338ec5708058b22",
+      "contentHash": "8ee33386c8a3f6aced1480f48ca8905601a1135c860e3504a338ec5708058b22",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9563889632823717,
+        "engagement": 0.318080836479775
+      }
+    },
+    {
+      "url": "https://www.electoral-vote.com/evp2026/Items/Dec18-4.html",
+      "title": "Democrats' AI Plans",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jamienk",
+      "publishedAt": "2026-12-19T02:00:05Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.electoral-vote.com/evp2026/Items/Dec18-4.html",
+      "titleHash": "3a8e48f423b140587dc38e17a5e4c60dd2c8f2091f7cb1606b6819859353f570",
+      "contentHash": "3a8e48f423b140587dc38e17a5e4c60dd2c8f2091f7cb1606b6819859353f570",
+      "score": 57,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.7985065664617048,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da",
+      "title": "How AI is warping the job market for software developers",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "liamwhittaker",
+      "publishedAt": "2026-12-19T17:25:41Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da",
+      "titleHash": "d63533b142ae0500fb0685c6c4a83e9956ae699d728e0ffe12ca60b705e5f974",
+      "contentHash": "d63533b142ae0500fb0685c6c4a83e9956ae699d728e0ffe12ca60b705e5f974",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9263539458757439,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "title": "I'm resigning from Google DeepMind. We must slow AI development – now",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "aleem",
+      "publishedAt": "2026-12-19T16:35:38Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "titleHash": "dbb3d48cd426e8b4b0ccc24aafdfc0b98bf7d34e5ffbe89d722c70c78421ff40",
+      "contentHash": "dbb3d48cd426e8b4b0ccc24aafdfc0b98bf7d34e5ffbe89d722c70c78421ff40",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.918944595966407,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "title": "Linux in the Land of LLMs [video]",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Betelbuddy",
+      "publishedAt": "2026-12-19T16:08:32Z",
+      "engagement": 58,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "titleHash": "92f310537f2698502dff7848c11aef532632ec3ad1da6cce2376fde3888ca7aa",
+      "contentHash": "92f310537f2698502dff7848c11aef532632ec3ad1da6cce2376fde3888ca7aa",
+      "score": 70,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9149575019868692,
+        "engagement": 0.5902840038807148
+      }
+    },
+    {
+      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+      "title": "Anthropic Expands Blocks on LLM Research",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "nullbio",
+      "publishedAt": "2026-12-19T04:20:40Z",
+      "engagement": 23,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+      "titleHash": "8e630ca3226f0a4cc10c0b9476b0fdc9b4ae736e8a3f857e80f03fc56871923d",
+      "contentHash": "8e630ca3226f0a4cc10c0b9476b0fdc9b4ae736e8a3f857e80f03fc56871923d",
+      "score": 72,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.8167229169967991,
+        "engagement": 0.46007041390386866
+      }
+    },
+    {
+      "url": "https://direct.mit.edu/isal/proceedings/isal2026/38/110/138198",
+      "title": "OpenLife: Toward Open-World Artificial Life with Autonomous LLM Agents",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "teleforce",
+      "publishedAt": "2026-12-19T23:22:23Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://direct.mit.edu/isal/proceedings/isal2026/38/110/138198",
+      "titleHash": "166551658fceceec8b043b24e51476eaa654faa1b9b80a8ca5641f64ec55fe5e",
+      "contentHash": "166551658fceceec8b043b24e51476eaa654faa1b9b80a8ca5641f64ec55fe5e",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.9809182965340877,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://lr0.org/blog/p/electron/",
+      "title": "The Electron excuse shouldn't stay around in the LLMs era",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "DeepLogin",
+      "publishedAt": "2026-12-19T21:13:53Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://lr0.org/blog/p/electron",
+      "titleHash": "d8b7ea745c37ce531877bc9125a6498e1e6a851f439dcf64cf558716b3befb9e",
+      "contentHash": "d8b7ea745c37ce531877bc9125a6498e1e6a851f439dcf64cf558716b3befb9e",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9609008699115914,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://dmnk.co/ferrislm/app/",
+      "title": "FerrisLM – Run a local LLM in the browser (open source)",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "domenukk",
+      "publishedAt": "2026-12-19T01:57:31Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://dmnk.co/ferrislm/app",
+      "titleHash": "eeccb17b7d4321df0bda8519c32e372d0ed154080fba01058c4a34e034e99d38",
+      "contentHash": "eeccb17b7d4321df0bda8519c32e372d0ed154080fba01058c4a34e034e99d38",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.7981777903512549,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50966033",
+      "title": "Ask HN: Are LLMs \"street smart\", not just \"book smart\"?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "I do have an &quot;AI-first&quot; approach (try AI first when I get a new kind of task). But I keep getting disappointed by even the most recent LLMs when it comes to certain tasks. It is hard to put into words, I am talking about tasks that require creative thinking or thinking outside the box.<p>For instance I would request&#x2F;prompt a short product demo video, give the AI access to our company&#x27;s second-brain, provide loops and verifications, multi-model reviews, etc. ...but after several rounds it often comes back with a 9.5&#x2F;10 and the result still feels naively stupid.<p>Last week, a newer model (in my case Astra 6.3 vs Neon and Fable) looked at the same video and instead of providing another rating it questioned my review setup itself. It pointed out that the AI reviewers would study static stills, whereas a human viewer has only about one second to scan a moving scene cold.<p>I would think we first need much more progress in this dimension before we see the first unicorn startup run by a single person (or just an AI :-)<p>I noticed a similar (small) jump when reviewing strategy texts. Are others seeing signs of &quot;street smartness&quot; like this as well lately?",
+      "author": "robertwer",
+      "publishedAt": "2026-12-19T15:35:35Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50966033",
+      "titleHash": "66d4c899324250e71e1ca0942bb4a485387471ee6924cde5a9df249054a4dd39",
+      "contentHash": "8b90026265a3524094a5a16a3c6dc76fb77003cd02c995d7fe030396996b3ffe",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.9101330217013368,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://github.com/Prefrontal-AI/latent-sparse-attention",
+      "title": "Scaling LLM Context Up to 10M Tokens with Latent Sparse Attention",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "vegax87",
+      "publishedAt": "2026-12-19T20:32:13Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/Prefrontal-AI/latent-sparse-attention",
+      "titleHash": "fa529439f0b2340091cd968cade145e6dfb1bf0434e0f33570450933952842d6",
+      "contentHash": "fa529439f0b2340091cd968cade145e6dfb1bf0434e0f33570450933952842d6",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9544982438006738,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50962878",
+      "title": "Ask HN: LLM are quite good at producing short technical \"war stories\" fiction",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "LLMs are super competent coder and can do some prose, that fact combined make them good warstories teller. I was fascinated by stories such as the Randar&#x2F;Nocom exploit in warcraft, the adventure of the ACE Tasbot commnunity, the crazy  online game hacking stories, etc .. so I gave a list of reference to Claude and asked it to generate stories based on that. One nice trick is to ask it to actually simulate the software&#x2F;technical tricks on those stories and to gather the execution trace, it really make those interesting.",
+      "author": "ForgotIdAgain",
+      "publishedAt": "2026-12-19T08:14:14Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50962878",
+      "titleHash": "2ee5890148f1a84115de90efaf8dd35710227592a2fde78ae5c32b88f42aa465",
+      "contentHash": "c8b490de42bc8f57ee1262d71177f4f26e87ff5c722a9868cfcda435abb26307",
+      "score": 69,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.8479111328067234,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://cdxengine.com/fold_en",
+      "title": "Show HN: CDX Fold – Cut Apple Silicon MLX peak memory up to 44% on local LLMs",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "cantorlabs",
+      "publishedAt": "2026-12-19T06:57:03Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://cdxengine.com/fold_en",
+      "titleHash": "b8a775c01f58a8c6c82d89c9c3dbcd7db23bb2a22b7842da9cb81e01e2805d2c",
+      "contentHash": "b8a775c01f58a8c6c82d89c9c3dbcd7db23bb2a22b7842da9cb81e01e2805d2c",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8374752503344229,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+      "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia&#x27;s Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.<p>So you can, let&#x27;s say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over &#x2F;dev&#x2F;shm&#x2F; (fronted by Switchyard), which saves good latency.<p>Currently built it for 4 full models end-to-end, including PagedKV COW prefix caching, continuous batching, streaming tool calls, looping, and vision. We also made other unikernel tools on chaOS like a Valkey clone, a blobstore for our infra, and an Anubis clone.<p>Huge thanks to the nvdriver folks, wouldn&#x27;t have been possible without their work, and to the open-source inference and research community and everyone publishing endless open papers, software, and kernel breakdowns.<p>Happy to answer questions, but since most of it is LLM-built, I don&#x27;t understand most of the arcane code myself.<p>Everything is MIT-licensed:<p>- Primary repo (Blackwell): <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell</a><p>- Intel Arc Pro B70 repo: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage</a><p>- Base repo for chaOS: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS</a><p>- GitHub mirrors: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;</a><p>- Benchmarks &amp; writeups: <a href=\"https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub\" rel=\"nofollow\">https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub</a><p>- Built in-house by Sub-Net e.U.: <a href=\"https:&#x2F;&#x2F;sub-net.at\" rel=\"nofollow\">https:&#x2F;&#x2F;sub-net.at</a><p>--<p>Here are the stats the LLM wanted me to post:<p><i>Low-level sm_120a lessons from writing kernels from scratch:</i><p>- Static SASS PDL auditor enforces zero pre-wait LDG.CONSTANT loads before ACQBULK and zero stack spills across every kernel.<p>- On RTX 5090 GDDR7, L2::256B evict_first must match 256 B&#x2F;row (BK=512) 1:1; non-coalesced 16B-64B loads caused 4x-16x overfetch.<p>- For Muse-Glimmer&#x27;s 202,048-token vocab, we boot-pack a 400.8 MiB 2-bit LM-head proxy on-GPU in 2.2 ms, scan all 16 tokens in 423 us via INT8 Tensor Cores (mma.sync.aligned.m16n8k32), and rescore top-128 in exact NVFP4 (-3.5 ms&#x2F;step across target + DFlash-2, zero accuracy drop).<p><i>Blackwell GB202 (chaOS-sn-mc-blackwell, all at 450W cap):</i><p>1. RTX PRO 6000 (96 GB) - Mistral 5 NemoChonk-Nano-95B-A7B (MXFP4&#x2F;MXFP8 + MTP-3..7 + Pixtral-1540 ViT): 395.7 tok&#x2F;s verified solo (257 raw), 16.6K tok&#x2F;s prefill, 1,574 tok&#x2F;s GPU at B=8 (1,060 HTTP), 24.7 ms Ring-0 ViT, 93.3% &#x2F; 98.2% HumanEval-164, 256K ctx + 16 GiB host DDR5 prefix cache.<p>2. RTX PRO 6000 (96 GB) - Qwen3.8-Flash-Next NVFP4 (48L &#x2F; 512E &#x2F; K=10 + Looped T=2 + DFlash-2 + r=16 LoRA + Ring-0 ViT): 386.5 tok&#x2F;s solo (T=1), 9.7K tok&#x2F;s prefill, 17.3 ms Ring-0 ViT, 524K ctx (~2.38M token PagedKV pool), 77.1K 5-needle recall (0.31 s warm).<p>3. RTX 5090 (32 GB) - Meta Muse-Glimmer-1.5-30B-NVFP4 (30B dense + DFlash-2 block_size=16): 16.1-16.5 ms&#x2F;step (1,466 GB&#x2F;s GDDR7 on w_gu), 354.6 tok&#x2F;s verified cold (61.9 ms TTFT, 5.3K prefill), 155&#x2F;164 (94.5%) HumanEval-164 in 59.1 s (685.8 tok&#x2F;s GPU &#x2F; 526.5 E2E), 570 tok&#x2F;s tool calls, 314 tok&#x2F;s at B=4, 128K ctx in 31.0 GiB.<p>4. RTX 5090 (32 GB) - Qwen4-35B-A3B NVFP4 (Looped T=3 + DFlash-2 + Qwen4-VL Ring-0 ViT): 462.6 tok&#x2F;s verified solo, 13.8K tok&#x2F;s prefill, 18.8 ms Ring-0 ViT.<p><i>Intel Arc Pro B70 32 GB (chaOS-sn-mc-battlemage, Xe2-HPG &#x2F; BMG-G31):</i><p>5. Same chaOS Ring-0 OS bare-metal on Arc Pro B70: 119.4 TFLOPS FP16 XMX GEMM (131.6 active), 202.8 TOPS INT8 W8A8; runs Qwen3-4B (57-59 ms) + FLUX.2-klein-4B (MMDiT + LoRA) + 4-ch AlphaVAE in Ring-0 for 512x512 RGBA (18.8 s 20-step CFG=4 + 6-step RGBA, 1.37 s ConceptAttention masks).",
+      "author": "sub_net",
+      "publishedAt": "2026-12-19T05:22:59Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+      "titleHash": "556a97a1865a013f2dddca8859cfe9d77f506cc305f8944b96f500511995ead5",
+      "contentHash": "80076617339aa08043fdce7b0d572c4ceec03bf1b1a34e72724795815f9d5406",
+      "score": 75,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.8249300917740353,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://vimeo.com/showcase/10072326",
+      "title": "La Faute à L'Algo",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "LucidLynx",
+      "publishedAt": "2026-12-19T10:34:31.018-06:00",
+      "engagement": 1,
+      "tags": [
+        "ai",
+        "culture",
+        "video",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://vimeo.com/showcase/10072326",
+      "titleHash": "8c0fc39ad21202b5d5ea595aef20b0d56b1991dc52cf4453d617504295b18385",
+      "contentHash": "8c0fc39ad21202b5d5ea595aef20b0d56b1991dc52cf4453d617504295b18385",
+      "score": 58,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.8,
+        "timeliness": 0.9187800076481614,
+        "engagement": 0.10034333188799373
+      }
+    },
+    {
+      "url": "https://blog.cappnc.org/blog/alphafold-part-two/",
+      "title": "What Was AlphaFold?",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "FedericoSchonborn",
+      "publishedAt": "2026-12-18T20:15:37.043-06:00",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://blog.cappnc.org/blog/alphafold-part-two",
+      "titleHash": "0e21d2d3bff2a8f7cf80b57d174be7f17d3e60deff04b8aca7e95c1b750daed0",
+      "contentHash": "0e21d2d3bff2a8f7cf80b57d174be7f17d3e60deff04b8aca7e95c1b750daed0",
+      "score": 58,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.8,
+        "timeliness": 0.8004992863065155,
+        "engagement": 0.23299000144533963
+      }
+    },
+    {
+      "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "title": "Semantic Versioning is Dead",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "andreynering",
+      "publishedAt": "2026-12-19T09:55:05.626-06:00",
+      "engagement": 9,
+      "tags": [
+        "programming",
+        "vcs",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "titleHash": "9ba081f4ee33b5547b154c748555488cdfabb9a1687e51ad4265723af244d5f5",
+      "contentHash": "9ba081f4ee33b5547b154c748555488cdfabb9a1687e51ad4265723af244d5f5",
+      "score": 55,
+      "breakdown": {
+        "relevance": 0.3,
+        "authority": 0.8,
+        "timeliness": 0.9129866240266826,
+        "engagement": 0.3333333333333333
+      }
+    },
+    {
+      "url": "https://dev.to/kenwalger/your-type-is-not-your-contract-5c4j",
+      "title": "Your Type Is Not Your Contract",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "What type systems guarantee, what they don't, and why the distinction matters.  Here is a Java method...",
+      "author": "Ken W Alger",
+      "publishedAt": "2026-12-17T14:07:00Z",
+      "engagement": 77,
+      "tags": [
+        "typescript",
+        "programming",
+        "architecture",
+        "ai",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/kenwalger/your-type-is-not-your-contract-5c4j",
+      "titleHash": "bdffbd6e74768ade8f8394e0acdf10bcdc2f9664be98a2b3bc250c8b3c80cfae",
+      "contentHash": "923c2cd43931f2565c516bce52b4efa41e57aad57a270f024e0f26b5643091de",
+      "score": 54,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.6,
+        "timeliness": 0.5652563726295956,
+        "engagement": 0.6306982008968268
+      }
+    },
+    {
+      "url": "https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1",
+      "title": "QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned From as an ADK Agent",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "A QLoRA adapter trained on one 8 GB RTX 3050 takes Gemma 4 E2B from 177 to 480 of 500 agent tasks under Google ADK, ahead of the 12B whose runs it learned from (422). Trained on the QAT weights it beats the same adapter trained on the bf16 weights, 480 against 411. The same adapter on a 4 GB GTX 1650 Ti laptop scores 473 of 500.",
+      "author": "xbill",
+      "publishedAt": "2026-12-19T14:08:46Z",
+      "engagement": 13,
+      "tags": [
+        "gemma",
+        "llm",
+        "finetuning",
+        "agents",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1",
+      "titleHash": "edcf915a15e76495f42afbad33cec906c3a37e9b8c7d986575ddeca8d227e4ed",
+      "contentHash": "ba3cadb55e1738644c6d533952e9fb49ce9b1e4e8c3a713e2ed6ae440c505666",
+      "score": 69,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.6,
+        "timeliness": 0.8975429446744343,
+        "engagement": 0.38204267855941265
+      }
+    },
+    {
+      "url": "https://dev.to/gabrielanhaia/anthropic-20-made-messageparam-a-typeerror-only-your-adapter-should-notice-46di",
+      "title": "anthropic 2.0 Made MessageParam(...) a TypeError. Only Your Adapter Should Notice",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "The Python SDK 2.0 split MessageParam into one type per role. How many of your files break depends on where you let SDK types live.",
+      "author": "Gabriel Anhaia",
+      "publishedAt": "2026-12-19T00:01:03Z",
+      "engagement": 5,
+      "tags": [
+        "python",
+        "ai",
+        "architecture",
+        "llm",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/gabrielanhaia/anthropic-20-made-messageparam-a-typeerror-only-your-adapter-should-notice-46di",
+      "titleHash": "d560df76222bdec39191bc3cff5d850fe566e19acd5ddb3d9365c9f1bf09d911",
+      "contentHash": "af5791eee5f4c4287f4af9405f4b282cd053f4f80add9e374526db5e636e0b8b",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.6,
+        "timeliness": 0.7834006141193993,
+        "engagement": 0.25938375012788123
+      }
+    },
+    {
+      "url": "https://dev.to/necoz/i-built-memory-for-my-ai-agents-to-save-tokens-it-exposed-a-rag-failure-instead-26f1",
+      "title": "I Built Memory for My AI Agents to Save Tokens. It Exposed a RAG Failure Instead.",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "How rebuilding my retrieval pipeline with section-based chunking and hybrid search raised complete...",
+      "author": "Lucas Teixeira",
+      "publishedAt": "2026-12-18T14:23:01Z",
+      "engagement": 11,
+      "tags": [
+        "ai",
+        "llm",
+        "rag",
+        "python",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/necoz/i-built-memory-for-my-ai-agents-to-save-tokens-it-exposed-a-rag-failure-instead-26f1",
+      "titleHash": "8078fd41ff57edf15cb0a6c93d67cc2d5ada2d7d346d021c3e78347f25e7d448",
+      "contentHash": "4a3581342a149628ae44a9cb133289c6a1ac4f04c2805d34bcd71194dfd2412e",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.6,
+        "timeliness": 0.7140109734805811,
+        "engagement": 0.35972708201587494
+      }
+    },
+    {
+      "url": "https://dev.to/paullovelace/glm-54-is-now-on-amazon-bedrock-loop-transformer-image-and-video-input-and-the-token-math-56gj",
+      "title": "GLM 5.4 Is Now on Amazon Bedrock: Loop Transformer, Image and Video Input and the Token Math",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Z.ai GLM 5.4 is on Amazon Bedrock with a loop transformer, image and video input, 1M context and Global pricing of $1.40 input and $4.40 output per 1M toke",
+      "author": "Paul Lovelace",
+      "publishedAt": "2026-12-19T12:33:41Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "aws",
+        "llm",
+        "coding",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/paullovelace/glm-54-is-now-on-amazon-bedrock-loop-transformer-image-and-video-input-and-the-token-math-56gj",
+      "titleHash": "7e6050c42d9a331825880cbf52906b29eda3a6a60f1c0b3abeb340fd5dd4d38b",
+      "contentHash": "11841fe16f0d169b098fd1104f15eb7c29686c1894bb10b6cbcdf98a6e013748",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.6,
+        "timeliness": 0.883953781234625,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "title": "meta-models/Muse-Glimmer-1.5-30B",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "image-text-to-text · 791 likes · 4645 downloads",
+      "engagement": 791,
+      "tags": [
+        "model",
+        "image-text-to-text"
+      ],
+      "normalizedUrl": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "titleHash": "cf63b5d3282a9086ded001c4fb12d4cbf76069fcf05414f99cc9ca2481c6bdd5",
+      "contentHash": "29bb2bafeb921e2f030cea4192b23d090f5b07eac5a9e83dc4372309314ea9cf",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.9662417271964978
+      }
+    },
+    {
+      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "image-text-to-text · 337 likes · 134024 downloads",
+      "engagement": 337,
+      "tags": [
+        "model",
+        "image-text-to-text"
+      ],
+      "normalizedUrl": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "titleHash": "5bdb29996908c98285d947f4bf14eedf50917f7aa63da24befc139d2cdfb19ea",
+      "contentHash": "1d620e5ebd004f9518ad971bdd1d7a9977e2b0ed1a0546b0335424092af587cc",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.8429722334258849
+      }
+    },
+    {
+      "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "title": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "text-generation · 593 likes · 446872 downloads",
+      "engagement": 593,
+      "tags": [
+        "model",
+        "text-generation"
+      ],
+      "normalizedUrl": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "titleHash": "4d6ac8f4a06767b2920e897501e3bad66a603e6a32b05d7f8668b289fbbb9743",
+      "contentHash": "ff5740877204fbd1239d3ce8eb2c2e9e925441b459926b3e81adc317b9df8060",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.9245954816603978
+      }
+    },
+    {
+      "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+      "title": "fishaudio/realtime1-mini-thinker",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "audio-text-to-text · 409 likes · 1856 downloads",
+      "engagement": 409,
+      "tags": [
+        "model",
+        "audio-text-to-text"
+      ],
+      "normalizedUrl": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+      "titleHash": "bd0ba9bf0d4a0fa3051fe75beca4f4bec32c4f07378ecc6c45da6ddf857b2205",
+      "contentHash": "36d97722886d0d26d2d81632bf23a919853f0f99cdf040da2f61c4970bb8f2cf",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.8709279522399118
+      }
+    }
+  ]
+}
