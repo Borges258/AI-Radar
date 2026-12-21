@@ -1,0 +1,1247 @@
+{
+  "date": "2026-12-21",
+  "stats": {
+    "scraped": 170,
+    "deduped": 45,
+    "scored": 45
+  },
+  "recommendations": [
+    {
+      "url": "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci",
+      "title": "I paid 25x for an AI reviewer. One written range rule did better.",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "My QA agent's reviewer cost $0.133 a run against $0.005 and still said PASS 7 times in 10 on tests that should fail. One written range rule made it INVALID 10…",
+      "author": "Shubham",
+      "publishedAt": "2026-12-20T00:47:22Z",
+      "engagement": 52,
+      "tags": [
+        "ai",
+        "agents",
+        "llm",
+        "claudecode",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci",
+      "titleHash": "67f14cc84feb535a39be9ea2b4221b038da66ae3e6fc982d32ccc6246da662a0",
+      "contentHash": "d6885ef62e5b90e5f7530bb244ffd575ff4101f9a7d998720e8bea7e27d43dd1",
+      "score": 75,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.6,
+        "timeliness": 0.7881319334710768,
+        "engagement": 0.574758623200263
+      },
+      "rank": 1,
+      "reasons": [
+        "领域相关性高",
+        "社区热度高",
+        "综合评分 75"
+      ]
+    },
+    {
+      "url": "https://dev.to/heyvaldemar/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company-30n8",
+      "title": "Prompt Injection Evals — Six Models, One Boundary, Nothing Left the Company",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Prompt injection evals on six small models. They acted on hidden instructions from never to half the time, and zero data left. Gate the boundary.",
+      "author": "Vladimir Mikhalev",
+      "publishedAt": "2026-12-20T03:17:47Z",
+      "engagement": 43,
+      "tags": [
+        "ai",
+        "aiagents",
+        "llm",
+        "security",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/heyvaldemar/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company-30n8",
+      "titleHash": "363b52c1875fabec4410aa492314b80388377af49a8c19fcf4112078d2803517",
+      "contentHash": "6e2de1c89466a550f8ea55fdaaf3eccdcd2c3b0f2da47b2dae4acba08353028c",
+      "score": 75,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.6,
+        "timeliness": 0.8073844662553047,
+        "engagement": 0.5478175588287292
+      },
+      "rank": 2,
+      "reasons": [
+        "领域相关性高",
+        "时效性强",
+        "社区热度高"
+      ]
+    },
+    {
+      "url": "https://dev.to/elregaldo/do-agents-need-memory-6eo",
+      "title": "do agents need memory?",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "on december 8 i posted that agents dont need shared memory anymore. opus found the exact api for a...",
+      "author": "Chandraprakash Darji ",
+      "publishedAt": "2026-12-20T13:51:49Z",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "agents",
+        "llm",
+        "claude",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/elregaldo/do-agents-need-memory-6eo",
+      "titleHash": "5d93ac14f888917c3dfbebc535dc592ff4dbc65cd7c37380fe95808d2f6e880c",
+      "contentHash": "a44be95be3968cb66a824b9c1de732a3d699ae8fe6e5459884036d16c897caf6",
+      "score": 72,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.6,
+        "timeliness": 0.8938438398654043,
+        "engagement": 0.23299000144533963
+      },
+      "rank": 3,
+      "reasons": [
+        "领域相关性高",
+        "时效性强",
+        "综合评分 72"
+      ]
+    },
+    {
+      "url": "https://www.hybridinference.org/",
+      "title": "HybridInference: A Hybrid LLM Inference Gateway for Local GPUs and Cloud APIs",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "matt_d",
+      "publishedAt": "2026-12-20T21:47:19Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.hybridinference.org/",
+      "titleHash": "2a14cbae2e8e922200c4e9993694754c415ba217e7594d8087e0fd811a9ca11f",
+      "contentHash": "2a14cbae2e8e922200c4e9993694754c415ba217e7594d8087e0fd811a9ca11f",
+      "score": 70,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.9647079463207633,
+        "engagement": 0.1590404182398875
+      },
+      "rank": 4,
+      "reasons": [
+        "领域相关性高",
+        "时效性强",
+        "综合评分 70"
+      ]
+    },
+    {
+      "url": "https://dev.to/gabrielanhaia/your-tenacity-retry-wraps-an-sdk-that-already-retries-twice-3-attempts-become-9-3eed",
+      "title": "Your tenacity Retry Wraps an SDK That Already Retries Twice: 3 Attempts Become 9",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "OpenAI's and Anthropic's Python SDKs retry twice by default. Put stop_after_attempt(3) on top and one failing call becomes nine requests.",
+      "author": "Gabriel Anhaia",
+      "publishedAt": "2026-12-19T14:01:05Z",
+      "engagement": 9,
+      "tags": [
+        "python",
+        "llm",
+        "architecture",
+        "ai",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/gabrielanhaia/your-tenacity-retry-wraps-an-sdk-that-already-retries-twice-3-attempts-become-9-3eed",
+      "titleHash": "ccff7df6ea5bbd36ec708e28084f48959825656c68e3ba6d7a8e4c32d4eeaddb",
+      "contentHash": "7cd99778868aeb6e87146f98290f72859c7956ab26e195bd2810efa2ab6cd7e9",
+      "score": 70,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.6,
+        "timeliness": 0.7104999430999785,
+        "engagement": 0.3333333333333333
+      },
+      "rank": 5,
+      "reasons": [
+        "领域相关性高",
+        "综合评分 70"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "title": "Ask HN: Future of AI?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?",
+      "author": "Mahdiii",
+      "publishedAt": "2026-12-20T14:12:38Z",
+      "engagement": 159,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50977135",
+      "titleHash": "26564c5a485c59b86c0a36da765be2d332ef892c54fbd0295b05333d29afb7d6",
+      "contentHash": "17378b12e4b8875e09d527d205e2bfa535fe17a3ee031d74e0b7be33f5e908c0",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.8968343163131748,
+        "engagement": 0.7347066608853083
+      }
+    },
+    {
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "iamank",
+      "publishedAt": "2026-12-20T07:51:46Z",
+      "engagement": 66,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+      "titleHash": "451a3ad1b6d70702f385709dcc1e4179b9f9d3d727848b4d4b6046a6a28a512c",
+      "contentHash": "451a3ad1b6d70702f385709dcc1e4179b9f9d3d727848b4d4b6046a6a28a512c",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8436694738573044,
+        "engagement": 0.6086916009002755
+      }
+    },
+    {
+      "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+      "title": "'Strict liability': The legal standard states are using to try to rein in AI",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "1659447091",
+      "publishedAt": "2026-12-20T22:35:00Z",
+      "engagement": 19,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+      "titleHash": "3c3c36af03854086850f5af63fcba48e543ce5c3ad760184e931d39c47e1230a",
+      "contentHash": "3c3c36af03854086850f5af63fcba48e543ce5c3ad760184e931d39c47e1230a",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9721170683006236,
+        "engagement": 0.4336766652213271
+      }
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+      "title": "FAA Officials Privately Push for A.I. To Take over Some Air Traffic Duties",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bookofjoe",
+      "publishedAt": "2026-12-20T22:52:35Z",
+      "engagement": 14,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+      "titleHash": "5ef4ccfc6fa0f1ca9f5bd41c2878130af62b521efa10dac3309f0dfd7a0f92c4",
+      "contentHash": "5ef4ccfc6fa0f1ca9f5bd41c2878130af62b521efa10dac3309f0dfd7a0f92c4",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9748635345379681,
+        "engagement": 0.3920304196852271
+      }
+    },
+    {
+      "url": "https://tangenteffect.com/posts/the-chefs-won/",
+      "title": "The Chefs Won: Why AI Made Generalists the Winners in Engineering",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "sumbry",
+      "publishedAt": "2026-12-20T20:59:09Z",
+      "engagement": 14,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://tangenteffect.com/posts/the-chefs-won",
+      "titleHash": "03f990d3f393b2879d15a29685e937494a4fbd5abcf9c97edac0f4cfa3ed3481",
+      "contentHash": "03f990d3f393b2879d15a29685e937494a4fbd5abcf9c97edac0f4cfa3ed3481",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9572810579253219,
+        "engagement": 0.3920304196852271
+      }
+    },
+    {
+      "url": "https://adage.com/technology/meta/aa-muse-data-advertising-policy/",
+      "title": "Meta's Muse will use AI conversations to inform ads on Facebook and Instagram",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bookofjoe",
+      "publishedAt": "2026-12-20T20:13:41Z",
+      "engagement": 9,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://adage.com/technology/meta/aa-muse-data-advertising-policy",
+      "titleHash": "1538cea9b69b2c90914b074dfd16e856e7bb881050d021a0f870a87eef119da4",
+      "contentHash": "1538cea9b69b2c90914b074dfd16e856e7bb881050d021a0f870a87eef119da4",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.950322950420807,
+        "engagement": 0.3333333333333333
+      }
+    },
+    {
+      "url": "https://motionscript.dev",
+      "title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "Motionscript is an open source engine for building powerful 2D and 3D motion graphics while providing a visual editor for humans and agents alike to work on it.",
+      "author": "kevinoliveira",
+      "publishedAt": "2026-12-20T19:30:58Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://motionscript.dev/",
+      "titleHash": "e26812aed73d4fbe1afb09d9f966e14f768502fe7aa7d9044c1af1f5cd296717",
+      "contentHash": "f6af359c6f5fea1e6b4c3825ef6ac893245d81bd170dcf9d04fa6c3e6e2f1645",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.9438317827435093,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://countercraft.substack.com/p/ai-scandals-have-publishing-in-its",
+      "title": "AI Scandals Have Publishing in Its Sports Doping Era",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "crescit_eundo",
+      "publishedAt": "2026-12-20T21:40:29Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://countercraft.substack.com/p/ai-scandals-have-publishing-in-its",
+      "titleHash": "24bdbacbe8d549d37b88606a5978cf77bc5b2f8e94cb9ed8f29a1b6d78e5af93",
+      "contentHash": "24bdbacbe8d549d37b88606a5978cf77bc5b2f8e94cb9ed8f29a1b6d78e5af93",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9636508098493254,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://blog.keyvan.net/p/ai-has-done-away-with-writing-as",
+      "title": "'AI has done away with writing as a proof of effort'",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "k1m",
+      "publishedAt": "2026-12-20T17:41:18Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://blog.keyvan.net/p/ai-has-done-away-with-writing-as",
+      "titleHash": "d03eb1d29d37f86bd55e249653a6acc85d29cfd46597331b578f8c22636c575e",
+      "contentHash": "d03eb1d29d37f86bd55e249653a6acc85d29cfd46597331b578f8c22636c575e",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9273692868578617,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://bsky.app/profile/thedavidpakmanshow.bsky.social/post/3n52f3fjeoc22",
+      "title": "Nora AI chatbot refuses to say who won 2020 and 2024 elections",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jakelazaroff",
+      "publishedAt": "2026-12-20T04:29:19Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://bsky.app/profile/thedavidpakmanshow.bsky.social/post/3n52f3fjeoc22",
+      "titleHash": "adc520ee48fa871093e24baa2dcfe90e939c4388564cb3bb00a6e6d0d70e9f79",
+      "contentHash": "adc520ee48fa871093e24baa2dcfe90e939c4388564cb3bb00a6e6d0d70e9f79",
+      "score": 57,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8167046671684146,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=es0ezExKniE",
+      "title": "Did AI Just Read Trump and Epstein's Lips from 1992? [video]",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Bender",
+      "publishedAt": "2026-12-20T23:11:16Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.youtube.com/watch?v=es0ezExKniE",
+      "titleHash": "332cc499eb2ed9d2e2e2d7404fc7fb5a36fdc100f57ec2ea0b8263496c641f8b",
+      "contentHash": "332cc499eb2ed9d2e2e2d7404fc7fb5a36fdc100f57ec2ea0b8263496c641f8b",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9777903182590416,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://minimaxir.com/2026/12/nano-banana-3/",
+      "title": "Nano Banana 3 can reliably generate images that are not \"AI Slop\"",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "minimaxir",
+      "publishedAt": "2026-12-20T21:34:04Z",
+      "engagement": 5,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://minimaxir.com/2026/12/nano-banana-3",
+      "titleHash": "8b91db447965023066c264ab44e43155f5b866c226c2331e7bc4a2b1675e275d",
+      "contentHash": "8b91db447965023066c264ab44e43155f5b866c226c2331e7bc4a2b1675e275d",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9626591825716281,
+        "engagement": 0.25938375012788123
+      }
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/cwgklldrp8lko",
+      "title": "His exam results sparked suspicions of AI cheating then was found dead",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "password54321",
+      "publishedAt": "2026-12-20T16:43:27Z",
+      "engagement": 5,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.bbc.com/news/articles/cwgklldrp8lko",
+      "titleHash": "9a7d22604c7d96955b1ae89e951e47881f407d37be993821947ef09762e5cb56",
+      "contentHash": "9a7d22604c7d96955b1ae89e951e47881f407d37be993821947ef09762e5cb56",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9188012018205869,
+        "engagement": 0.25938375012788123
+      }
+    },
+    {
+      "url": "https://www.proofnews.org/doctors-are-making-up-to-400-an-hour-training-ai-some-fear-the-risks-for-patients/",
+      "title": "Doctors Fear AI Could Hurt Patients, but They're Still Training It",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "DeepLogin",
+      "publishedAt": "2026-12-20T11:06:24Z",
+      "engagement": 5,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.proofnews.org/doctors-are-making-up-to-400-an-hour-training-ai-some-fear-the-risks-for-patients",
+      "titleHash": "ee06c4b90b1ccd46b0f9cc5b370ff0cd4d580cc7a32cef351fe5bcd0e7200ce3",
+      "contentHash": "ee06c4b90b1ccd46b0f9cc5b370ff0cd4d580cc7a32cef351fe5bcd0e7200ce3",
+      "score": 58,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8704321898109921,
+        "engagement": 0.25938375012788123
+      }
+    },
+    {
+      "url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1",
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "_____k",
+      "publishedAt": "2026-12-20T08:47:00Z",
+      "engagement": 5,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1",
+      "titleHash": "5d12ba3b99140b219e411f416ccd641c5706cf0e5dd753b39d6febb1c1d009ac",
+      "contentHash": "5d12ba3b99140b219e411f416ccd641c5706cf0e5dd753b39d6febb1c1d009ac",
+      "score": 58,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8511794922664383,
+        "engagement": 0.25938375012788123
+      }
+    },
+    {
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "zanek",
+      "publishedAt": "2026-12-21T00:41:17Z",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "titleHash": "7ece0f8b96f8a454b8431c656a57cdaf0148793e58281a112f5c5e340359a579",
+      "contentHash": "7ece0f8b96f8a454b8431c656a57cdaf0148793e58281a112f5c5e340359a579",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9920152587595505,
+        "engagement": 0.23299000144533963
+      }
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50975670",
+      "title": "Ask HN: Is x.com currently a bubble of AI hype?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Gooblebrai",
+      "publishedAt": "2026-12-20T11:19:03Z",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50975670",
+      "titleHash": "95af5f4ddb43750dc0d16fc7ac8fc67c1e1538c14018081e3c11ecc722b16858",
+      "contentHash": "95af5f4ddb43750dc0d16fc7ac8fc67c1e1538c14018081e3c11ecc722b16858",
+      "score": 58,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8722007017739585,
+        "engagement": 0.23299000144533963
+      }
+    },
+    {
+      "url": "https://www.unite.ai/a-clinical-psychiatrists-take-on-ai-brain-fry/",
+      "title": "A clinical psychiatrist's take on AI 'brain fry'",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "50kIters",
+      "publishedAt": "2026-12-20T10:53:56Z",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.unite.ai/a-clinical-psychiatrists-take-on-ai-brain-fry",
+      "titleHash": "c3a3cbb7ff4d2061b9a2dddbd554b5dc4530911a6870fa711b6136023f49e903",
+      "contentHash": "c3a3cbb7ff4d2061b9a2dddbd554b5dc4530911a6870fa711b6136023f49e903",
+      "score": 58,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.868692816824103,
+        "engagement": 0.23299000144533963
+      }
+    },
+    {
+      "url": "https://sain-plan.ai/",
+      "title": "The SAIN Plan: Stop AI Now",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "T-A",
+      "publishedAt": "2026-12-20T08:19:23Z",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://sain-plan.ai/",
+      "titleHash": "5ca8d173a69ed05e9c3d0e8fadd55b6b9fa0a72a083ff8461be6b7c5b240b2b7",
+      "contentHash": "5ca8d173a69ed05e9c3d0e8fadd55b6b9fa0a72a083ff8461be6b7c5b240b2b7",
+      "score": 57,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8474161625070575,
+        "engagement": 0.23299000144533963
+      }
+    },
+    {
+      "url": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security",
+      "title": "Using AI agents to test a bank's security",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "pqlr",
+      "publishedAt": "2026-12-20T23:12:52Z",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security",
+      "titleHash": "38f70ccf7a36f58fefc0c21d0123d57b233540d7cc6dc2a04b837fb4323c4abd",
+      "contentHash": "38f70ccf7a36f58fefc0c21d0123d57b233540d7cc6dc2a04b837fb4323c4abd",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9780413699651336,
+        "engagement": 0.23299000144533963
+      }
+    },
+    {
+      "url": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities",
+      "title": "Numerical Irregularities in ICLR 2027 Submissions Are Likely Caused by LLMs",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "nielstron",
+      "publishedAt": "2026-12-20T17:32:26Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities",
+      "titleHash": "fda682c46e7dbdffcf9a35bc1d770dc348da108693a14d48f2f94a4a430e881e",
+      "contentHash": "fda682c46e7dbdffcf9a35bc1d770dc348da108693a14d48f2f94a4a430e881e",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.926050890744763,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+      "title": "Researchers develop energy-efficient LLM that cuts energy use 96%",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "colinprince",
+      "publishedAt": "2026-12-20T19:16:22Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+      "titleHash": "a3f0b664c6c2070874cd3999d97c8867a02e086d429d044c6fd45cfc156da137",
+      "contentHash": "a3f0b664c6c2070874cd3999d97c8867a02e086d429d044c6fd45cfc156da137",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.941623365765306,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+      "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "sharanrajt",
+      "publishedAt": "2026-12-20T02:34:15Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+      "titleHash": "815e8b2fa4b2eed76d82b938790765bebce8e74023de60ff27cbaa6ed9c24883",
+      "contentHash": "815e8b2fa4b2eed76d82b938790765bebce8e74023de60ff27cbaa6ed9c24883",
+      "score": 69,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.801764571985216,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Signpost/2026-12-17/Opinion",
+      "title": "I Am a Wikipedia Administrator, and I Have Used an LLM to Edit and Found It Good",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "DeepLogin",
+      "publishedAt": "2026-12-20T11:31:09Z",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Signpost/2026-12-17/Opinion",
+      "titleHash": "a85f8f65b9d625a8fa24741ef700e33d77b4d69e062aabfcea63d032ceac2488",
+      "contentHash": "a85f8f65b9d625a8fa24741ef700e33d77b4d69e062aabfcea63d032ceac2488",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.873895684068025,
+        "engagement": 0.23299000144533963
+      }
+    },
+    {
+      "url": "https://blog.luap.info/llms-wont-kill-saas-or-developers.html",
+      "title": "LLMs Won't Kill SaaS. Or Developers",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "polote",
+      "publishedAt": "2026-12-20T16:33:48Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://blog.luap.info/llms-wont-kill-saas-or-developers.html",
+      "titleHash": "8d9fe3d467de79b64bbed54805d068d661f911bf146b180f96e7e0b0cac3ad2c",
+      "contentHash": "8d9fe3d467de79b64bbed54805d068d661f911bf146b180f96e7e0b0cac3ad2c",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9173796771355164,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://prune-agents.vercel.app/case-studies",
+      "title": "Show HN: Prune – ablation testing for multi-agent LLM systems",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "vijaynishanth",
+      "publishedAt": "2026-12-20T13:36:13Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://prune-agents.vercel.app/case-studies",
+      "titleHash": "0af4bf4340a1e534c5a20f2b17069b6625efdf602e665910932d95be2e0e7a8c",
+      "contentHash": "0af4bf4340a1e534c5a20f2b17069b6625efdf602e665910932d95be2e0e7a8c",
+      "score": 69,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.8916093182967881,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50982359",
+      "title": "Ask HN: Can a .txt-to-assembly LLM compiler cook, or is it just hype?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "thealidev",
+      "publishedAt": "2026-12-20T22:08:19Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=50982359",
+      "titleHash": "9141c9441a8561b611087abd70756be0ec73cefdef621aa37c3cc2bc67fcce1c",
+      "contentHash": "9141c9441a8561b611087abd70756be0ec73cefdef621aa37c3cc2bc67fcce1c",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9679639788899794,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://www.hybridinference.org/",
+      "title": "HybridInference: A Hybrid LLM Inference Gateway for Local GPUs and Cloud APIs",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "matt_d",
+      "publishedAt": "2026-12-20T21:47:19Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.hybridinference.org/",
+      "titleHash": "2a14cbae2e8e922200c4e9993694754c415ba217e7594d8087e0fd811a9ca11f",
+      "contentHash": "2a14cbae2e8e922200c4e9993694754c415ba217e7594d8087e0fd811a9ca11f",
+      "score": 70,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.9647079463207633,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://healeycodes.com/running-an-llm-on-the-apollo-guidance-computer",
+      "title": "Running an LLM on the Apollo Guidance Computer",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "healeycodes",
+      "publishedAt": "2026-12-20T15:07:18Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://healeycodes.com/running-an-llm-on-the-apollo-guidance-computer",
+      "titleHash": "eef0b9b020c07814c050d084bea53d48af253a72def9136ee20d4022be2916ad",
+      "contentHash": "eef0b9b020c07814c050d084bea53d48af253a72def9136ee20d4022be2916ad",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9047353233672711,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://asciipr0n.com/bonnie/art.html",
+      "title": "You can tell",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "dustyweb",
+      "publishedAt": "2026-12-20T08:37:38.019-06:00",
+      "engagement": 15,
+      "tags": [
+        "ai",
+        "art",
+        "culture",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://asciipr0n.com/bonnie/art.html",
+      "titleHash": "d25cb4186d865c465e07c7589c3e5e294da857aa2533838875cba5ef7e889f12",
+      "contentHash": "d25cb4186d865c465e07c7589c3e5e294da857aa2533838875cba5ef7e889f12",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.8,
+        "timeliness": 0.9004390276264972,
+        "engagement": 0.4013733275519749
+      }
+    },
+    {
+      "url": "https://carette.xyz/posts/one_project_all_responsible/",
+      "title": "Built it, own it",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "LucidLynx",
+      "publishedAt": "2026-12-20T08:33:42.223-06:00",
+      "engagement": 9,
+      "tags": [
+        "ai",
+        "culture",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://carette.xyz/posts/one_project_all_responsible",
+      "titleHash": "398f8ee34d642835b250219fd8a5cb218b6af320484709586e82aeee6cdd0771",
+      "contentHash": "398f8ee34d642835b250219fd8a5cb218b6af320484709586e82aeee6cdd0771",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.8,
+        "timeliness": 0.8998714251386088,
+        "engagement": 0.3333333333333333
+      }
+    },
+    {
+      "url": "https://johnlian.net/posts/wingdex/",
+      "title": "Is this a pigeon? (×300)",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "w0nder1ng",
+      "publishedAt": "2026-12-19T20:30:47.427-06:00",
+      "engagement": 23,
+      "tags": [
+        "ai",
+        "mobile",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://johnlian.net/posts/wingdex",
+      "titleHash": "e73ac6e6b2a3408d0a5ae584da05c5361d3efc18eb10ee66ed2e7686bd1ed3f1",
+      "contentHash": "e73ac6e6b2a3408d0a5ae584da05c5361d3efc18eb10ee66ed2e7686bd1ed3f1",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.8,
+        "timeliness": 0.8013196461157731,
+        "engagement": 0.46007041390386866
+      }
+    },
+    {
+      "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
+      "title": "We have protobuf at home",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "linkdd",
+      "publishedAt": "2026-12-20T15:15:44.677-06:00",
+      "engagement": 16,
+      "tags": [
+        "c",
+        "programming",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home",
+      "titleHash": "c2b00ec1f0d7036efefa456930e3867abe7f2e9ab5125ec427c64f3eae5205b6",
+      "contentHash": "c2b00ec1f0d7036efefa456930e3867abe7f2e9ab5125ec427c64f3eae5205b6",
+      "score": 57,
+      "breakdown": {
+        "relevance": 0.3,
+        "authority": 0.8,
+        "timeliness": 0.9598333259300222,
+        "engagement": 0.41014964045942465
+      }
+    },
+    {
+      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+      "title": "Can you prove why your AI declined a customer?",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "If your product uses AI to make a decision about a person, write down why it made that decision at...",
+      "author": "Nnamdi Felix Ibe",
+      "publishedAt": "2026-12-19T18:19:54Z",
+      "engagement": 171,
+      "tags": [
+        "discuss",
+        "ai",
+        "programming",
+        "startup",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+      "titleHash": "e4033a3034e931d6f628c8f3c0cc781958a67500782bd89bad6ec3d903f7900a",
+      "contentHash": "b4447f8359a64bc7169c1ba8e0f66bfbdffd9cf0b41bf45fca97b7187b1accd8",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.6,
+        "timeliness": 0.7406263093130019,
+        "engagement": 0.7451761489691829
+      }
+    },
+    {
+      "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+      "title": "To Ship or Not to Ship... Not Quite",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "A receipt and return tracker, built in one week.   TL;DR: Not Quite is a free receipt and return...",
+      "author": "Earl Grey",
+      "publishedAt": "2026-12-20T01:02:25Z",
+      "engagement": 54,
+      "tags": [
+        "ai",
+        "showdev",
+        "buildinpublic",
+        "antigravity",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+      "titleHash": "70a93dd10e9680438ff4e90fc3ee5799676dd727106e57a705231caee1832206",
+      "contentHash": "3e175227a7c828589ca4d1bff73c06fe4a75fd4f57abf32cac35ad742d506e70",
+      "score": 58,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.6,
+        "timeliness": 0.7900374012434477,
+        "engagement": 0.5801208964980813
+      }
+    },
+    {
+      "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+      "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
+      "author": "EffessDev",
+      "publishedAt": "2026-12-20T13:51:21Z",
+      "engagement": 92,
+      "tags": [
+        "ai",
+        "productivity",
+        "programming",
+        "opensource",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+      "titleHash": "e0c4c7d879c17bba06d67c58f9f64edc6a2ca316434fe9924dc6abfd7d46a098",
+      "contentHash": "0bbc51d7b902ba74ccc8b266161f57232b59675b0481f969461e0672de1572a2",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.6,
+        "timeliness": 0.8937769140166837,
+        "engagement": 0.6561609828513117
+      }
+    },
+    {
+      "url": "https://dev.to/asynchronope/i-checked-whether-a-qr-code-really-flips-a-422b-model-5bpb",
+      "title": "I checked whether a QR code really flips a 422B model",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Okay, I need to tell you about this QR code, because I spent about three hours chasing it and the...",
+      "author": "Gilang Adam",
+      "publishedAt": "2026-12-20T12:35:37Z",
+      "engagement": 9,
+      "tags": [
+        "ai",
+        "machinelearning",
+        "llm",
+        "opensource",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/asynchronope/i-checked-whether-a-qr-code-really-flips-a-422b-model-5bpb",
+      "titleHash": "7dffd242b10e50573428b51845f7601516648685b6c91cbea7100bcd246921ef",
+      "contentHash": "7fb91ba49c2401f9ffde0a08801be25cfccbd8242982ecb8e3ae46b0f4628c9c",
+      "score": 68,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.6,
+        "timeliness": 0.8829819317484926,
+        "engagement": 0.3333333333333333
+      }
+    },
+    {
+      "url": "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci",
+      "title": "I paid 25x for an AI reviewer. One written range rule did better.",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "My QA agent's reviewer cost $0.133 a run against $0.005 and still said PASS 7 times in 10 on tests that should fail. One written range rule made it INVALID 10…",
+      "author": "Shubham",
+      "publishedAt": "2026-12-20T00:47:22Z",
+      "engagement": 52,
+      "tags": [
+        "ai",
+        "agents",
+        "llm",
+        "claudecode",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci",
+      "titleHash": "67f14cc84feb535a39be9ea2b4221b038da66ae3e6fc982d32ccc6246da662a0",
+      "contentHash": "d6885ef62e5b90e5f7530bb244ffd575ff4101f9a7d998720e8bea7e27d43dd1",
+      "score": 75,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.6,
+        "timeliness": 0.7881319334710768,
+        "engagement": 0.574758623200263
+      }
+    },
+    {
+      "url": "https://dev.to/mrzaizai2k/the-results-near-adapt-quality-40-fewer-layers-200x-faster-and-why-the-smaller-model-won-4cdg",
+      "title": "📊 The Results: Near-ADAPT Quality, ~40% Fewer Layers, 200x Faster (and Why the Smaller Model Won)",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Months of generating data. Two GPUs turning my room into a sauna. One thesis defense. 🎓  Time for the...",
+      "author": "Mai Chi Bao",
+      "publishedAt": "2026-12-20T13:00:00Z",
+      "engagement": 5,
+      "tags": [
+        "mrzaizai2k",
+        "llm",
+        "quantum",
+        "machinelearning",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/mrzaizai2k/the-results-near-adapt-quality-40-fewer-layers-200x-faster-and-why-the-smaller-model-won-4cdg",
+      "titleHash": "e337cc22688e0cef752c65e7228bac10f178678c100acecb8b3de5280f8134da",
+      "contentHash": "d88aff3e20c4cc43d76d17bfb809df9055a46ee668683583ad1cc3b8b4a4314f",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.6,
+        "timeliness": 0.8864432093665323,
+        "engagement": 0.25938375012788123
+      }
+    },
+    {
+      "url": "https://dev.to/gabrielanhaia/your-tenacity-retry-wraps-an-sdk-that-already-retries-twice-3-attempts-become-9-3eed",
+      "title": "Your tenacity Retry Wraps an SDK That Already Retries Twice: 3 Attempts Become 9",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "OpenAI's and Anthropic's Python SDKs retry twice by default. Put stop_after_attempt(3) on top and one failing call becomes nine requests.",
+      "author": "Gabriel Anhaia",
+      "publishedAt": "2026-12-19T14:01:05Z",
+      "engagement": 9,
+      "tags": [
+        "python",
+        "llm",
+        "architecture",
+        "ai",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/gabrielanhaia/your-tenacity-retry-wraps-an-sdk-that-already-retries-twice-3-attempts-become-9-3eed",
+      "titleHash": "ccff7df6ea5bbd36ec708e28084f48959825656c68e3ba6d7a8e4c32d4eeaddb",
+      "contentHash": "7cd99778868aeb6e87146f98290f72859c7956ab26e195bd2810efa2ab6cd7e9",
+      "score": 70,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.6,
+        "timeliness": 0.7104999430999785,
+        "engagement": 0.3333333333333333
+      }
+    },
+    {
+      "url": "https://dev.to/elregaldo/do-agents-need-memory-6eo",
+      "title": "do agents need memory?",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "on december 8 i posted that agents dont need shared memory anymore. opus found the exact api for a...",
+      "author": "Chandraprakash Darji ",
+      "publishedAt": "2026-12-20T13:51:49Z",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "agents",
+        "llm",
+        "claude",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/elregaldo/do-agents-need-memory-6eo",
+      "titleHash": "5d93ac14f888917c3dfbebc535dc592ff4dbc65cd7c37380fe95808d2f6e880c",
+      "contentHash": "a44be95be3968cb66a824b9c1de732a3d699ae8fe6e5459884036d16c897caf6",
+      "score": 72,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.6,
+        "timeliness": 0.8938438398654043,
+        "engagement": 0.23299000144533963
+      }
+    },
+    {
+      "url": "https://dev.to/heyvaldemar/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company-30n8",
+      "title": "Prompt Injection Evals — Six Models, One Boundary, Nothing Left the Company",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Prompt injection evals on six small models. They acted on hidden instructions from never to half the time, and zero data left. Gate the boundary.",
+      "author": "Vladimir Mikhalev",
+      "publishedAt": "2026-12-20T03:17:47Z",
+      "engagement": 43,
+      "tags": [
+        "ai",
+        "aiagents",
+        "llm",
+        "security",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/heyvaldemar/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company-30n8",
+      "titleHash": "363b52c1875fabec4410aa492314b80388377af49a8c19fcf4112078d2803517",
+      "contentHash": "6e2de1c89466a550f8ea55fdaaf3eccdcd2c3b0f2da47b2dae4acba08353028c",
+      "score": 75,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.6,
+        "timeliness": 0.8073844662553047,
+        "engagement": 0.5478175588287292
+      }
+    },
+    {
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "text-generation · 452 likes · 4868 downloads",
+      "engagement": 452,
+      "tags": [
+        "model",
+        "text-generation"
+      ],
+      "normalizedUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "titleHash": "f90e8d7638790912f9a35e39c7fe1060fc5b5e657269f19f4d91bc213c9968a9",
+      "contentHash": "e9f142214b9f0afefa071b7491a9b4605777cb023fdaa1b13fb0fbde8cf76957",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.8853660673376106
+      }
+    },
+    {
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "image-text-to-text · 529 likes · 648849 downloads",
+      "engagement": 529,
+      "tags": [
+        "model",
+        "image-text-to-text"
+      ],
+      "normalizedUrl": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "titleHash": "1bd359aa4a9ced2b655ec25990c629ed22c5a9484344279356ec98b3edebb488",
+      "contentHash": "85feaea1f0d40af047d66fb3a0a76e385ba23583c107c0d294653e8cde4b8433",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.9080919565335964
+      }
+    },
+    {
+      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+      "title": "Sandflow/dust-research-v1-9b",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "image-text-to-text · 427 likes · 3570 downloads",
+      "engagement": 427,
+      "tags": [
+        "model",
+        "image-text-to-text"
+      ],
+      "normalizedUrl": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+      "titleHash": "163d78112dd7087c52c1601e08d6f5996d59634535bec115e290cd0639804b26",
+      "contentHash": "d3411c98d5732674915e370d8e2a71d0db3a40ba5a5cc34f0a9e919917fd0ad7",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.8771479230043907
+      }
+    }
+  ]
+}
