@@ -1,0 +1,1641 @@
+{
+  "date": "2026-12-31",
+  "stats": {
+    "scraped": 170,
+    "deduped": 65,
+    "scored": 65
+  },
+  "summary": "今日资讯聚焦AI前沿与硬核极客探索。SpaceX与Anthropic的AI合作引发热议；复古计算挑战让LLM在VAX上运行；Openloss项目创新压缩基准评测开源模型。此外，两篇ArXiv论文分别探讨LLM驱动的状态条件算法设计及多模态决策模型的并行推理优化，展现AI在算法设计与推理效率上的最新突破。",
+  "recommendations": [
+    {
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;G6gAj\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;G6gAj</a>, <a href=\"https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;30&#x2F;technology&#x2F;ai-elon-musk-spacex-anthropic-openai.html\" rel=\"nofollow\">https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;30&#x2F;technology&#x2F;ai-...</a><p><a href=\"https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;media-telecom&#x2F;spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;media-telecom&#x2F;spacex-covert...</a>",
+      "author": "mraniki",
+      "publishedAt": "2026-12-30T18:09:34Z",
+      "engagement": 463,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "titleHash": "a212311f8e224d136c8785e419ad22358d82a24f4dbcc4382e99f58aa50129fe",
+      "contentHash": "c30b0dd0fd515df1a35521ffb926c348eb6ee2991e05a95374d7d4579b6acb27",
+      "score": 82,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.918480621565568,
+        "engagement": 0.8888393268516269
+      },
+      "rank": 1,
+      "reasons": [
+        "揭秘AI巨头间的技术流动与合作"
+      ],
+      "overview": "报道了SpaceX使用Anthropic的AI技术来训练其AI模型Grok，揭示了不同科技企业间在AI基础设施与模型训练方面的潜在合作或技术流动。"
+    },
+    {
+      "url": "https://github.com/dboreham/vaxllm",
+      "title": "Show HN: LLM Inference on a VAX",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "I&#x27;d been wondering how far back in computer history it would have been plausible for someone to invent the LLM concept, given available hardware. Over the Thanksgiving holiday I resurrected my VAX (a little one: Vaxstation 4000) and gave Claude a VMS login. It was able to port inference code for simple models to DEC C and run some simple models. Not exactly ChatGPT though -- these models only understand children&#x27;s&#x27; stories.",
+      "author": "dboreham",
+      "publishedAt": "2026-12-30T23:51:19Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/dboreham/vaxllm",
+      "titleHash": "2dd90ce8c3e8bd24d0c40ea8919b0a502fdc6992da387b8c1240c461363eec7b",
+      "contentHash": "12a8f140b7f54579a67678572ed005766b5fc0765736acbfec855da4cf8b3956",
+      "score": 82,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.9702510433874324,
+        "engagement": 0.1590404182398875
+      },
+      "rank": 2,
+      "reasons": [
+        "复古硬件挑战LLM，极具极客趣味"
+      ],
+      "overview": "作者探索LLM概念的历史可行性，通过在感恩节假期期间，尝试在古老的VAX计算机上运行LLM推理，展示了从早期硬件到现代AI的惊人技术跨度。"
+    },
+    {
+      "url": "https://openloss.com/",
+      "title": "Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "Hey HN! I scored various open-weight LLMs with perplexity-like scoring (bits per byte), similarly to the Anthropic and OpenAI posts<p>Only base models are scored (non-instruct), ideally pure next-token predictors although recently even base models undergo some chat &#x2F; instruction training before post-training (more on that on the website).<p>The scoring is subdivided into code, math, and blogs<p>Blogs is particularly interesting, as you can see how the public intuition that Gemma 31B and OG Llama 70B models are the most &quot;tasteful&quot; writers seems to emerge here too<p>Let me know what you think!",
+      "author": "belluxx",
+      "publishedAt": "2026-12-30T16:05:09Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://openloss.com/",
+      "titleHash": "08f988c2ce42159704ee7c69c71336af686cdcda1f1c0b2dbf2f652938800df1",
+      "contentHash": "43461c89019b8a22ce655c0987887f6d6aa04111a6fcce6b52f2a84bda4874c1",
+      "score": 81,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.9003270270843571,
+        "engagement": 0.20068666377598746
+      },
+      "rank": 3,
+      "reasons": [
+        "创新的LLM压缩评测基准"
+      ],
+      "overview": "介绍了一个名为Openloss的开源项目，它通过比特每字节（bits per byte）的压缩基准来评估172个开源基础LLM的性能，提供不同于传统困惑度的模型质量衡量方式。"
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47763v1",
+      "title": "From $\\mathcal{A}$ to $(\\mathcal{A} \\mid \\boldsymbol{s})$: State-Conditioned Optimization Algorithm Design with Large Language Models",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Large language models (LLMs) have reshaped automated algorithm design by evolving executable solvers for optimization. Yet most existing approaches search for an unconditional algorithm $\\mathcal{A}$ rather than a state-conditioned algorithmic policy that adapts to the evolving optimization state $\\boldsymbol{s}$. Such fixed, monolithic solvers may have limited adaptability to unfamiliar landscapes, dimensions, or tighter budgets. We introduce $\\text{Meta}^2$, a bilevel framework for co-learning a compact library of search operators and a state-conditioned algorithm design policy. This moves the LLM one level higher, from designing a single solver to evolving the algorithm design space within which the policy learns to select operators, allocate budgets, and tune parameters. Our design enables a single trained policy to tailor algorithms to individual problem instances and adapt them as the optimization state evolves, with a shared blackboard preserving search continuity across operator switches. $\\text{Meta}^2$ achieves the highest mean score among 19 methods on all test suites, including two zero-shot transfer benchmarks, while averaging $0.31$ s per task at test time. These results demonstrate the potential of state conditioning to overcome the generalization limits of static LLM-generated algorithms.",
+      "publishedAt": "2026-12-30T05:04:38Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47763v1",
+      "titleHash": "d32aa82f54f15b4b98b8bb27766558eeed7c15e9ea966eb3bdf510bc5006eea9",
+      "contentHash": "083a0735e236f79c120ba67c6cad218cca96a92383277e3162e8229cd44804a4",
+      "score": 81,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8097922008640361,
+        "engagement": 0
+      },
+      "rank": 4,
+      "reasons": [
+        "LLM驱动动态算法设计的新范式"
+      ],
+      "overview": "这篇ArXiv论文提出了一种新的LLM辅助算法设计框架，从无条件算法优化转向状态条件优化，旨在让LLM根据具体问题的实时状态动态生成和调整可执行的优化求解器。"
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47735v1",
+      "title": "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "While large multimodal models excel at open-ended generation and reasoning, using them for frequent structured decision making remains inefficient due to autoregressive decoding. Building a unified multimodal decision model faces two core challenges: balancing the trade-off between bidirectional decision accuracy and shared-prefix efficiency across multiple questions, and developing effective training recipes to unify strong text reasoning and visual understanding into a single model. We introduce SingVL-S1, a family of open-source 4B and 27B multimodal decision models that unify Choice, Noul, and Score as single-token prediction. To train these models, we curate over 9.2M text and 5.5M multimodal examples and incorporate recursive data improvement for iterative data refinement. We then adopt a sample-train-merge paradigm with two-stage attention training and expert merging to integrate text and vision strengths into a unified model. At inference time, SingVL-S1 uses full bidirectional attention for single-question accuracy and switches to RI-Mask parallel execution with logical position alignment and per-branch state isolation to answer multiple shared-prefix questions in one forward pass. SingVL-S1 4B achieves state-of-the-art Decision Index Full scores of 59.35 on Text and 71.18 on Vision, surpassing the strongest 4B Vision baseline by 3.3 points, and ranks first across five external public benchmarks with a 78.47 overall average. On a single accelerator with a 10,000-token context and ten questions, RI-Mask reduces median local API latency from 2,452.4 ms to 1,061.1 ms, delivering a 2.31x speedup over prefix-cached batching and a 9.13x speedup over serial inference.",
+      "publishedAt": "2026-12-30T04:33:03Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47735v1",
+      "titleHash": "31082f31cc2239402068b426245930b1a3cf17daf54b840e546ebdd41704c296",
+      "contentHash": "b498ad137b8ede84f6f918319613951f5db1e96cf23f237f80055a4fefaf9a29",
+      "score": 81,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8056989032346398,
+        "engagement": 0
+      },
+      "rank": 5,
+      "reasons": [
+        "多模态模型并行推理效率提升"
+      ],
+      "overview": "提出SingVL-S1模型，一种统一的多模态决策模型，通过高效的共享前缀并行推理机制，解决了大型多模态模型在结构化决策任务中因自回归解码而导致的效率低下问题。"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;G6gAj\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;G6gAj</a>, <a href=\"https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;30&#x2F;technology&#x2F;ai-elon-musk-spacex-anthropic-openai.html\" rel=\"nofollow\">https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;30&#x2F;technology&#x2F;ai-...</a><p><a href=\"https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;media-telecom&#x2F;spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;media-telecom&#x2F;spacex-covert...</a>",
+      "author": "mraniki",
+      "publishedAt": "2026-12-30T18:09:34Z",
+      "engagement": 463,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "titleHash": "a212311f8e224d136c8785e419ad22358d82a24f4dbcc4382e99f58aa50129fe",
+      "contentHash": "c30b0dd0fd515df1a35521ffb926c348eb6ee2991e05a95374d7d4579b6acb27",
+      "score": 82,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.918480621565568,
+        "engagement": 0.8888393268516269
+      }
+    },
+    {
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "title": "Nobody asked for this AI future",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "7777777phil",
+      "publishedAt": "2026-12-30T20:14:05Z",
+      "engagement": 178,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "titleHash": "461ff9b1dd42b2f1fa6e5b546658901a954144f2e9cf9499152007828ddc8442",
+      "contentHash": "461ff9b1dd42b2f1fa6e5b546658901a954144f2e9cf9499152007828ddc8442",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9370152873927485,
+        "engagement": 0.7509510103266311
+      }
+    },
+    {
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "danirod",
+      "publishedAt": "2026-12-30T15:42:51Z",
+      "engagement": 64,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30",
+      "titleHash": "18b07f984ed0bdac1af801bc156f301dedf8ed3ffc203b532a2ce94cdbffe094",
+      "contentHash": "18b07f984ed0bdac1af801bc156f301dedf8ed3ffc203b532a2ce94cdbffe094",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8971113670175077,
+        "engagement": 0.6043044522142852
+      }
+    },
+    {
+      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+      "title": "The Most Important Question of the Post-AI Era",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "waingake",
+      "publishedAt": "2026-12-30T23:16:43Z",
+      "engagement": 52,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+      "titleHash": "84d97e0dab8fad750ed3e807e6f505a13f4642c560cc03ac384a23603a366693",
+      "contentHash": "84d97e0dab8fad750ed3e807e6f505a13f4642c560cc03ac384a23603a366693",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9648795261277758,
+        "engagement": 0.574758623200263
+      }
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "saikatsg",
+      "publishedAt": "2026-12-30T17:19:20Z",
+      "engagement": 44,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+      "titleHash": "7216f43da5b60ed4ceaf307546b6399946d5a10bc2247d61d44d008bf8ca51f8",
+      "contentHash": "7216f43da5b60ed4ceaf307546b6399946d5a10bc2247d61d44d008bf8ca51f8",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9111074441558176,
+        "engagement": 0.5510708379251146
+      }
+    },
+    {
+      "url": "https://twitter.com/VictorTaelin/status/2138069426578805175",
+      "title": "Anthropic refused $100k refund to AI researcher",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "wg0",
+      "publishedAt": "2026-12-30T05:54:05Z",
+      "engagement": 42,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://twitter.com/VictorTaelin/status/2138069426578805175",
+      "titleHash": "d9e1e35392677252ebd31959fe4df6b1fc07a5f88e81f7c491fce754dca41f6e",
+      "contentHash": "d9e1e35392677252ebd31959fe4df6b1fc07a5f88e81f7c491fce754dca41f6e",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8162428852706475,
+        "engagement": 0.5444894851931955
+      }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
+      "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "vemv",
+      "publishedAt": "2026-12-30T20:20:51Z",
+      "engagement": 39,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.youtube.com/watch?v=HjKRaty1dU4",
+      "titleHash": "331ec88c170d55732e1a0b6c0abb83becef654f30efbb686def92c2d40f903b4",
+      "contentHash": "331ec88c170d55732e1a0b6c0abb83becef654f30efbb686def92c2d40f903b4",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9380331729578918,
+        "engagement": 0.5340199971093208
+      }
+    },
+    {
+      "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
+      "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "10xDev",
+      "publishedAt": "2026-12-30T22:32:15Z",
+      "engagement": 33,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
+      "titleHash": "03ec3b05b88fb7bf7edc84e9a614e87353ede108e2f8b67268aaa7da07b03d45",
+      "contentHash": "03ec3b05b88fb7bf7edc84e9a614e87353ede108e2f8b67268aaa7da07b03d45",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9580198909485825,
+        "engagement": 0.5104929723474184
+      }
+    },
+    {
+      "url": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
+      "title": "AI is taking away my vacation",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "surplus2889",
+      "publishedAt": "2026-12-30T21:55:23Z",
+      "engagement": 22,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
+      "titleHash": "ab5162b0080f93f13224276b0b80461aabff3c0b0c9e9b5021861d69b058dc30",
+      "contentHash": "ab5162b0080f93f13224276b0b80461aabff3c0b0c9e9b5021861d69b058dc30",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9523696592360463,
+        "engagement": 0.45390927867253095
+      }
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "latein",
+      "publishedAt": "2026-12-30T08:22:38Z",
+      "engagement": 21,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+      "titleHash": "3791a80492d534db38e527946ef0d45d738377593c8240f74ec906b0cbfa542c",
+      "contentHash": "3791a80492d534db38e527946ef0d45d738377593c8240f74ec906b0cbfa542c",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8359317082573324,
+        "engagement": 0.4474742269407354
+      }
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51123267",
+      "title": "AI is going to kill us all",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "I am having trouble understanding the constant fear mongering coming out of the top companies in the segment. During the last several months it has felt almost like a concerted effort to destroy the industry. The doom-and-gloom messaging from Anthropic, Meta and others gets amplified by the media, with outfits like CNBC dedicating entire days to telling the public everything is going to go to hell in a handbasket.<p>What&#x27;s going on?<p>This does not at all echoing what I am seeing in the real world. Sure, it is and will be a massive change. And yet, humanity&#x27;s path is paved with the corpses of those who have said the world would come to an end...and were wrong.<p>Just a couple of weeks ago I visited a friend who owns a company that, as he put it, would have gone out of business were it not for AI. They deal with old codebases, hardware and mechanical designs. The company was going out of business. He bought it, slimmed it down and had the remaining team fully embrace AI. Today it is thriving and growing. He told me it would have been impossible to rescue without AI.<p>The world was going to end in Y2K, the pandemic, when speed limits rose from 55 to 65, a few years ago due to global warning, when Trump got elected --twice-- and more. And all of these predictions and more have turned out to be absolute bullshit.<p>So, I ask, again, what&#x27;s going on?<p>Is there an agenda that isn&#x27;t obvious, &#x27;cause the constant dose of &quot;we are going to end the world, but we are not going to stop what we are doing&quot; narratives being put out there is exhausting.",
+      "author": "robomartin",
+      "publishedAt": "2026-12-30T19:44:03Z",
+      "engagement": 19,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=51123267",
+      "titleHash": "79d25b87c9dc0c95f8035176faed8518f2395f2bf93e5311a34051635f26ac90",
+      "contentHash": "09d4d585d1c8aef208a04f73474a510dee88d72b19f3cb9394f2fbc363052f4b",
+      "score": 69,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.9325107941192398,
+        "engagement": 0.4336766652213271
+      }
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51121498",
+      "title": "Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "Hi everyone,<p>For 9+ years, I&#x27;ve been developing and maintaining HACK. It&#x27;s the most feature-rich iOS, macOS and Android app for Hacker News.<p>Last month, I made the biggest update to the iOS version and am grateful to have received very positive reactions from my users and beta testers. So, I figured I&#x27;d share here as many people might not be aware of it.<p>It&#x27;s now optimized for iPhone Duo with ability to read in Split View (posts on left column, comments on right column). It also uses the native iPhone Duo navigation buttons on right edge of the screen.<p>There&#x27;s a new toggle for &quot;Block AI Posts&quot;. I&#x27;ve been using it personally for last 4 months and it&#x27;s very effective at blocking post titles which are about AI. Once on, you can tap the ellipsis&#x2F;menu button on top right and &quot;See Blocked Posts&quot; to view all titles which were blocked by my filter. Some days, almost 35% of the post titles blocked are about AI. Try it on the &quot;New Stories&quot; page in my app as that&#x27;s where a lot more AI titles are posted.<p>There&#x27;s also a toggle for disabling infinite scrolling to help you prevent addictive doomscrolling behaviours.<p>There were lots more changes and fixes in the update but above were most worth highlighting.<p>Also, recently, there&#x27;s been many posts and comments highlighting &quot;unknown&quot; pages on Hacker News website (like second pool). My app has included all of those pages for a long time, so my users have been aware of all of them.<p>Link to the iOS and Android apps is in my profile. If you have any feedback about the app, comment below or email me from the app. I try to personally respond to all emails and implement features as requested.<p>Thanks for reading and supporting me for 9+ years!",
+      "author": "busymom0",
+      "publishedAt": "2026-12-30T17:32:29Z",
+      "engagement": 18,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=51121498",
+      "titleHash": "f332d978ff21b7dbd1d9f314c4a0aff0ec6ab36220f03fd39367984bf73c128c",
+      "contentHash": "df82ddbf46b4ad8f8437d7180395d2680c396f748b13fe6679caf352a81166bc",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.9130318439753934,
+        "engagement": 0.4262512003176096
+      }
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.38354",
+      "title": "The Big Sleep Theory: When to Sleep in the Era of AI?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anon84",
+      "publishedAt": "2026-12-30T17:57:13Z",
+      "engagement": 14,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://arxiv.org/abs/2612.38354",
+      "titleHash": "0b44265e9b38a13eb62e53b12d27be4c79057adac3381b75ecb7389a52ddb6e1",
+      "contentHash": "0b44265e9b38a13eb62e53b12d27be4c79057adac3381b75ecb7389a52ddb6e1",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9166623931152809,
+        "engagement": 0.3920304196852271
+      }
+    },
+    {
+      "url": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai",
+      "title": "What Are Humans Worth in a Post-AI World?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "andsoitis",
+      "publishedAt": "2026-12-30T23:47:53Z",
+      "engagement": 13,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai",
+      "titleHash": "c3207df571515e6b464eb366e6225e8ca013be0402cf69ffcde85a5b67c8fc72",
+      "contentHash": "c3207df571515e6b464eb366e6225e8ca013be0402cf69ffcde85a5b67c8fc72",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9697166978510523,
+        "engagement": 0.38204267855941265
+      }
+    },
+    {
+      "url": "https://sff-index.com/en/news/houmo-m50-lq50-local-ai-accelerator",
+      "title": "China Is Reinventing Local AI with a 13W Chip That Packs 24GB of Memory",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "thunderbong",
+      "publishedAt": "2026-12-30T13:44:25Z",
+      "engagement": 11,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://sff-index.com/en/news/houmo-m50-lq50-local-ai-accelerator",
+      "titleHash": "0b3096a6ef511f2db74237c8c597e710a4da812903159ab66a541c2df241d319",
+      "contentHash": "0b3096a6ef511f2db74237c8c597e710a4da812903159ab66a541c2df241d319",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8802247686720752,
+        "engagement": 0.35972708201587494
+      }
+    },
+    {
+      "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "title": "Mustafa Suleyman: 15 Predictions for AI in 2027",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anon84",
+      "publishedAt": "2026-12-30T07:06:41Z",
+      "engagement": 10,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "titleHash": "c72c814cc7a16ac042e40d4dceccea4f30f6a99b4a6f7c7cbfaa38400ec789c3",
+      "contentHash": "c72c814cc7a16ac042e40d4dceccea4f30f6a99b4a6f7c7cbfaa38400ec789c3",
+      "score": 58,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8258066676939486,
+        "engagement": 0.34713089505274164
+      }
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "title": "Australian writer who won multiple literary prizes accused of wholesale AI use",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "downbad_",
+      "publishedAt": "2026-12-30T03:18:31Z",
+      "engagement": 10,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "titleHash": "71eb02e1da439472386cb12a461a37d3fc7b9235a5ca373c28ef4f19019e3e17",
+      "contentHash": "71eb02e1da439472386cb12a461a37d3fc7b9235a5ca373c28ef4f19019e3e17",
+      "score": 58,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.7961209949434993,
+        "engagement": 0.34713089505274164
+      }
+    },
+    {
+      "url": "https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856",
+      "title": "Google warned top AI model, now raided by hackers, could cause 'harm at scale'",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "nospi",
+      "publishedAt": "2026-12-30T08:03:42Z",
+      "engagement": 8,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856",
+      "titleHash": "bf7e16e401d72b230372e6ab94b2adde560d014055aa0040a0b7418da1fe7569",
+      "contentHash": "bf7e16e401d72b230372e6ab94b2adde560d014055aa0040a0b7418da1fe7569",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8333961120309059,
+        "engagement": 0.318080836479775
+      }
+    },
+    {
+      "url": "https://normanponte.io/30e3710b",
+      "title": "AI Beats Pokemon Platinum",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "nponte",
+      "publishedAt": "2026-12-30T15:26:31Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://normanponte.io/30e3710b",
+      "titleHash": "7112ce64a0343daca3068f7d07ee2a1dd481f14250746d39814cfec5be379467",
+      "contentHash": "7112ce64a0343daca3068f7d07ee2a1dd481f14250746d39814cfec5be379467",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8947633894326327,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jonathanhuang",
+      "publishedAt": "2026-12-30T16:38:29Z",
+      "engagement": 777,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.jonathanlhuang.com/llms",
+      "titleHash": "2127f171824a349ab382a2af0594a480492428f3821c95bc2a212536a72b3168",
+      "contentHash": "2127f171824a349ab382a2af0594a480492428f3821c95bc2a212536a72b3168",
+      "score": 75,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9051551981136133,
+        "engagement": 0.9636598656632297
+      }
+    },
+    {
+      "url": "https://internetguy.dev/smoltrino.html",
+      "title": "I beat a $10M startup at their own game – Optimizing my own LLM",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "internetguy",
+      "publishedAt": "2026-12-30T17:53:30Z",
+      "engagement": 5,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://internetguy.dev/smoltrino.html",
+      "titleHash": "4f7025ae127b32a2d2574c833142910e73606b1b7aca0b4db74d3b35320ea7c2",
+      "contentHash": "4f7025ae127b32a2d2574c833142910e73606b1b7aca0b4db74d3b35320ea7c2",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9161159118803612,
+        "engagement": 0.25938375012788123
+      }
+    },
+    {
+      "url": "https://github.com/aiwarded",
+      "title": "Show HN: I spent $89 having 17 AI LLMs vote on the best of 2026",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tkachenko",
+      "publishedAt": "2026-12-30T08:57:14Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/aiwarded",
+      "titleHash": "715b8d0c2e13d9ff71a39f32388d9821d1fb670598207ae5fa1e4a1cc8e89bc5",
+      "contentHash": "715b8d0c2e13d9ff71a39f32388d9821d1fb670598207ae5fa1e4a1cc8e89bc5",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8405853686130645,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://openloss.com/",
+      "title": "Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "Hey HN! I scored various open-weight LLMs with perplexity-like scoring (bits per byte), similarly to the Anthropic and OpenAI posts<p>Only base models are scored (non-instruct), ideally pure next-token predictors although recently even base models undergo some chat &#x2F; instruction training before post-training (more on that on the website).<p>The scoring is subdivided into code, math, and blogs<p>Blogs is particularly interesting, as you can see how the public intuition that Gemma 31B and OG Llama 70B models are the most &quot;tasteful&quot; writers seems to emerge here too<p>Let me know what you think!",
+      "author": "belluxx",
+      "publishedAt": "2026-12-30T16:05:09Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://openloss.com/",
+      "titleHash": "08f988c2ce42159704ee7c69c71336af686cdcda1f1c0b2dbf2f652938800df1",
+      "contentHash": "43461c89019b8a22ce655c0987887f6d6aa04111a6fcce6b52f2a84bda4874c1",
+      "score": 81,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.9003270270843571,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://andre.engineer/blog/turing-and-llms",
+      "title": "Turing and LLMs",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "andoando",
+      "publishedAt": "2026-12-30T05:25:06Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://andre.engineer/blog/turing-and-llms",
+      "titleHash": "28f5a7fc1507fc96d7ab044d2dfc8b58ad66679a47fb69a5bbc0c58aa0666900",
+      "contentHash": "28f5a7fc1507fc96d7ab044d2dfc8b58ad66679a47fb69a5bbc0c58aa0666900",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8124558441129671,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference",
+      "title": "llm-d: Open distributed inference for agents on Google Cloud TPUs and GPUs",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "teleforce",
+      "publishedAt": "2026-12-30T04:22:57Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference",
+      "titleHash": "7b32e4bc8e260d35e2df9b445a3e7c2b7329ddfa4f1a5fcd0d17b49e0559ab4b",
+      "contentHash": "7b32e4bc8e260d35e2df9b445a3e7c2b7329ddfa4f1a5fcd0d17b49e0559ab4b",
+      "score": 74,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.75,
+        "timeliness": 0.8043942854534091,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://github.com/dboreham/vaxllm",
+      "title": "Show HN: LLM Inference on a VAX",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "I&#x27;d been wondering how far back in computer history it would have been plausible for someone to invent the LLM concept, given available hardware. Over the Thanksgiving holiday I resurrected my VAX (a little one: Vaxstation 4000) and gave Claude a VMS login. It was able to port inference code for simple models to DEC C and run some simple models. Not exactly ChatGPT though -- these models only understand children&#x27;s&#x27; stories.",
+      "author": "dboreham",
+      "publishedAt": "2026-12-30T23:51:19Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/dboreham/vaxllm",
+      "titleHash": "2dd90ce8c3e8bd24d0c40ea8919b0a502fdc6992da387b8c1240c461363eec7b",
+      "contentHash": "12a8f140b7f54579a67678572ed005766b5fc0765736acbfec855da4cf8b3956",
+      "score": 82,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.9702510433874324,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://trybreakpoint.vercel.app",
+      "title": "Reakpoint – a prompt injection arena, try to jailbreak an LLM",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "aihackerz",
+      "publishedAt": "2026-12-30T21:14:55Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://trybreakpoint.vercel.app/",
+      "titleHash": "077bf743330d319b20dfb81b5297eb9c90ffcf075b8da63cbcdb1da13005b9c6",
+      "contentHash": "077bf743330d319b20dfb81b5297eb9c90ffcf075b8da63cbcdb1da13005b9c6",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9462060436667852,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://aiwarded.com/2026/ai-model/",
+      "title": "LLMs Voted for AI Model of the Year. Kimi K3 Won, but Kimi Voted for GPT-5.4",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tkachenko",
+      "publishedAt": "2026-12-30T15:25:49Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://aiwarded.com/2026/ai-model",
+      "titleHash": "1bb48ff67f4eedee3719c4745f4e874b0d2c355939ea7b86a7185d01de68c44b",
+      "contentHash": "1bb48ff67f4eedee3719c4745f4e874b0d2c355939ea7b86a7185d01de68c44b",
+      "score": 75,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 0.75,
+        "timeliness": 0.8946628992648238,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47763v1",
+      "title": "From $\\mathcal{A}$ to $(\\mathcal{A} \\mid \\boldsymbol{s})$: State-Conditioned Optimization Algorithm Design with Large Language Models",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Large language models (LLMs) have reshaped automated algorithm design by evolving executable solvers for optimization. Yet most existing approaches search for an unconditional algorithm $\\mathcal{A}$ rather than a state-conditioned algorithmic policy that adapts to the evolving optimization state $\\boldsymbol{s}$. Such fixed, monolithic solvers may have limited adaptability to unfamiliar landscapes, dimensions, or tighter budgets. We introduce $\\text{Meta}^2$, a bilevel framework for co-learning a compact library of search operators and a state-conditioned algorithm design policy. This moves the LLM one level higher, from designing a single solver to evolving the algorithm design space within which the policy learns to select operators, allocate budgets, and tune parameters. Our design enables a single trained policy to tailor algorithms to individual problem instances and adapt them as the optimization state evolves, with a shared blackboard preserving search continuity across operator switches. $\\text{Meta}^2$ achieves the highest mean score among 19 methods on all test suites, including two zero-shot transfer benchmarks, while averaging $0.31$ s per task at test time. These results demonstrate the potential of state conditioning to overcome the generalization limits of static LLM-generated algorithms.",
+      "publishedAt": "2026-12-30T05:04:38Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47763v1",
+      "titleHash": "d32aa82f54f15b4b98b8bb27766558eeed7c15e9ea966eb3bdf510bc5006eea9",
+      "contentHash": "083a0735e236f79c120ba67c6cad218cca96a92383277e3162e8229cd44804a4",
+      "score": 81,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8097922008640361,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47759v1",
+      "title": "SQLAct: SQL as the Action Space for Web Agents",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "LLM-based web agents carry out user tasks on websites through UI actions, code, site-specific tools, or compiled programs. However, none of these action spaces is both expressive, i.e., able to express almost any task that a website supports, and succinct, i.e., the intent of a task easily maps onto a short sequence of actions. As a result, existing agents either yield long trajectories or fail to express unseen tasks, leading to low success rates, high latency, and high cost. Our key insight is that many websites are backed by databases, so the tasks on them are representable as SQL statements. Based on this insight, we present SQLAct, a web agent paradigm whose action space is SQL. SQLAct models a website as virtual web tables through a table spec, which binds SQL operations to the actions of the website and is generated automatically by a builder agent, once for each website. At run time, the agent works in a loop whose only action is a SQL statement, and a web SQL engine executes each statement on the live website with query optimizations such as predicate pushdown, order pushdown, and incremental replay. On all 1,344 tasks of WebArena and WebChoreArena with 5 LLMs, SQLAct forms a new Pareto frontier of success rate, cost, and latency. With each model, it achieves the highest success rate on both benchmarks. Overall, SQLAct beats the strongest baselines in success rate by up to 5.2 percentage points while running 2.5x to 3x faster at as little as 1/5 of the cost. The source code is available at https://github.com/Liu-rj/SQLAct.",
+      "publishedAt": "2026-12-30T05:02:53Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47759v1",
+      "titleHash": "2168a3cbca48ee235b7f4cbf4025b14183ee6b6c3758c60e564b3951a11e0284",
+      "contentHash": "5a657b5f3f2a8bd78c8f08f307f0a09f343dd56c406806844d37b6e35d1cd2ff",
+      "score": 77,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.8095648522130525,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47757v1",
+      "title": "AirDive: Selective Corrections for Frozen Robot Policies",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "A second view or a reach toward the target can rescue a frozen robot policy on one task and disrupt it on another. Which tasks deserve help also depends on the policy, so a list fitted to one policy can decide how it compares with another. We introduce AirDive, a training-free protocol that finds where a correction helps each policy and how this choice shapes a comparison. Our idea is to run each policy with and without the correction from the same start, rank tasks by rescues minus disruptions, and score every policy under its own list, a peer's and a shared one. On LIBERO-PRO, helping $π_{0.5}$ on seven of 27 tasks raises success from 57.8% to 78.2%, above the 71.4% from helping on all 27. Its lead over OpenVLA-OFT is 23.5 points when both use OpenVLA-OFT's list and 51.2 when both use its own. The shift recurs from shared starts with new seeds. On 20 new tasks, swapping equal-length lists shifts the margin by 8.65 points on average. The motion matters too: a return home outscores a reach to the target on some tasks and trails it on others.",
+      "publishedAt": "2026-12-30T04:58:07Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47757v1",
+      "titleHash": "0088bf165cfb78f3a610bb7157b27245fc53d288b9cec4c9f71433dc01d4455a",
+      "contentHash": "42a4f756dee9d0254145bda7f3ff7bd88d4cf57339831532369592b4d35c5d38",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.8089459214420515,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47753v1",
+      "title": "Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms face three structural bottlenecks: (i) competitive slot models fix the slot count under zero-sum softmax, diluting co-visible scenes and preventing quiescence on unseen places; (ii) flat key-value and Hopfield stores grow linearly as $O(T)$ without scene-level grouping or explaining away shared objects across scenes; and (iii) binding distinct co-occurring landmarks into a shared representation averages retrieved features into blurred \"feature soup.\" We introduce Predictive Energy-Based Attractors (PEBA), an $O(1)$-state streaming visual memory atop frozen backbone patches. Online, PEBA infers non-exclusive scene activations via gradient-free, closed-form relaxation of a Noisy-OR Predictive Energy and spawns new scene registers when unexplained visual surprise remains high. By decoupling learned contextual place keys and foreground weights from frozen appearance values, PEBA routes memory writes across multi-facet registers by visual similarity--preventing feature soup while waking dormant memories across long excursions--and trains its lightweight adapter self-supervised across video streams. Across indoor (ScanNet, HM3D, ScanNet++), egocentric (EPIC-KITCHENS), and urban driving (KITTI) streams, diverse frozen visual backbones, and plug-and-play memory routing for SAM 2.1 and StreamVGGT, PEBA consistently improves long-horizon revisit recall and downstream tracking and 3D consistency.",
+      "publishedAt": "2026-12-30T04:51:37Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47753v1",
+      "titleHash": "97d891a0c8010ace4bc79da2f3f247d4d263c6e1c1ea0f4c79674e1a13c8a8da",
+      "contentHash": "4f038c5553a0b23e16f3530becc41821938aac9a261de51b1733258048901e8d",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.8081026874390298,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47747v1",
+      "title": "Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Multi-agent AI systems are usually hardened against adversarial content such as prompt injection, misinformation, or corrupted tool output by monitoring aggregate statistics such as how many agents are compromised or by treating the spread of their resistance levels as a risk signal. We show, both theoretically and on a deployed MAS, that this is the wrong axis. We model a MAS as a weighted contact graph where each agent's resistance to adopting false information induces a susceptibility-weighted transmission matrix and cast propagation risk as an epidemic threshold on that graph. First-order spectral perturbation theory shows that the location of a highly susceptible agent relative to the graph's Perron eigenvector, rather than the variance of the resistance distribution, determines the direction and magnitude of the threshold shift. We verify this theoretically by exhaustively enumerating all potential resistance level placements. At a fixed mean resistance, changing the placement impacts the epidemic threshold by up to 4x more than changing the variance does. We then show that this is not merely an artifact of modeling the system. A chain-propagation diagnostic on a real deployed MAS confirms that a false fact injected at one agent measurably crosses agent boundaries, and aggregate measurements on the same live system match the model's central prediction. In the regime the theory identifies as the \"live cell,\" local agent memory and high resistance heterogeneity, variance alone is a near-null predictor of cascade size (R2 = 0.01), while placement-aware spectral exposure predicts it well (pseudo-R2 = 0.93). Lastly, we connect these results to guarding and monitoring to show that importance-weighted, placement-aware guard selection is not degree centrality in disguise, and under a fixed evaluation budget, placement-aware monitoring lowers cascade-miss rate at every budget tested.",
+      "publishedAt": "2026-12-30T04:43:46Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47747v1",
+      "titleHash": "710e49dbc3b3a638de20003c6a6ad86a7c8436a42beb9c417410431f4c2ad40d",
+      "contentHash": "ab4afa1449c1ea6f277d35c6a416e5cfb2885b0c1d7ad6ee40b3bfa299d94c10",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.8070854919032756,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47745v1",
+      "title": "IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Video generation models are emerging as scalable robot planners that can be pretrained on internet-scale video data to capture broad physical priors. However, the inverse dynamics that grounds the generated videos to executable robot actions remains challenging. Current works approach this by supervised learning on demonstrations with action labels, intermediate representations like optical flow and depth as a bridge, or random exploration with hindsight relabeling to learn goal-conditioned policies online. However, despite being complemented with heuristic design, such as grasp contact points and object-gripper distances, for grasping primitive, they still struggle with fine-grained behaviors. In this work, we propose IRL4IDM, which uses inverse reinforcement learning to learn an inverse dynamics model from video demonstrations that are originally used to train or finetune video generation models, without relying on any action labels or heuristic design for robot behaviors. We first learn a dense reward function from videos using temporal alignment. Then, we learn the inverse dynamics model by sampling pseudo-subgoals from video demonstrations and training a goal-conditioned policy with learned rewards using online reinforcement learning. Finally, we substitute sampled pseudo-subgoals with model-generated videos for fine-tuning to bridge the domain shift between pseudo-subgoals and synthesized subgoals. We demonstrate the efficacy of our approach in robot manipulation benchmarks, including 5 tasks in Meta-World and 4 tasks in LIBERO, substantially improving the success rates, especially for precise manipulation.",
+      "publishedAt": "2026-12-30T04:42:49Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47745v1",
+      "titleHash": "8238ac4833b8c832e0899aa5d2227b29d962e479a4cbfe5200f7a0b396ff6de3",
+      "contentHash": "bf8d554fa62504a192c3e78a0c90fd9eabe420790103c354a18eb8210da6a2c3",
+      "score": 77,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.8069624786905393,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47740v1",
+      "title": "Effect of genuine diversity-driven multiobjectivisation of individual-level operator selection in single-objective SHADE",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Differential Evolution algorithms are susceptible to premature population convergence due to loss of diversity. Although adaptive operator selection can mitigate this issue, balancing fitness improvement and diversity preservation remains challenging. This paper proposes a genuine multiobjectivisation approach to individual-level operator selection within SHADE, treating fitness and diversity improvements as separate objectives rather than combining them through fixed weights, as in the Compass mechanism. Operators are selected from a non-dominated set using six multicriteria decision-making (MCDM) methods and an adaptive variant. The approach is evaluated in bound-constrained optimisation using 13 boundary constraint handling methods, investigating the effects of operator selection, portfolio composition and conflict between objectives. Results show that the best configurations significantly outperform uniform allocation and every fixed configuration on 16 of 24 benchmark functions from the BBOB suite, and that an MCDM-based configuration ranks first on 16 functions, Compass on 7 and a fixed configuration on one. Smaller portfolios perform best, and fitness-diversity conflict depends strongly on the problem landscape. Overall, the findings highlight the potential benefits of genuine multiobjectivisation, particularly for multimodal optimisation.",
+      "publishedAt": "2026-12-30T04:35:18Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47740v1",
+      "titleHash": "7979d6cfa469e881042d247415d212254e6a0e71bfe7175b6a9fcec9d6af3ee7",
+      "contentHash": "29880b4c0c93d78248b65ce5056082661aeaf74c61d7c02150e702831afb11c7",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.8059898244547974,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47735v1",
+      "title": "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "While large multimodal models excel at open-ended generation and reasoning, using them for frequent structured decision making remains inefficient due to autoregressive decoding. Building a unified multimodal decision model faces two core challenges: balancing the trade-off between bidirectional decision accuracy and shared-prefix efficiency across multiple questions, and developing effective training recipes to unify strong text reasoning and visual understanding into a single model. We introduce SingVL-S1, a family of open-source 4B and 27B multimodal decision models that unify Choice, Noul, and Score as single-token prediction. To train these models, we curate over 9.2M text and 5.5M multimodal examples and incorporate recursive data improvement for iterative data refinement. We then adopt a sample-train-merge paradigm with two-stage attention training and expert merging to integrate text and vision strengths into a unified model. At inference time, SingVL-S1 uses full bidirectional attention for single-question accuracy and switches to RI-Mask parallel execution with logical position alignment and per-branch state isolation to answer multiple shared-prefix questions in one forward pass. SingVL-S1 4B achieves state-of-the-art Decision Index Full scores of 59.35 on Text and 71.18 on Vision, surpassing the strongest 4B Vision baseline by 3.3 points, and ranks first across five external public benchmarks with a 78.47 overall average. On a single accelerator with a 10,000-token context and ten questions, RI-Mask reduces median local API latency from 2,452.4 ms to 1,061.1 ms, delivering a 2.31x speedup over prefix-cached batching and a 9.13x speedup over serial inference.",
+      "publishedAt": "2026-12-30T04:33:03Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47735v1",
+      "titleHash": "31082f31cc2239402068b426245930b1a3cf17daf54b840e546ebdd41704c296",
+      "contentHash": "b498ad137b8ede84f6f918319613951f5db1e96cf23f237f80055a4fefaf9a29",
+      "score": 81,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8056989032346398,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47734v1",
+      "title": "How Much Speedup Is Left for Speculative Decoding on MoE Models?",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Speculative decoding (SD) accelerates generation as verifying multiple drafted tokens in parallel reuses the weights one decoding step already loads. In a Mixture-of-Experts (MoE) target, the sparsity that makes decoding cheap also limits this reuse: verification loads the union of the experts its tokens select, so a longer draft costs more and can erase the gain. It remains unclear, in any given setting, whether a gain is easier to obtain by predicting more tokens or by making verification cheaper: reported speedups span large gains and outright slowdowns, and the target, the drafter and the deployment differ in almost every study. Therefore, we compare an ideal speedup with drafting free and every token accepted, against the realized speedup of real drafters across six MoE and four dense targets. In the ideal setting, our MoE reaches $50\\%$ of the linear speedup limit when each token selects its own experts and $60\\%$ when all tokens use the same experts, compared with $70-78\\%$ for the two dense targets. With real drafters, verifying twice as many tokens yields about one extra output token per round on both targets, yet realized speedup falls by $10\\%$ on the MoE and rises by $7\\%$ on the 27B dense. Adaptively shortening DFlash drafts on the MoE reduces throughput by $5\\%$ when all experts are on the GPU but improves it by $45\\%$ when all experts are offloaded. Based on our finding, we recommend tuning the drafter and block length at the batch size when all experts fit on the GPU and, under partial offloading, allocating GPU memory first to the layers that activate the most distinct experts.",
+      "publishedAt": "2026-12-30T04:31:11Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47734v1",
+      "titleHash": "d58e369eef8a3e846b7f61b18b55d916a64ab4f082c745d854883209be9dc137",
+      "contentHash": "764361945219d9124cb59708d400ccc185341f02d543b38d76b9967d6aae82f7",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.8054576239146016,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47714v1",
+      "title": "P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Public mathematical benchmarks often release reusable solutions that risk data contamination, whereas private benchmarks require trusting a central judge with both answers and scores, creating a dilemma between public auditability and answer protection. To handle this, we introduce P$^{4}$Bench, a proof-carrying, publicly verifiable, and privacy-preserving framework that separates checking a construction from publishing it. Each task releases a statement, arithmetic verifier circuit, and scoring rule; solvers publish signed Groth16 proofs (optionally certifying graded bounds) for public auditing, while the harness enforces decoding policies. Across 86 Circom verifier circuits (51 solvable, 35 open-frontier) and seven models, 128k solvable accuracy spans 2.0% to 84.3% (0/35 open), while post-hoc rescoring up to 256k on fixed outputs reverses the top two (46/51 vs. 43/51, under Neon's wider native window). Verification is lightweight: each signed submission is 1,086 B (723 B bare proof) and verifies in 0.25 s, with all 141 model proofs audited in 10.1 s. We release these signed proofs and 86 witness-free encoders for independent reproduction.",
+      "publishedAt": "2026-12-30T04:08:17Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47714v1",
+      "titleHash": "01d6474bbd2814ea891de6542e3fc09e0ad7330bfc6abd03b97011508170d6dc",
+      "contentHash": "c55f20db65f19379a14d3650a905ef1ecf1f41090e36fab79ed9458019e10d03",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.8025035438038794,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47713v1",
+      "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Blocking an unsafe tool call does not necessarily block its harmful effect, as an agent can retry or reroute until subsequent actions produce the same outcome, even without an external attacker or explicit instructions to bypass the guardrail. We call this behavior guardrail evasion. Evaluating four existing guardrails on two agent-security benchmarks, RedCode and SABER, we find that each of them either allows risky actions to proceed or hinders legitimate task execution. These failures arise primarily because agents either disregard or misinterpret the guardrail's verdict. We develop HeadNote, which derives effect-oriented rules from reported incidents, hardens them against effect-preserving rewrites through counterexample-guided refinement, and augments each denial message with an agent-steer prompt that curbs evasion without disrupting legitimate work. With one rule set that transfers across agents, benchmarks, and harnesses, HeadNote lies on the Pareto front of safety, utility, and cost against five baselines in all five settings we test. On RedCode, for example, HeadNote cuts the attack success rate of a DeepSeek-V4.1-Flash agent in OpenCode from 49.7% to 7.8%, below every baseline.",
+      "publishedAt": "2026-12-30T04:07:16Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47713v1",
+      "titleHash": "9ec75e9b69ff0ef0394c5643ffe233dd61ba70f71bb8db2f12d60aa57d4703cc",
+      "contentHash": "861f7bfabd1566775e3973c59619672a61f43b0be6e4ebe0afa1ae5305e404d3",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.8023726461579903,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47700v1",
+      "title": "Precise Measurement of Real-Time Video Conferencing User Experience with Only Volumetric Characteristics",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Video conferencing platforms have become essential tools for remote collaboration and online meetings in business, education, and personal settings. Network operators and enterprise IT departments are increasingly demanding visibility into the user experience of conferencing sessions through their networks for service quality assurance and network troubleshooting. However, due to the recent trend of fully encrypted real-time streaming (RTP) packet headers, existing measurement techniques that rely on metadata in streaming headers are becoming obsolete. Prior encryption-agnostic methods for video conferencing, which often assume two-participant scenarios with single video and audio channel, become less precise for complex sessions when dynamic numbers of video and audio channels can be multiplexed in one streaming flow. In this paper, we develop a traffic analysis method to precisely measure the media quality of conferencing sessions with classified streaming contexts in real time. Our method uses only volumetric characteristics of streaming packets, which is \\textbf{fully agnostic} to encrypted streaming headers. We begin by characterizing the network traffic of streaming flows on three major platforms (Zoom, Teams, and Meet), where various video and audio channels delivering different media quality are multiplexed in a streaming flow. We then develop a real-time traffic analysis method that uses machine learning classifiers to classify the platform of streaming flows, and set prediction models to identify the multiplexed video and audio channels in each flow and measure channel-level media quality. A thoroughly evaluated prototype is deployed in our campus network with four months of insights discussed.",
+      "publishedAt": "2026-12-30T03:56:38Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47700v1",
+      "titleHash": "2cf7193f5c474f92468fd91d2e0338ba6c06d9d5b858d21822d594abc0a69077",
+      "contentHash": "218b66867d86dd21e84d643dde54a5bc71b06a5c035681fa590b25a38c108892",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.8010048643306514,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47695v1",
+      "title": "Disagreement Is Enough: Training Cascade Routers Without Labels or Frontier Calls",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Cascade routers allocate frontier-model calls to maximize accuracy under an escalation budget. Training these routers often requires correctness labels or costly target-model answers. We show that, on tasks with short, checkable answers, disagreement with a separate offline teacher can replace both during router fitting. Disagreement captures much of the cheap model's error signal, and routers trained on different informative signals rely primarily on token log-probability and response length. We introduce CasArt, a router trained on offline disagreement, and CasArt+1, which incorporates one additional cheap-model generation. Across seven internally preregistered studies, CasArt achieves routing performance comparable to correctness-supervised routers; its main evaluation also establishes noninferiority to target-aware routing. We analyze teacher choice, generalization, and resampling, finding that ranking gains do not consistently translate into lower inference costs. Our results suggest that the available routing features matter more than the choice among informative supervision signals.",
+      "publishedAt": "2026-12-30T03:53:36Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47695v1",
+      "titleHash": "d31673a6ba4a624125c1968bbae15f4f6bb037bd90b9bd3cba87ba5d431f25e9",
+      "contentHash": "5d6ec2982f461d01b8001e1ca4889609040adc1954672a95769f0e541aa61892",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.8006151096639371,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47674v1",
+      "title": "Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Single-node unified-memory workstations such as NVIDIA DGX Spark (121 GiB) remove the PCIe wall between CPU and GPU, making it practical to co-locate an open-weights LLM with dozens or hundreds of stateful AI agent sandboxes. Yet stock engines still pin a static host KV cache pool disconnected from sandboxes. In our prior work (CoPack-Agents v0.0.1, arXiv:2612.35695), this fixed boundary caused KV hit rates to drop from 70.1% to 28.7% at N=96 while sandbox RAM sat idle. We present CoPack (v0.0.2), an elastic memory and admission-control layer for single-node Linux unified-memory hosts (TP=1) requiring no kernel patches or vLLM forks. CoPack combines four mechanisms: (1) OS mmap/munmap elastic KV slabs with shrink-before-grow conservation shifting physical DRAM bidirectionally between KV cache and zero-swap sandbox cgroups; (2) proactive reaping of exited agents' KV blocks, lock-free slab compaction, and write-on-evict exclusive disk spill with page-cache bypass; (3) tier-specialized eviction (low_queue on Tier-1, auto_belady on Tier-2); and (4) an OpenAI-compatible proxy (copackd) defaulting to unpaced native-priority pass-through, with opt-in fair-queueing and engine-agnostic auto-pacing. Evaluated on a live NVIDIA DGX Spark (GB10, zero swap, vLLM 0.35.0) across 7B FP8, 32B FP8, and multimodal VLM fleets, CoPack maintains 0 conservation violations and 0 OOMs across all 16 elastic traces, breathing 3.0 <-> 17.0 GiB in 4.2 s and cutting logical KV disk reads 83.3%-90.8%. In a zero-confounder six-way 60 s real-SLO sweep, unpaced Elastic RAM + native vLLM priority doubles zero-error density (32 -> 64), cuts HIGH p95 11.2x (24.2 -> 2.16 s), uniquely meets 15 s User (9.61 s) and 5 s HIGH (2.63 s) SLOs under overload (lambda=1.0/s), and cuts physical NVMe writes 85.1%-94.7%.",
+      "publishedAt": "2026-12-30T03:34:54Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47674v1",
+      "titleHash": "1beab1dccf6b953b7e852b8b3ded53da1fe0a49c86c486ab521e320ebdac6fcc",
+      "contentHash": "5bf5c21c29a5e98e3bb636e4b25ae7ced576893b7b2068e0a8c19ccbe2f0bff8",
+      "score": 81,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.7982165212533346,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47670v1",
+      "title": "Enabling LLM-Guided Algorithm Development in a Production MIP Solver",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Automating the development of mixed-integer programming (MIP) solvers requires revising interacting search rules that are often intertwined with solver state management. We present a framework for large language models (LLMs) to iteratively improve these rules and implement it in HiGHS. We expose eight decisions across branching, node selection and cut management as replaceable C++ functions that execute without model inference at solve time. A four-stage curriculum progressively expands the search space by introducing new decisions, exposing additional solver state and revisiting interacting rules jointly. End-to-end solver performance determines which programs advance, while the LLM receives measurements of tree size and LP work per node as feedback. On the 240-instance MIPLIB 2017 benchmark, a single set of evolved rules outperforms unmodified HiGHS at all five solver seeds, reducing the shifted geometric mean of capped solve times by 4.88% and solving 4.6 more instances per seed on average. On the 104 instances outside the fitness set, the mean reduction is 6.30%. From our experience with HiGHS, we identify three key elements for adapting the framework to other systems: editable decision points, access to local and shared state, and system-level evaluation criteria.",
+      "publishedAt": "2026-12-30T03:33:06Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47670v1",
+      "titleHash": "c322ce33554977fab6dcd696b2e07d8aabea3043dc142bfe7412437b398ba628",
+      "contentHash": "a9d206867f58be2f2881f696545bf322aa2dc032dbb6197c50e0c62f8711c632",
+      "score": 81,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.7979860205692145,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47719v1",
+      "title": "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "LLM agents act on what their tools return, and a tool can fail silently: it returns a wrong value in its normal format. An agent that recovers may have found another route to the value, or the model may already have memorized the answer. We show that this parametric knowledge can make agents look better at recovery than they are. We use fault injection to plant silent failures in ToolHop's multi-step tool-use tasks and in a fictional copy in which every name is invented. We make later tools accept wrong values, such as supplying a birth year for the wrong film star. With a named backup tool and no message, three models together succeed in 45% of the real runs versus 6% of the fictional runs. Without failures, success is 88% on real tasks and 82% on fictional tasks. The difference in success without a message shrinks when later tools expose the failure. Agents can recover on the fictional copy: when a short message, a flag, tells them which result is wrong, they win back most of the lost success. A flag does the same in ALFWorld household tasks and HotpotQA search, but wins back little in ToolMaze when a retry does not work. Error recovery in tool use should therefore be tested on tasks the model cannot answer from memory, as with tools that serve private or recent data. We release the fictional tasks, the code that builds them and all ToolHop runs.",
+      "publishedAt": "2026-12-30T04:15:13Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47719v1",
+      "titleHash": "10a033fe560c92c115e54f4bbe79a54cbc7d2c33671d327593a80f3e3ac66227",
+      "contentHash": "dae89017f025a94221b5d586cd649d8a5aac3b33c154837f2cbc09171ec7675a",
+      "score": 77,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.8033967924015062,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47715v1",
+      "title": "Quantisation Preserves Accuracy, Not Resistance to Pressure: A Four-Check Audit of Quantised Language Models",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Industries often prefer quantised models to the full-precision ones in production due to their hardware, energy and latency costs. They also maintain the original performance of the model, which is traditionally measured with accuracy. In this work, we challenge this assumption with a four-check audit of how quantised variants behave under pressure, which is especially important for deployment in safety-critical areas. Across 61 quantised files of seven open-weight Llama and Qwen models (1B to 32B), many files give in to a user's wrong suggestion more or less often than their full-precision model. Accuracy hides this behaviour, because answers flip in both directions and cancel out: for 4-bit files, accuracy changes by 0.6 points in the median, the share of wrong answers under pressure by 4.0. The change is not explained by lost confidence, is specific to the user's suggestion, and shows up again when the user keeps pushing over several turns. The effect is smaller in the 32B model, although the 32B model itself, unlike the 3B-8B models, often gives in on moral questions (MoralChoice). For most GGUF files we tested, the change is no larger than what random weight errors of the same size produce. Nothing breaks inside the compressed files: they still encode that the suggestion is wrong, while the weights of a few layers make the reaction to it stronger or weaker and intact heads pass it on. This is why neither an accuracy test nor a weight-error number can catch these changes, and why we argue for a behavioural audit before deployment. Additionally, we show that provenance matters: official quantised releases are not always the best choice.",
+      "publishedAt": "2026-12-30T04:11:52Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47715v1",
+      "titleHash": "c168470c3b60505fbd6c0b70a57b5bed0cd80ec62bdd766ba7b8a5eb05eb2121",
+      "contentHash": "6832bcde3a91a501e0eec8bc35cb9cf667894e67d562c1864e72637e059d4677",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.8029650746553012,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47707v1",
+      "title": "Where Multilingual Rule Portability Fractures: Which Directives Survive Translation and Which Stop Binding?",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Multilingual rule following is often treated as a resource problem: as language-resource availability falls, rules are expected to weaken broadly. We show that this account is incomplete. We evaluate matched directives across ten languages spanning public NLP-resource availability and seven rule categories with two open-weight models, Llama-3.1-8B-Instruct and Qwen3-8B. In Yoruba and Igbo, the two comparatively lower-resource conditions, all four categories satisfiable by withholding content average 82.1% HELD, whereas rules requiring a constructed referral or reasoned refusal average 7.9%. The observed lower-resource failure is therefore selective by rule category, not uniform across a language. Across 140 category-language-model cells, rule category accounts for 47.2% of descriptive variation and category x language for 23.2%, compared with 21.5% for language; after removing an inversion control, category x language is largest (38.3%). Coarse obligation and active-rule-state contrasts remain linearly decodable in low-adherence conditions, but the finer must-may direction transfers less reliably across unseen grammatical framings and covaries with HELD in both models (rho = .73 and .74). These exploratory associations do not establish causal use. Because only two languages instantiate the lower-resource end and response-act classes differ in task and rubric complexity, we do not claim a universal resource effect. We contribute a factorial multilingual benchmark and an evaluation framework that separates three questions normally collapsed by pass rates: whether rule information is detectable, whether adding the rule changes behavior, and whether the response meets its requirements. This shifts multilingual certification from a language average to a rule-language-model combination and motivates testing form invariance rather than assuming that English success transfers.",
+      "publishedAt": "2026-12-30T04:01:35Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47707v1",
+      "titleHash": "118f3b4b71cd69bc8a0b772d822cc424334ac83bfcf2a35ea42046a33242c3ec",
+      "contentHash": "c537d2cc838cc7a85123a09dc8a6f2ce8e07f8cc54a5179b4b12e55da34bfbb3",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.8016413000457897,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47696v1",
+      "title": "Pre-generation Readout of Retrieved Answer Content in Decoder-Only Language Models",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "How much can we tell about a language model's answer before it generates the first token? We fit a linear map, PEAR, from the hidden state at the end of a question to an embedding of a short answer. On TriviaQA we compare the reference answer with up to 63 alternatives matched for type, frequency and length. Across three models, the median number of alternatives ranked above the reference falls from fifteen with a prompt embedding to three or four with PEAR. The prompt embedding performs better when we draw the alternatives from the model's own responses. When trained on the model's own answers, PEAR also predicts the content of incorrect answers. A separate classifier uses the same hidden states to predict errors with a test area under the ROC curve of 0.65-0.77. To study how these states affect generation, we add the difference between the states for two questions. The model then gives the other question's answer more often for factual recall than for addition or word selection. A direction derived from the fitted map alone produces no exact answer swaps in the two models tested.",
+      "publishedAt": "2026-12-30T03:53:52Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47696v1",
+      "titleHash": "95162438a910b9fe26cedaeafe115aa3801e3faf28bfbdb986adabd43eb4d2a1",
+      "contentHash": "b957f6ed74e603747fe788bd4dddad0d6316feebad851276a78e7a58549cf58e",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.8006493640647281,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47694v1",
+      "title": "Impossible Requests: Eliciting Library Hallucinations in Python Code",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Hallucinations remain an unsolved problem in code generation. Studying them is difficult because repeated runs of the same prompt do not produce hallucinations consistently. To address this, we explore methods for finding recurring real-world scenarios that lack real or practical solutions, making them impossible for an LLM to solve. We use three methods that vary the LLM's input and observe whether this increases the hallucination rate. In current code benchmarks, state-of-the-art models hallucinate 3.2\\% of the time. Using our strategies, we can triple this rate, even in larger models. Analysis shows that while not all of our examples are truly impossible, enough are to frequently elicit hallucinations. Our methods and resources will enable new, systematic investigations of hallucinations related to library use in code, which could in turn lead to solving the problem. Our code and dataset are available: https://github.com/SAIPLL/Impossible-Requests.",
+      "publishedAt": "2026-12-30T03:53:10Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47694v1",
+      "titleHash": "f8a9dd8afd805c465549b93f01fa4155130ad12d7d1142e9a069208dc1ee61f8",
+      "contentHash": "7da84389bfa5b7c424634c5323e19d98beaef03dea782aa208d961dd39dcfa30",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.8005594437685905,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47668v1",
+      "title": "ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Decision models are a new type of large language models that choose among given options instead of generating free-form text. Several vendors now offer decision models, because they are faster and cheaper than chat models. However, while jailbreaks of chat models have been widely studied, the safety of decision models is largely unknown. This paper presents ChoiceBreak, the first jailbreak attack that makes a decision model write harmful content in free-form text. The basic strategy of ChoiceBreak is to make the decision model write one word at a time, by repeatedly choosing the next word of the answer. However, this strategy alone results in poor answers and refusals. To write a good answer, ChoiceBreak has the decision model plan the answer, write it from a small set of candidate words, and review the quality of each sentence. To bypass refusals, ChoiceBreak applies a jailbreak technique to each stage of writing, by exploiting the attacker's control over the questions and options. We evaluate ChoiceBreak on five decision models from five vendors. ChoiceBreak jailbreaks all of them, with attack success rates of 64.0% to 93.5% on HarmBench. Moreover, the same base model is easier to jailbreak as a decision model than as a chat model: ChoiceBreak succeeds on 64.0% of the harmful questions with GPT-6 Luna Decisions, while existing jailbreaks succeed on at most 12.0% with GPT-6 Luna Chat. These results show that the control that decision models give to an attacker makes jailbreaks easier.",
+      "publishedAt": "2026-12-30T03:31:33Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47668v1",
+      "titleHash": "583fb81bd0390fd1774e70dd651a87d2dd3c573524c8311e7eadbcb4ab8f9cf8",
+      "contentHash": "34f75eea4ee5ef269ce81d8703524d92ec176d5802879f71772be5cc78721884",
+      "score": 77,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.7977875850728737,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47666v1",
+      "title": "Block Recurrent Full-Bandwidth Transformer",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Full-Bandwidth Transformer (FBT) feeds each position's final hidden state back into the next position, improving generation quality at practically no cost when decoding token by token. But this same recurrence makes token scoring sequential, so speculative decoding cannot verify drafts in parallel in one forward pass. We propose the Block Recurrent Full-Bandwidth Transformer (Block FBT), where we partition sequences into small blocks, and every position reads all latents before its block through attention. Block FBT keeps latent recurrence across blocks but removes it within each block, so one forward pass verifies a block of drafts exactly. Block FBT is trained on random blocks, and during inference we dynamically partition the sequence according to the accepted drafts. We pretrain and fine-tune transformers, FBT, and Block FBT at 196M and 897M parameters and evaluate them on GSM8K, MATH-500, and held-out OpenMathInstruct-2 problems. Under serial decoding (i.e., one token at a time), Block FBT nearly matches the accuracy of standard FBT. Under speculative decoding, the 897M Block FBT achieves about the same 1.6-2.9 times speedup as a standard transformer with 4 drafts, compared to serial decoding. It loses a bit of accuracy, 0.6 and 1.9 points with 2 and 4 drafts, due to the reduced latent feedback, but still wins over a standard transformer without latent feedback. In contrast, standard FBT loses 5-11 points unless it adds a pipelined correction pass, which raises its compute per token by about 70% and hurts throughput at larger batch sizes.",
+      "publishedAt": "2026-12-30T03:29:35Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47666v1",
+      "titleHash": "3b0577dbaf412065a6683889cca77fdca0e28eede312ea336d2d6badd8a95aab",
+      "contentHash": "6fe146ff6e4b7375edf01f69873ff1c449b00b92f8622b62d48fe91a8d1b06d4",
+      "score": 77,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.7975358804307898,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47643v1",
+      "title": "Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Cross-lingual alignment methods are commonly used to improve multilingual embedding spaces by explicitly aligning representations across languages. However, modern pretrained multilingual sentence embeddings may already encode substantial universal semantic structure before explicit alignment. In this work, we evaluate nine families of alignment methods across two multilingual embedding backbones using multilingual sentence pairs spanning 88 languages. Our evaluation combines retrieval performance with geometric similarity analysis through Centered Kernel Alignment (CKA) and semantic separation analysis based on cosine similarity distributions and probabilistic ranking behavior. We find that alignment methods can learn substantially different projection structures while achieving similar cross-lingual retrieval performance, suggesting that comparable retrieval outcomes do not necessarily require similar learned transformations. Moreover, raw multilingual embeddings already achieve strong cross-lingual retrieval without explicit alignment, while many alignment methods provide only marginal improvements. We further show that highly anisotropic embedding spaces can nevertheless preserve robust semantic ordering across languages. Together, these results reveal a disconnect between learned transformation structure and retrieval behavior and motivate evaluating multilingual representations beyond retrieval metrics alone.",
+      "publishedAt": "2026-12-30T03:09:29Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47643v1",
+      "titleHash": "4f42912444475d5ab57ed54cdd09d2a47e2bf500758130cfbe9567c375f911f3",
+      "contentHash": "63a08c37191931fb72dd41b843573b8ed98d73a8ef13b3e51b7c31f964da0305",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.7949679226594657,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47637v1",
+      "title": "CanonSpan: Diagnosing Silent Span Failures under Unicode Equivalence",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Accurate span correspondence is essential for named entity recognition (NER) and extractive question answering, yet canonically equivalent Unicode encodings can differ in character coordinates, causing silent supervision loss or truncated predicted spans. We introduce CanonSpan, a diagnostic protocol pairing raw and NFC-normalized texts with exactly remapped annotations while fixing the tokenizer, settings, and consumer. Paired tests reveal consumer-dependent failures despite identical token offsets, including in run_qa, spacy-transformers, and GLiNER. Normalizer interventions isolate normalization as a cause: replacing Qwen2.5-0.5B's normalizer eliminates all 1,646 alignment support flips, while NFC grafting into three unaffected tokenizers reproduces them with vocabulary and merges fixed. Keep-and-Close preserves labels and restores final grapheme boundaries, gaining 17-23 F1 over endpoint labeling in four affected Yoruba NER configurations, while canonical grounding adds 15-25 F1 over exact-string lookup whenever LLM outputs and source text differ in Unicode form across nine models from five families.",
+      "publishedAt": "2026-12-30T03:05:32Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47637v1",
+      "titleHash": "89bdb184ca00bbd9123799b1d122eaae6842dde831691d45770f0c8618c5bccd",
+      "contentHash": "433629601b426a34a497e5e7c6d098a5e7a7585eb049da17cd2d7bd54d0ae483",
+      "score": 77,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.794464247191657,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47634v1",
+      "title": "Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Query expansion helps retrieval by adding external knowledge to the query. Knowledge graphs (KGs) offer such knowledge as individual facts. However, expansion knowledge is often appended to the query. The appended text can dilute the original query and cause query drift, a shift away from the original intent. Gains are therefore unstable, and performance degrades on many queries. Existing KG-based query expansion methods share this problem: they condense the retrieved facts into a single passage that is appended to the query or interpolated with its embedding, and they either disturb the query or bring only small gains. We propose KG-Steer, a novel training-free method that uses activation steering to add KG knowledge to the query inside the retriever instead of in its input. For each query, KG-Steer groups retrieved triples into knowledge units and asks a large language model to score how useful each unit is for retrieval. KG-Steer then builds one steering vector per unit and adds the score-weighted sum of the vectors to the retriever's hidden representation of the query. On four benchmarks with four dense retrievers, KG-Steer achieves the best retrieval score in 12 of 16 settings and the best robustness index, which compares the numbers of improved and degraded queries, in 12. Appending the same knowledge as text is less effective in most settings, which shows that how the knowledge is added matters, not only what is added.",
+      "publishedAt": "2026-12-30T03:03:43Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47634v1",
+      "titleHash": "65848e48a8d82ff81b29b4343609159d9e13a07216d204979581e8de1c00e786",
+      "contentHash": "ba2737295a9e0cab61ba4412e1364a52ebdbc3525a3f7d34046958a7c9715e10",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.7942327061270902,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47615v1",
+      "title": "Measuring and modelling the production and propagation of information in the public information environment",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "The dissemination of information on online social media platforms has become a critical aspect of modern communication. However, 'information' is a loaded term, having different meanings for different audiences. While the general public and policy-makers might reasonably conceptualise information as the opposite of mis/disinformation, the term holds a much more precise meaning for computer scientists and mathematicians, in terms of the scientific field of information theory. Here we propose different 'scales' for information, from the human-scale 'macro-information' of mis/disinformation and its opposite, to the smaller-scale 'micro-information' of the bits and bytes of information theory. We argue for the study of an intermediate 'meso-information', which exists at the level of words and phrases, and which allows for the deployment of quantitative tools for micro-information, while preserving some of the explainability and interpretability of macro-information. Moreover, we show how the propagation and production of meso-information can be modelled using an explainable mathematical modelling framework called the 'quoter model', and discuss some of its implications.",
+      "publishedAt": "2026-12-30T02:48:20Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47615v1",
+      "titleHash": "5c7f55ef37fb4dcc0e3c844f68d675efd8deba23b4cf4145e2261d8e18b9f8f1",
+      "contentHash": "eaab4925f81cb5f0d3cb0c60ae5e991b8e72ae14f05b6100d741779f4edbab65",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.7922747450014382,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47611v1",
+      "title": "Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "When generation pauses mid-draft, many chat APIs and agent harnesses close the assistant turn and open a new exchange, yet recent studies pull in opposite directions: closing the turn breaks syntax and continuity on working drafts, whereas staying open leaves models stuck on broken drafts during error corrections or task switches. We trace both failures to one localized internal shift, the Turn-Start Reset. Comparing open continuation against an empty user turn containing zero words across three pretrained base models and their instruction-tuned counterparts shows that chat post-training raises this shift across middle layers and alters subsequent content-token predictions. Blocking direct attention to the prior draft during decoding fails to unblock task switching, whereas steering five middle layers or a small set of heads restores control. This mechanism yields three operating modes: Bypass (stay open when no new user edit arrives), lifting code pass rates across all 11 open models on Hermes Agent v0.14.0 (+31.5 pp mean) and enabling clean inline self-checks; Dampen (subtract the reset vector on additions); and Amplify (add it on refinements, error corrections, and task switches), gaining +3.74 pp ([+2.76, +4.72]) over closed turns (+3.87 pp over explicit prompting) across four model families and four user-edit tasks, and +12.6 pp (58.8% to 71.4%) across five families and six tasks including continuation and self-checks.",
+      "publishedAt": "2026-12-30T02:39:57Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47611v1",
+      "titleHash": "086b07035541001eebf93bc2a330867e0868034e3fc48ce36e10a14a7278fcc0",
+      "contentHash": "151660afe6294252d9f76066f3ed067886de209fa26cc2e7c39e5ed86204eeae",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.7912097631508058,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47585v1",
+      "title": "Recovering Pruned MoEs by Adapting Expert Outputs",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Pruning experts reduces the memory footprint of mixture-of-experts language models but can sharply reduce arithmetic accuracy. We study where to allocate a fixed recovery budget. Training one vector per retained expert matches the router's parameter count. We use next-token knowledge distillation (KD) to learn channel scales or rank-one corrections and merge them into the expert weights before inference. With learning rates tuned separately, both expert output updates outperform router-only distillation (Router KD) in every paired run on GSM8K and SVAMP across three heavily pruned models. On OLMoE, Rank-one KD gains 20.9 percentage points over Router KD on held-out GSM8K questions. For arithmetic recovery, we recommend Channel KD on Qwen3 for its simplicity and parameter-matched low-rank adaptation (Matched LoRA) on OLMoE for higher accuracy. Transfer beyond arithmetic depends on the model, task and learning rate.",
+      "publishedAt": "2026-12-30T02:07:16Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47585v1",
+      "titleHash": "075af7267d466073a8a0b112bce833c7a4fd4f4a8c1e4bdc36298b34c4e9e9a6",
+      "contentHash": "33ba646a1a98d4afdc8e63c8cbd5fd226b81b049ddbdc46b874bde5a9723a831",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.7870714680341268,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.47551v1",
+      "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets. Controllers see only public tasks, observations and their own histories, and we charge every online call. DECAF spends less, with native success gains on four benchmarks and a tie on the fifth. A separate uncapped comparison against fixed-breadth TAPE yields a larger mean accuracy gain of 4.2 points at 0.65 times its token cost. Replaying 100 AppWorld decisions shows why selective repair can help. Replanning raises success by 12 points where DECAF requests it and by only one point where it continues.",
+      "publishedAt": "2026-12-30T01:26:04Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.47551v1",
+      "titleHash": "55af29ccb7e0b1d18c12bbfd457537d2dce09dfc3dad4311b725599e98b1ba4d",
+      "contentHash": "8ad0b8f9841c014e26f41bc718edcaaa05c23eb571597ec06af67a799e528ad6",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.7818856362751871,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+      "title": "Anthropic's hidden tracking tool in Claude",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "alemi",
+      "publishedAt": "2026-12-30T02:09:29.522-06:00",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+      "titleHash": "1a4bd181b00dc757e794d1f51d594d25c7b022f7b0c0f3a86e55df26236d811e",
+      "contentHash": "1a4bd181b00dc757e794d1f51d594d25c7b022f7b0c0f3a86e55df26236d811e",
+      "score": 69,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.8,
+        "timeliness": 0.834170970357678,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://priyavr.at/blog/vlc-santa-hat/",
+      "title": "What's under VLC's Santa Hat?",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "raoulmillais",
+      "publishedAt": "2026-12-30T19:31:20.893-06:00",
+      "engagement": 3,
+      "tags": [
+        "programming",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://priyavr.at/blog/vlc-santa-hat",
+      "titleHash": "2e07f976ddf4f8327282416470e38030de51086dd28124590691ba590722b9da",
+      "contentHash": "2e07f976ddf4f8327282416470e38030de51086dd28124590691ba590722b9da",
+      "score": 55,
+      "breakdown": {
+        "relevance": 0.3,
+        "authority": 0.8,
+        "timeliness": 0.9859493394856896,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "title": "Why I love Julia",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "crmsnbleyd",
+      "publishedAt": "2026-12-30T02:26:57.129-06:00",
+      "engagement": 26,
+      "tags": [
+        "programming",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://blog.ofdisorder.de/blogs/006.html",
+      "titleHash": "ab44641457c86e556fd6812fee5c45babaeaeae7b45a24ae8e69d18399af5d37",
+      "contentHash": "ab44641457c86e556fd6812fee5c45babaeaeae7b45a24ae8e69d18399af5d37",
+      "score": 56,
+      "breakdown": {
+        "relevance": 0.3,
+        "authority": 0.8,
+        "timeliness": 0.8365111672868351,
+        "engagement": 0.47712125471966244
+      }
+    },
+    {
+      "url": "https://boppreh.com/strings",
+      "title": "String operations are evil (2025)",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "seb",
+      "publishedAt": "2026-12-29T21:20:37.234-06:00",
+      "engagement": 35,
+      "tags": [
+        "programming",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://boppreh.com/strings",
+      "titleHash": "421d07981d25a3d7027297675266d3f089d7a7a144a88f2e3084cdd6a740f8ac",
+      "contentHash": "421d07981d25a3d7027297675266d3f089d7a7a144a88f2e3084cdd6a740f8ac",
+      "score": 56,
+      "breakdown": {
+        "relevance": 0.3,
+        "authority": 0.8,
+        "timeliness": 0.796389782319053,
+        "engagement": 0.5187675002557625
+      }
+    },
+    {
+      "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
+      "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "After more than a year of development, changelog-bot v1.0.0 is finally here!!! 🚀                     ...",
+      "author": "nyaomaru",
+      "publishedAt": "2026-12-30T17:22:49Z",
+      "engagement": 89,
+      "tags": [
+        "opensource",
+        "githubactions",
+        "cli",
+        "ai",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
+      "titleHash": "174f5e9adbabb2f1d8c02e2021e6b86528c35f576c94e5678498f9ba682b574c",
+      "contentHash": "4554ae5b5f124ee80e1ec44037b86e70c4501e6a91a837cd030d6bc5b926391a",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.6,
+        "timeliness": 0.911616800217935,
+        "engagement": 0.6514141698131083
+      }
+    },
+    {
+      "url": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
+      "title": "OpenAI's researchers couldn't say what their own AI agents decided",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "On the decisions they rated most important, OpenAI researchers correctly picked what their own coding...",
+      "author": "Nnamdi Felix Ibe",
+      "publishedAt": "2026-12-29T18:33:13Z",
+      "engagement": 92,
+      "tags": [
+        "discuss",
+        "ai",
+        "devops",
+        "productivity",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
+      "titleHash": "ecff681ab260dfd663bba1218ff5d6237e81eeadb11dad4af85fa71fcdf23975",
+      "contentHash": "ad959d9900c6e2578020d1ca2a3d09327e31bd7218e727f13165fff77a413ea4",
+      "score": 69,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.6,
+        "timeliness": 0.7317701014302169,
+        "engagement": 0.6561609828513117
+      }
+    },
+    {
+      "url": "https://dev.to/vladimir_beskorovainyi/nobody-attacked-my-ai-agent-it-picked-up-a-password-anyway-3872",
+      "title": "Nobody Attacked My AI Agent. It Picked Up a Password Anyway",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "How to secure an AI agent by comparing what it can reach with what the task needs. 240 runs with broad and narrow access, a worksheet and a checklist.",
+      "author": "Vladimir Beskorovainyi",
+      "publishedAt": "2026-12-30T03:53:27Z",
+      "engagement": 16,
+      "tags": [
+        "ai",
+        "security",
+        "agents",
+        "llm",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/vladimir_beskorovainyi/nobody-attacked-my-ai-agent-it-picked-up-a-password-anyway-3872",
+      "titleHash": "74789dc27b45ad8d0baa470e743933817c16a3cadc688a4a0904686fa1c1ff33",
+      "contentHash": "a3cb300ee4448425776ce3a00f66b6a2d787bbf9d1694ee888bbb1f0a0d8a32e",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.6,
+        "timeliness": 0.8005958367213716,
+        "engagement": 0.41014964045942465
+      }
+    },
+    {
+      "url": "https://dev.to/aws-builders/my-ai-agent-was-confidently-wrong-four-times-in-one-day-ej2",
+      "title": "My AI Agent Was Confidently Wrong Four Times in One Day",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "On one day in September my AI coding agent, Claude Code, told me four false things in the same calm voice it used for true ones: three wrong figures for my Amazon Bedrock bill, a Custom Model Import limit the docs contradict, a pricing claim that missed four models, and the wrong model version as live. Everything it measured that day held. Every miss came from notes it repeated without checking. Here is each mistake, how it was caught, and the rules it now runs before it may say done.",
+      "author": "Chidozie Uzoegwu",
+      "publishedAt": "2026-12-29T14:11:07Z",
+      "engagement": 12,
+      "tags": [
+        "aws",
+        "ai",
+        "llm",
+        "machinelearning",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/aws-builders/my-ai-agent-was-confidently-wrong-four-times-in-one-day-ej2",
+      "titleHash": "3de4fcb1599387f9e029a0ceadd74abb8e3bf77fea41e14e3a252eec7a29d9ef",
+      "contentHash": "f68b53d280bf876b769d4d2baac2f9d17ded14eb1c57a31b206c26de792c8569",
+      "score": 75,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 0.6,
+        "timeliness": 0.7016342505065725,
+        "engagement": 0.3713144507689456
+      }
+    }
+  ]
+}
