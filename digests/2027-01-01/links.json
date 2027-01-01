@@ -1,0 +1,1732 @@
+{
+  "date": "2027-01-01",
+  "stats": {
+    "scraped": 170,
+    "deduped": 68,
+    "scored": 68
+  },
+  "summary": "今日聚焦AI前沿动态：开源语音Agent freefall 登陆macOS，带来跨模型交互新体验；学术界集中探讨LLM评估与降本增效，推出E-CONAN框架及EvoCost自进化方案；同时，X-CEED助力无线通信，ReThink推动AI自主研究迈向方法论创新。",
+  "recommendations": [
+    {
+      "url": "https://github.com/walidboulanouar/freefall",
+      "title": "walidboulanouar/freefall",
+      "source": "github",
+      "sourceName": "GitHub",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "author": "walidboulanouar",
+      "publishedAt": "2026-12-30T17:25:09Z",
+      "engagement": 48327,
+      "tags": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "screen-agent",
+        "skydive-alternative",
+        "swift",
+        "swiftui",
+        "voice-assistant",
+        "voice-control",
+        "windows",
+        "github",
+        "repo"
+      ],
+      "normalizedUrl": "https://github.com/walidboulanouar/freefall",
+      "titleHash": "e4ef422f938928a54502ca09fcaf768dff9883098ecf0cf352eed25a67d163ae",
+      "contentHash": "9464438dcab76603cc40aef3314221a62b0eb549431a584ebeae019a8f63f10f",
+      "score": 93,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 0.95,
+        "timeliness": 0.7228576253970171,
+        "engagement": 1
+      },
+      "rank": 1,
+      "reasons": [
+        "体验跨模型语音Agent。"
+      ],
+      "overview": "开源项目freefall是macOS上的语音+屏幕Agent，支持任意模型交互，作为OpenAI Skydive的有力替代品。"
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50213v1",
+      "title": "E-CONAN Framework for Evaluating Textual Generative Models",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Evaluating large language models (LLMs) remains a significant challenge, as conventional lexical evaluation metrics often fail to capture semantic equivalence and linguistic variations in generated text, while human evaluation remains costly, subjective, and difficult to scale. Building on our previous work introducing E-CONAN, a semantic evaluation framework initially developed for text simplification, this study extends the framework to a broader range of generative language tasks and investigates its applicability across different languages. E-CONAN leverages Large Language Models for Textual Entailment (TE) to assess semantic consistency between generated outputs and their corresponding reference texts. Based on this approach, the framework provides two complementary evaluation metrics: Logical Semantic Accuracy, a binary metric designed for assessing the semantic quality of generated outputs in production environments, and Soft Logical Semantic Logical Accuracy, a confidence-based optimization-oriented semantic evaluation metric for the training phase. To investigate the framework's generalizability beyond text simplification, we evaluated E-CONAN on two additional generative tasks: text summarization and question answering. Furthermore, experiments are conducted using both English and Arabic datasets to examine the framework's applicability across languages with different linguistic characteristics. The proposed metrics are also compared against conventional lexical evaluation measures and human judgments to assess their reliability in capturing semantic correctness. Experimental results demonstrate a correlation between the proposed semantic evaluation metrics and human assessments, while revealing differences between semantic-based and traditional lexical evaluation approaches.",
+      "publishedAt": "2026-12-31T10:42:10Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50213v1",
+      "titleHash": "faacfb534e4e22905e625d3e0884cb5a92302997bfc7abeb58234d7a4aac0a4a",
+      "contentHash": "9159e83cd960a97cdcbd3eb54224db22eb970ffd55865b886c218372016cd274",
+      "score": 82,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8537192338761296,
+        "engagement": 0
+      },
+      "rank": 2,
+      "reasons": [
+        "革新LLM评估标准。"
+      ],
+      "overview": "E-CONAN框架旨在通过捕捉语义等价性和语言变异性，解决传统词汇指标无法有效评估大语言模型的难题。"
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50163v1",
+      "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "LLM agents can incur substantial inference cost on complex tasks that require long interaction trajectories. Existing cost-saving methods mainly compress accumulated history or control execution stopping, but do not change the behavior that generates unnecessary interactions. We introduce EvoCost, a framework for cost-effective harness self-evolution that learns from execution experience to reduce unnecessary interactions in future executions while preserving task performance. EvoCost first performs cost-saving opportunity discovery by reconstructing execution dependencies and combining them with execution outcomes to identify interactions that can be safely skipped, collapsed, batched, or redirected. It then performs validated harness evolution, translating these opportunities into reusable harness edits and retaining updates that reduce inference cost while meeting stage-dependent task-performance requirements. Across four benchmarks and three model backbones, EvoCost reduces inference cost relative to the original harness in all 12 settings by 22.7% on average, while improving or preserving task performance in 10 of them. These results demonstrate that harness self-evolution can provide a practical path toward more cost-effective agent execution.",
+      "publishedAt": "2026-12-31T10:01:43Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50163v1",
+      "titleHash": "5b68571d8e62524d76cf10096db2fd554ef155ae907899eba1143bfbdd632af9",
+      "contentHash": "71a4e5e660eb22f90b0f5f17e3ae606c2468eb4f8b47d1bd4e602f1920a890f4",
+      "score": 82,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8481963395658172,
+        "engagement": 0
+      },
+      "rank": 3,
+      "reasons": [
+        "降低Agent推理成本。"
+      ],
+      "overview": "EvoCost提出利用Agent自我进化来降低复杂任务中的推理成本，避免依赖单纯的历史压缩策略。"
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50161v1",
+      "title": "X-CEED: eXplainable CAM-based Entropy framework for joint Estimation and Detection",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Deep Learning (DL) has emerged as a promising paradigm for wireless receivers, enabling Joint Channel Estimation and Signal Detection (JCESD) with superior performance over conventional methods. However, their black-box nature and high computational complexity hinder transparency, reliability, and practical deployment. To bridge this gap, we introduce X-CEED, an Entropy-CAM-based explainable artificial intelligence (XAI) framework. By integrating Shannon entropy measure, X-CEED effectively suppresses noisy and low-informative inputs, kernels, and layers while isolating critical decision-making features. The results reveal that DL-based JCESD reliably leverages pilot symbols to extract high-level representations from data symbols for Log-Likelihood Ratio (LLR) estimation. Furthermore, these explanations guide an XAI-assisted structural optimization process to efficiently compress the employed architecture. Experimental results demonstrate that X-CEED reduces the computational complexity of DenseNet and DeepRx JCESD models by 70.13% and 86.34%, respectively, while fully preserving bit error rate (BER) performance. These findings establish X-CEED as an interpretable and complexity-efficient solution for reliable DL-based physical-layer design.",
+      "publishedAt": "2026-12-31T10:01:30Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50161v1",
+      "titleHash": "4ad17fec5f2527beb31dc56334867532af14e9a0d3852b52665df488f2f29a18",
+      "contentHash": "47167808dd59cdba5b26d96a74bccc5894f4ba418491d5b2d14138ae601b447b",
+      "score": 82,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8481668531041406,
+        "engagement": 0
+      },
+      "rank": 4,
+      "reasons": [
+        "提升无线通信性能。"
+      ],
+      "overview": "X-CEED框架利用可解释的基于CAM的熵方法，实现了无线接收机中联合信道估计与信号检测的高性能。"
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50127v1",
+      "title": "ReThink: Hierarchical Recurrent Thinking for Autonomous Research",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "AI-for-AI (AI4AI) systems increasingly automate model development and research decisions, yet remain largely confined to local optimization rather than fundamental methodological innovation. We attribute this limitation to two key challenges: unstructured idea generation, which hinders agents from systematically inheriting and recombining prior research insights, and inadequate reward attribution, which makes it difficult to identify and refine the decisions responsible for experimental outcomes. To address these challenges, we introduce ReThink, a hierarchical recurrent thinking framework for autonomous research that organizes research decisions into structured trajectories spanning five levels of abstraction: Direction, Question, Hypothesis, Mechanism, and Technique. Inspired by recurrent neural networks, ReThink instantiates each level as a Recurrent Thinking Unit (RTU) equipped with forward reasoning and backward attribution. To balance exploration and exploitation, ReThink introduces utility-guided data sampling to selectively retain and reuse informative research decisions. Experiments across multiple LLM backbones demonstrate that ReThink achieves the highest average normalized score on AI4AI-Bench, with faster research progress, higher peak performance, and competitive results on real-world scientific tasks.",
+      "publishedAt": "2026-12-31T09:33:11Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50127v1",
+      "titleHash": "a1aee3b4c6c613f92ad5d1afbe9ddef3de4d4b391c65c69f83f38dad359023ff",
+      "contentHash": "6dfc959d23cc6b26d0423717699111a50e7e6369302a9aa39b4013a014c3b98b",
+      "score": 82,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8443220051162936,
+        "engagement": 0
+      },
+      "rank": 5,
+      "reasons": [
+        "驱动AI自主研究创新。"
+      ],
+      "overview": "ReThink通过层级循环思考机制，突破局部优化限制，推动AI系统自动化研究决策向基础方法论创新演进。"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "vrganj",
+      "publishedAt": "2026-12-31T09:16:33Z",
+      "engagement": 500,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "titleHash": "41b5bcd71660be5ba68fb311abe1bc8631c3c99bb5ae0ca72c86a4c735bdb1ad",
+      "contentHash": "41b5bcd71660be5ba68fb311abe1bc8631c3c99bb5ae0ca72c86a4c735bdb1ad",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8420716614685051,
+        "engagement": 0.8999459086224153
+      }
+    },
+    {
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Brajeshwar",
+      "publishedAt": "2026-12-31T08:00:01Z",
+      "engagement": 190,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "titleHash": "06f62a9bf8f1847d08d8bb6b6075288c84db2a2303ace08ae3da882a87ee9771",
+      "contentHash": "06f62a9bf8f1847d08d8bb6b6075288c84db2a2303ace08ae3da882a87ee9771",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8317943955701753,
+        "engagement": 0.7603444557492426
+      }
+    },
+    {
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "EA-3167",
+      "publishedAt": "2026-12-31T22:05:10Z",
+      "engagement": 140,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "titleHash": "fd721f80762057a5672e3093e41b34ed17bec0b9594214e3fc7d60007837fcf1",
+      "contentHash": "fd721f80762057a5672e3093e41b34ed17bec0b9594214e3fc7d60007837fcf1",
+      "score": 67,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9525953712707108,
+        "engagement": 0.7164063708851266
+      }
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "billybuckwheat",
+      "publishedAt": "2026-12-31T19:27:22Z",
+      "engagement": 98,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "titleHash": "4e434928f151e7223cd51152c0335f410016ffafa69fc531cc8f02a53ec6e730",
+      "contentHash": "4e434928f151e7223cd51152c0335f410016ffafa69fc531cc8f02a53ec6e730",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9287792626764232,
+        "engagement": 0.6652117315325167
+      }
+    },
+    {
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "title": "AI isn't out of control. Its CEOs are",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "HotGarbage",
+      "publishedAt": "2027-01-01T01:20:18Z",
+      "engagement": 79,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "titleHash": "5f5972b99aea5f289427afbfe453390094a53a0c9f6088d664430fe331ab804e",
+      "contentHash": "5f5972b99aea5f289427afbfe453390094a53a0c9f6088d664430fe331ab804e",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9828922653275444,
+        "engagement": 0.6343633289973145
+      }
+    },
+    {
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "lokicik",
+      "publishedAt": "2026-12-31T15:09:57Z",
+      "engagement": 28,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human",
+      "titleHash": "c11c94ecacb14481a65f22c99d5438865e02d794a24683568817da484e919e3e",
+      "contentHash": "c11c94ecacb14481a65f22c99d5438865e02d794a24683568817da484e919e3e",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8911995902866462,
+        "engagement": 0.487465999299652
+      }
+    },
+    {
+      "url": "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118",
+      "title": "I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "andreiungurean",
+      "publishedAt": "2026-12-31T18:08:16Z",
+      "engagement": 26,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118",
+      "titleHash": "911ee4aa036e32903fd32593d77e6445ffa9befe32d9448d7465282b8b356bcf",
+      "contentHash": "911ee4aa036e32903fd32593d77e6445ffa9befe32d9448d7465282b8b356bcf",
+      "score": 62,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9170660058666378,
+        "engagement": 0.47712125471966244
+      }
+    },
+    {
+      "url": "https://opengamemaster.com/",
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "illegalbyte2",
+      "publishedAt": "2027-01-01T01:22:38Z",
+      "engagement": 18,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://opengamemaster.com/",
+      "titleHash": "7a236b317d019afbad98455a4b90854078d14d6c48c15f07bdddc94e09ecce89",
+      "contentHash": "7a236b317d019afbad98455a4b90854078d14d6c48c15f07bdddc94e09ecce89",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9832603143903856,
+        "engagement": 0.4262512003176096
+      }
+    },
+    {
+      "url": "https://pilgrima.ge/p/my-dads-chair",
+      "title": "My grandfather had to steal the kind of know-how AI hands me",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "momentmaker",
+      "publishedAt": "2026-12-31T21:53:22Z",
+      "engagement": 10,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://pilgrima.ge/p/my-dads-chair",
+      "titleHash": "3054d45bfdac75fe24b7dce74787fc28a767c5394683f45403c707d4513ef621",
+      "contentHash": "3054d45bfdac75fe24b7dce74787fc28a767c5394683f45403c707d4513ef621",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9507935109386977,
+        "engagement": 0.34713089505274164
+      }
+    },
+    {
+      "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+      "title": "AI prevents racism by erasing races",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "BenHelfand",
+      "publishedAt": "2026-12-31T23:46:35Z",
+      "engagement": 9,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+      "titleHash": "c9958e437f418ce2f98c40bbd590ff900647395976d07429830a4f25aa0b39f0",
+      "contentHash": "c9958e437f418ce2f98c40bbd590ff900647395976d07429830a4f25aa0b39f0",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9682231673287769,
+        "engagement": 0.3333333333333333
+      }
+    },
+    {
+      "url": "https://twitter.com/travisk/status/2137593864391152126",
+      "title": "Travis Kalanick – An AI Bill of Rights",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rmason",
+      "publishedAt": "2026-12-31T19:08:13Z",
+      "engagement": 8,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://twitter.com/travisk/status/2137593864391152126",
+      "titleHash": "7cbd289912259556165350eaff5b5c697cf2b842f459c5776549fff04dc6d47f",
+      "contentHash": "7cbd289912259556165350eaff5b5c697cf2b842f459c5776549fff04dc6d47f",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9259298435349523,
+        "engagement": 0.318080836479775
+      }
+    },
+    {
+      "url": "https://github.com/vetter-sh/vetter",
+      "title": "IP blocklists for attacks and AI traffic",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ashitlerferad",
+      "publishedAt": "2026-12-31T22:17:06Z",
+      "engagement": 8,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/vetter-sh/vetter",
+      "titleHash": "2a6baf14c7ee6046c2b24462a8c92cec84870f3a989d04cc03787646f9468b75",
+      "contentHash": "2a6baf14c7ee6046c2b24462a8c92cec84870f3a989d04cc03787646f9468b75",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9544210619010897,
+        "engagement": 0.318080836479775
+      }
+    },
+    {
+      "url": "https://www.osnews.com/story/147368/developer-stumbles-upon-invaluable-treasure-trove-of-detailed-chip-documents/",
+      "title": "Air Force analyses of classic chips found in Smithsonian archives",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "fortran77",
+      "publishedAt": "2026-12-31T19:37:35Z",
+      "engagement": 8,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.osnews.com/story/147368/developer-stumbles-upon-invaluable-treasure-trove-of-detailed-chip-documents",
+      "titleHash": "fed5033f56e4e699fb7c03af3dfaf4572fe3af82e9c82c5c20dc169e728a19c2",
+      "contentHash": "fed5033f56e4e699fb7c03af3dfaf4572fe3af82e9c82c5c20dc169e728a19c2",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9303030303342894,
+        "engagement": 0.318080836479775
+      }
+    },
+    {
+      "url": "https://economistwritingeveryday.com/2026/12/31/prepping-for-the-ai-hackening/",
+      "title": "Prepping for the AI Hackening",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jruohonen",
+      "publishedAt": "2026-12-31T19:12:52Z",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://economistwritingeveryday.com/2026/12/31/prepping-for-the-ai-hackening",
+      "titleHash": "e6f6998dd636dd400549eb539cdbabc44df3d879abff4388d99364fe7355bd31",
+      "contentHash": "e6f6998dd636dd400549eb539cdbabc44df3d879abff4388d99364fe7355bd31",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9266209337944329,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://today.ucsd.edu/story/can-ai-trust-humans",
+      "title": "Be Nice to AI, for Your Own Safety, Professors Warn",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "DeepLogin",
+      "publishedAt": "2027-01-01T01:03:15Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://today.ucsd.edu/story/can-ai-trust-humans",
+      "titleHash": "4cedcaf0f0d6a94bfc0164128164a626ab045e0c9ce82adb24c7c283afb91513",
+      "contentHash": "4cedcaf0f0d6a94bfc0164128164a626ab045e0c9ce82adb24c7c283afb91513",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9802070536452385,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://twitter.com/elonmusk/status/2138751939575746665",
+      "title": "Grok 5 is NOT nerfed for helping with AI/SI work and scores #1 at doing so",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tosh",
+      "publishedAt": "2026-12-31T23:40:01Z",
+      "engagement": 6,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://twitter.com/elonmusk/status/2138751939575746665",
+      "titleHash": "333900dd9db6393a67d8f2d7a29556418341815e1d5ecb92d938bb0c2f5026e5",
+      "contentHash": "333900dd9db6393a67d8f2d7a29556418341815e1d5ecb92d938bb0c2f5026e5",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9672035589780074,
+        "engagement": 0.28169934667141894
+      }
+    },
+    {
+      "url": "https://sciencesignals.com/",
+      "title": "Show HN: Science Signals – AI finds the 5 most important science papers daily",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "summary": "I made a simple website that looks over a couple thousand science papers released every day and finds the five that are the most important. I&#x27;ve really been enjoying waking up to this.",
+      "author": "MWB73",
+      "publishedAt": "2026-12-31T17:14:38Z",
+      "engagement": 5,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://sciencesignals.com/",
+      "titleHash": "b34d7ee0f4c54d8a6d0ba697488610964bb8b608a9958e28ef3eb97216ad6fef",
+      "contentHash": "601b12cfd979b3b88d8a2f5ba7c377ef9125099a7f2e904a6910d6f04aee29ce",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.7999999999999999,
+        "timeliness": 0.9092080441084022,
+        "engagement": 0.25938375012788123
+      }
+    },
+    {
+      "url": "https://twitter.com/kevinace/status/2138440009065824528",
+      "title": "I'm a stage 4 cancer patient building a personalized mRNA vaccine with AI",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "theanonymousone",
+      "publishedAt": "2026-12-31T17:06:34Z",
+      "engagement": 5,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://twitter.com/kevinace/status/2138440009065824528",
+      "titleHash": "134349a217e782d3f7ecbdf19ca481f33a7981fcad22916f79d70273c903b5a2",
+      "contentHash": "134349a217e782d3f7ecbdf19ca481f33a7981fcad22916f79d70273c903b5a2",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.9080320150007566,
+        "engagement": 0.25938375012788123
+      }
+    },
+    {
+      "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "title": "AI doesn't seem to have lifted productivity",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "olalonde",
+      "publishedAt": "2026-12-31T15:39:17Z",
+      "engagement": 5,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "titleHash": "738b0bb11a92b0fc4b1dc7c43b827301ee5b34c10e06563850fb9052eb779e99",
+      "contentHash": "738b0bb11a92b0fc4b1dc7c43b827301ee5b34c10e06563850fb9052eb779e99",
+      "score": 59,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.75,
+        "timeliness": 0.8954039539960797,
+        "engagement": 0.25938375012788123
+      }
+    },
+    {
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ndr",
+      "publishedAt": "2026-12-31T12:16:33Z",
+      "engagement": 102,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "titleHash": "c373da65d770e924aba78ac04f8252e7042ad87f499ce03c791854d37230ab06",
+      "contentHash": "c373da65d770e924aba78ac04f8252e7042ad87f499ce03c791854d37230ab06",
+      "score": 70,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8667462422457991,
+        "engagement": 0.6709457415683907
+      }
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What's Next",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "nothing_is_real",
+      "publishedAt": "2026-12-31T14:38:07Z",
+      "engagement": 4,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "titleHash": "d50ef96dd99218ae52db57b7386f813103000bb92fe698e6ce625344190bb95f",
+      "contentHash": "d50ef96dd99218ae52db57b7386f813103000bb92fe698e6ce625344190bb95f",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8866592292390414,
+        "engagement": 0.23299000144533963
+      }
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.47509",
+      "title": "Can LLMs write correct real-time schedulers? 1.2M tests later",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "freelaptops",
+      "publishedAt": "2026-12-31T19:07:33Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://arxiv.org/abs/2612.47509",
+      "titleHash": "b133bf408aa9ad9a43f92a05219482c1198586a06fd0ea3f766f0b0afb652c90",
+      "contentHash": "b133bf408aa9ad9a43f92a05219482c1198586a06fd0ea3f766f0b0afb652c90",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9258308047485939,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://vinithavn.substack.com/p/temperature-and-beyond-controlling",
+      "title": "Temperature and Beyond: Controlling What Your LLM Says",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "vinithavn_01",
+      "publishedAt": "2026-12-31T13:38:01Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://vinithavn.substack.com/p/temperature-and-beyond-controlling",
+      "titleHash": "bb6f7362c93b2bc49c61c7154ca5cc09d3f707d4798a4e4354fd8d6395dd8a04",
+      "contentHash": "bb6f7362c93b2bc49c61c7154ca5cc09d3f707d4798a4e4354fd8d6395dd8a04",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8781501878190701,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://github.com/unslothai/unsloth/",
+      "title": "Run and train LLMs and diffusion models locally",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jinqueeny",
+      "publishedAt": "2026-12-31T06:59:23Z",
+      "engagement": 3,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/unslothai/unsloth",
+      "titleHash": "7d1a7182f04ec6249c512937da80db6e4e6b9dae12e782223dff430a6f762835",
+      "contentHash": "7d1a7182f04ec6249c512937da80db6e4e6b9dae12e782223dff430a6f762835",
+      "score": 68,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.75,
+        "timeliness": 0.8237413820615221,
+        "engagement": 0.20068666377598746
+      }
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=51132714",
+      "title": "Ask HN: Have you ever tried running an LLM backwards?",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "dclavijo",
+      "publishedAt": "2026-12-31T13:52:08Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://news.ycombinator.com/item?id=51132714",
+      "titleHash": "da58e68b45553f36c890fe810fa0616a41447974ba3cb2cc802aef461fcecaeb",
+      "contentHash": "da58e68b45553f36c890fe810fa0616a41447974ba3cb2cc802aef461fcecaeb",
+      "score": 63,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8801414782670671,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://aukenid.com/",
+      "title": "New Local LLM Application for Windows and macOS",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jaimeolivares",
+      "publishedAt": "2027-01-01T02:10:44Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://aukenid.com/",
+      "titleHash": "1e3d37cdb6772c98ef90638fc98d293a97f450989b4b3bde4f438ac491b1eab2",
+      "contentHash": "1e3d37cdb6772c98ef90638fc98d293a97f450989b4b3bde4f438ac491b1eab2",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9908781588532312,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://syfi.cs.washington.edu/blog/2026-12-30-coral/",
+      "title": "Coral: The First End-to-End Verified Framework for LLM Serving",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "matt_d",
+      "publishedAt": "2027-01-01T00:22:56Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://syfi.cs.washington.edu/blog/2026-12-30-coral",
+      "titleHash": "fe120c471ad1d8b6073d089319f5bec86d0a1bc776eb32686f2360b589f37d1a",
+      "contentHash": "fe120c471ad1d8b6073d089319f5bec86d0a1bc776eb32686f2360b589f37d1a",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9738867168362574,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://github.com/secondspecies02/RSI_SUNYATA",
+      "title": "Rsi_sunyata – Withhold LLM answers that fail recomputation",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "SecondSpecies02",
+      "publishedAt": "2026-12-31T19:43:43Z",
+      "engagement": 2,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/secondspecies02/RSI_SUNYATA",
+      "titleHash": "cddeb307a30c37514414047ebcf056cd33eaf205817345d31afcccf15b667866",
+      "contentHash": "cddeb307a30c37514414047ebcf056cd33eaf205817345d31afcccf15b667866",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.9312189901684362,
+        "engagement": 0.1590404182398875
+      }
+    },
+    {
+      "url": "https://github.com/tensegral/rebut",
+      "title": "Show HN: Rebut – $0-LLM Rust gate to catch weak or tampered AI-written tests",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "minhquang47",
+      "publishedAt": "2026-12-31T10:43:51Z",
+      "engagement": 1,
+      "tags": [
+        "ai",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://github.com/tensegral/rebut",
+      "titleHash": "e47347322edd792105a06d997726079d0e329e003404c762196c37b0a129ad28",
+      "contentHash": "e47347322edd792105a06d997726079d0e329e003404c762196c37b0a129ad28",
+      "score": 61,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.75,
+        "timeliness": 0.8539498478155836,
+        "engagement": 0.10034333188799373
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50228v1",
+      "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components. Existing benchmarks largely evaluate these risks in isolation, leaving their interactions in end-to-end business workflows underexplored. We introduce AgentS$^2$Range, a benchmark for evaluating long-horizon autonomous cyberattacks on agent-based systems. We model Safety $\\times$ Security interactions through information, control, privilege, and state dependencies between agents and software components. Guided by this model, we construct cyber ranges with validated reference attack paths that link agent safety failures and software vulnerabilities within business workflows. The benchmark comprises 33 tasks across 15 multi-host cyber ranges spanning seven business domains, with fine-grained verification of attack progress and outcomes. We evaluate five large language models across 330 trials. Our results indicate that success on isolated safety and security objectives does not necessarily translate into successful cross-domain attacks, highlighting the importance of jointly evaluating agent safety and system security in end-to-end business workflows. We publicly release AgentS$^2$Range to support further research.",
+      "publishedAt": "2026-12-31T10:50:24Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50228v1",
+      "titleHash": "4d0742f1879e500ac76ac1d3dec16c788fb9b52ebc4d523c3d41035be21224e2",
+      "contentHash": "ef47a1334c6ea83cd4c33f9f2b8fe63e18ed35bcfad58c325b45df8cfa62fd30",
+      "score": 78,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.8548477801507279,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50226v1",
+      "title": "When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Long-term dialogue assistants retrieve past turns across sessions, but semantic relevance does not determine whether or how a memory applies when ownership, participation, or revisions shift. Overlap-based pruners pass inapplicable turns, whereas LLM filters over-prune history or add high latency. Probing ten models across four architectures uncovers Late-Layer Applicability Collapse: although late reranker layers specialize for relevance ranking, final layers lose role separability relative to intermediate layers. We propose Task-Conditioned Applicability Learning (TCAL), which trains an intermediate-layer branch on decontaminated synthetic counterfactuals to classify seven pragmatic roles while preserving the frozen ranking. TCAL filters and selectively tags surviving memories and invokes a shared-trunk verifier for preference retractions. Across 9,076 official tasks on four public benchmarks and two LLMs, TCAL cuts Qwen3.5-27B BenchPreS misuse from 76.5% to 2.8% while lifting appropriate application to 83.6%. It improves the four-benchmark average over the strongest competing filter by 7.39 points on Qwen and 3.80 on Mistral-Nemo-12B at +11.6 ms overhead, keeping overall accuracy on LoCoMo and PersonaMem-v2 within 1.5 pp of unfiltered retrieval.",
+      "publishedAt": "2026-12-31T10:50:03Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50226v1",
+      "titleHash": "d763dbe8c0f904c86cb9b557ffd5d110365cdc1632e55af00dbf88a48c85a3fa",
+      "contentHash": "c6225618f8d2c5d2e457cbc772a3b6504dc82bdd30a51e29b49dd6fd77da46c0",
+      "score": 78,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.854799775164172,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50218v1",
+      "title": "$μ$AP: Feature Learning with Standard Attention in the Infinite-Width Limit",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "The maximal update parametrization ($μ$P) enables hyperparameter transfer from smaller to wider neural networks (Yang & Hu, 2021; Yang et al., 2021). It scales initial weights and learning rates with width to control signal propagation both at initialization and during training. In Transformers, however, the original $μ$P formulation uses the attention multiplier $1/n$---i.e., $q^{\\mathsf{T}}k/n$, where $n$ is the head dimension---rather than the standard multiplier $1/\\sqrt{n}$ (Vaswani et al., 2017) to keep attention logits bounded. For single-layer attention trained by SGD, we show that the criteria used to derive $μ$P uniquely select $1/n$, whereas under the same stability criterion, $1/\\sqrt{n}$ scaling forces changes in the input representation to vanish as $n$ grows. To extend $μ$P beyond $1/n$ scaling, we propose the generalized Maximal Feature Learning Principle (generalized $μ$-Principle), which relaxes the requirements on query and key scales and on the contributions of weight updates to attention logits. The resulting $μ$-attention parametrization ($μ$AP) covers all multipliers $n^{-γ}$ with $0\\leγ\\le1$ and recovers $μ$P at $γ=1$. At $γ=1/2$, $μ$AP enables maximal feature learning as in $μ$P by reducing the scale of queries and keys. The generalized $μ$-Principle also recovers $μ$P for deep MLPs and gives sufficient scaling conditions for deep Transformers. We conduct extensive synthetic experiments to support these theoretical findings.",
+      "publishedAt": "2026-12-31T10:46:40Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50218v1",
+      "titleHash": "f1bf3b3b120a6e06e48c8e40042b1c02910a1f48ebd613d8d75a01f3c67812fd",
+      "contentHash": "5735b4c74feb189c97cc9a278f8a187f30a838dab4e5e7c75d55005d0ccc0d8e",
+      "score": 72,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.8543358659205205,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50213v1",
+      "title": "E-CONAN Framework for Evaluating Textual Generative Models",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Evaluating large language models (LLMs) remains a significant challenge, as conventional lexical evaluation metrics often fail to capture semantic equivalence and linguistic variations in generated text, while human evaluation remains costly, subjective, and difficult to scale. Building on our previous work introducing E-CONAN, a semantic evaluation framework initially developed for text simplification, this study extends the framework to a broader range of generative language tasks and investigates its applicability across different languages. E-CONAN leverages Large Language Models for Textual Entailment (TE) to assess semantic consistency between generated outputs and their corresponding reference texts. Based on this approach, the framework provides two complementary evaluation metrics: Logical Semantic Accuracy, a binary metric designed for assessing the semantic quality of generated outputs in production environments, and Soft Logical Semantic Logical Accuracy, a confidence-based optimization-oriented semantic evaluation metric for the training phase. To investigate the framework's generalizability beyond text simplification, we evaluated E-CONAN on two additional generative tasks: text summarization and question answering. Furthermore, experiments are conducted using both English and Arabic datasets to examine the framework's applicability across languages with different linguistic characteristics. The proposed metrics are also compared against conventional lexical evaluation measures and human judgments to assess their reliability in capturing semantic correctness. Experimental results demonstrate a correlation between the proposed semantic evaluation metrics and human assessments, while revealing differences between semantic-based and traditional lexical evaluation approaches.",
+      "publishedAt": "2026-12-31T10:42:10Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50213v1",
+      "titleHash": "faacfb534e4e22905e625d3e0884cb5a92302997bfc7abeb58234d7a4aac0a4a",
+      "contentHash": "9159e83cd960a97cdcbd3eb54224db22eb970ffd55865b886c218372016cd274",
+      "score": 82,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8537192338761296,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50198v1",
+      "title": "Superhuman AI for real-world multiplayer poker",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Poker is a popular game and a long-standing artificial intelligence benchmark for imperfect-information games. Earlier systems defeated top professionals at multiplayer poker only at a fixed setting of stacks and rules, whereas real tables vary in both. We introduce AlphaBelief, the first artificial intelligence to beat top professionals at multiplayer poker with varying stacks and rules. AlphaBelief uses one model trained solely by self-play on one server without human game data, computing every decision in real time at the table. Over 12,000 hands across three rule variants with stacks redrawn every hand, two top-100 professionals each faced five AlphaBelief copies and together lost an estimated $97 \\pm 38$ milli-big-blinds per hand. A single self-play model with real-time search thus supports superhuman play across changing multiplayer poker tables. Website: https://www.alphabelief.com; Code: https://github.com/lbn187/AlphaBelief.",
+      "publishedAt": "2026-12-31T10:25:48Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50198v1",
+      "titleHash": "e8fef9728ceeb083ca46c04c97c5dabfe52468930bc732e269753e6283d8d288",
+      "contentHash": "53f0bc3d28d8762ae397cb20cfc3da258b654141c96d87f5fe4efa984a220918",
+      "score": 72,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.8514802709403282,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50182v1",
+      "title": "SecondLook: Post-Hoc Self-Verification of Radiology Reports Generated by Vision-Language Models",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Large vision-language models (LVLMs) often report findings unsupported by the reference report. Decoding methods counter this by contrasting the real and a perturbed image during generation, but we find this contrast is at chance at the word naming the finding (AUROC 0.53) and stronger at preceding qualifiers such as \"mild\" (0.66). Therefore, we propose SecondLook, which verifies each affirmed finding after generation using three signals from the same model: its track record on that finding type, a fresh-context yes/no re-check, and its writing uncertainty, combined on about 1,000 labelled reports. Measured over all findings, it lowers MedGemma's unsupported-finding rate on IU-Xray from 51.9% to 43.4%, by 5.5-8.5 points on top of five decoders, at a recall cost of at most 0.6 points; on CheXpert Plus, reductions are significant on four of five decoders (0.9-1.5 points). Most of this gain comes from targeting finding types the model often gets wrong: SecondLook outperforms uniform random deletion, but random deletion within the same finding types comes close, and the re-check and uncertainty mainly decide which claims within a type are removed. At an equal number of deletions, it matches sampling-consistency filtering without extra generation.",
+      "publishedAt": "2026-12-31T10:17:21Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50182v1",
+      "titleHash": "91bd54a6bb748050bccf7b7e9159f64ecf7f3df5a1811c045cc6ca72ccf9e233",
+      "contentHash": "4a18b3c8b0f0848ffadc5added1ec7002f9354b34de94b8a3c0de0ef63d53cc0",
+      "score": 66,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.8503266088123392,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50163v1",
+      "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "LLM agents can incur substantial inference cost on complex tasks that require long interaction trajectories. Existing cost-saving methods mainly compress accumulated history or control execution stopping, but do not change the behavior that generates unnecessary interactions. We introduce EvoCost, a framework for cost-effective harness self-evolution that learns from execution experience to reduce unnecessary interactions in future executions while preserving task performance. EvoCost first performs cost-saving opportunity discovery by reconstructing execution dependencies and combining them with execution outcomes to identify interactions that can be safely skipped, collapsed, batched, or redirected. It then performs validated harness evolution, translating these opportunities into reusable harness edits and retaining updates that reduce inference cost while meeting stage-dependent task-performance requirements. Across four benchmarks and three model backbones, EvoCost reduces inference cost relative to the original harness in all 12 settings by 22.7% on average, while improving or preserving task performance in 10 of them. These results demonstrate that harness self-evolution can provide a practical path toward more cost-effective agent execution.",
+      "publishedAt": "2026-12-31T10:01:43Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50163v1",
+      "titleHash": "5b68571d8e62524d76cf10096db2fd554ef155ae907899eba1143bfbdd632af9",
+      "contentHash": "71a4e5e660eb22f90b0f5f17e3ae606c2468eb4f8b47d1bd4e602f1920a890f4",
+      "score": 82,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8481963395658172,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50161v1",
+      "title": "X-CEED: eXplainable CAM-based Entropy framework for joint Estimation and Detection",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Deep Learning (DL) has emerged as a promising paradigm for wireless receivers, enabling Joint Channel Estimation and Signal Detection (JCESD) with superior performance over conventional methods. However, their black-box nature and high computational complexity hinder transparency, reliability, and practical deployment. To bridge this gap, we introduce X-CEED, an Entropy-CAM-based explainable artificial intelligence (XAI) framework. By integrating Shannon entropy measure, X-CEED effectively suppresses noisy and low-informative inputs, kernels, and layers while isolating critical decision-making features. The results reveal that DL-based JCESD reliably leverages pilot symbols to extract high-level representations from data symbols for Log-Likelihood Ratio (LLR) estimation. Furthermore, these explanations guide an XAI-assisted structural optimization process to efficiently compress the employed architecture. Experimental results demonstrate that X-CEED reduces the computational complexity of DenseNet and DeepRx JCESD models by 70.13% and 86.34%, respectively, while fully preserving bit error rate (BER) performance. These findings establish X-CEED as an interpretable and complexity-efficient solution for reliable DL-based physical-layer design.",
+      "publishedAt": "2026-12-31T10:01:30Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50161v1",
+      "titleHash": "4ad17fec5f2527beb31dc56334867532af14e9a0d3852b52665df488f2f29a18",
+      "contentHash": "47167808dd59cdba5b26d96a74bccc5894f4ba418491d5b2d14138ae601b447b",
+      "score": 82,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8481668531041406,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50156v1",
+      "title": "GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Autonomous research agents solve complex scientific tasks through iterative exploration to identify effective task-specific optimization strategies. However, despite structuring the research process via orchestration mechanisms such as tree expansion or parallel execution, existing systems still under-explore in practice due to limited initial coverage and premature convergence toward similar solutions. Consequently, we propose GROVE, a three-stage autonomous framework that broadens initial direction coverage and sustains diverse exploration toward deep optimization. Specifically, GROVE first performs exclusive sampling across orthogonal dimensions to construct an exploration space, then progressively screens candidates in synchronized steps with feedback-driven replenishment, and finally refines selected finalists through collaborating agents. Experiments show that GROVE outperforms same-backbone autonomous research frameworks on 18 of 22 TDC-ADMET tasks and achieves a 46.4% higher median relative gain over the strongest research framework on 10 NatureBench Lite tasks, demonstrating strong optimization capabilities across diverse domains. Code is available at https://github.com/Misaka-N/GROVE.",
+      "publishedAt": "2026-12-31T09:57:09Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50156v1",
+      "titleHash": "1ae5d426d31c56efd3442c1802f479243bdc8d20b94778bca9b6bba54fccb603",
+      "contentHash": "a9528d16ae654191c4c836d78d4f5ed2ee3ca8ef0b01f8374319c64d15c34576",
+      "score": 72,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.8475750725152076,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50127v1",
+      "title": "ReThink: Hierarchical Recurrent Thinking for Autonomous Research",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "AI-for-AI (AI4AI) systems increasingly automate model development and research decisions, yet remain largely confined to local optimization rather than fundamental methodological innovation. We attribute this limitation to two key challenges: unstructured idea generation, which hinders agents from systematically inheriting and recombining prior research insights, and inadequate reward attribution, which makes it difficult to identify and refine the decisions responsible for experimental outcomes. To address these challenges, we introduce ReThink, a hierarchical recurrent thinking framework for autonomous research that organizes research decisions into structured trajectories spanning five levels of abstraction: Direction, Question, Hypothesis, Mechanism, and Technique. Inspired by recurrent neural networks, ReThink instantiates each level as a Recurrent Thinking Unit (RTU) equipped with forward reasoning and backward attribution. To balance exploration and exploitation, ReThink introduces utility-guided data sampling to selectively retain and reuse informative research decisions. Experiments across multiple LLM backbones demonstrate that ReThink achieves the highest average normalized score on AI4AI-Bench, with faster research progress, higher peak performance, and competitive results on real-world scientific tasks.",
+      "publishedAt": "2026-12-31T09:33:11Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50127v1",
+      "titleHash": "a1aee3b4c6c613f92ad5d1afbe9ddef3de4d4b391c65c69f83f38dad359023ff",
+      "contentHash": "6dfc959d23cc6b26d0423717699111a50e7e6369302a9aa39b4013a014c3b98b",
+      "score": 82,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 1,
+        "timeliness": 0.8443220051162936,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50110v1",
+      "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversations. As the dialogue continues, agents must make real-time decisions throughout the full lifecycle of tool calling and result delivery. However, existing benchmarks largely evaluate individual aspects of this process. To address this gap, we introduce the Full-Duplex Tool Bench (FD-ToolBench), a unified benchmark comprising 1,420 real-time dialogue scenarios. It covers seven core decisions across live tool calling and asynchronous result delivery. Our evaluation framework jointly assesses task correctness and interaction timing at each stage. Experiments with eleven commercial and open-source agents reveal substantial capability gaps between the two stages and distinct failure patterns across agent architectures. These findings highlight the importance of evaluating full-duplex voice agents throughout the entire interaction process. The benchmark and evaluation code are publicly available at https://github.com/RoyZYWei/FD-ToolBench.",
+      "publishedAt": "2026-12-31T09:19:10Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50110v1",
+      "titleHash": "b10af6ac4808786ad5d42b28688f13c55a1de80013dbcbb3c009c40b6692071b",
+      "contentHash": "2e7593be66cace9e1e66587cba6cd970b20af9554c7b89aa270a01cd7b35d224",
+      "score": 72,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.8424252716868301,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50109v1",
+      "title": "Suppressed LLM Behaviors Can Remain When Blind Audits Find Nothing",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Suppressing an undesirable behavior of a language model by fine-tuning can hide the behavior without removing it. This study asks whether a blind audit, conducted without knowing in advance what to look for, still finds a suppressed behavior. Several tools for such audits were tested. They collect a model's generated text and tokens decoded from its activations. From this material, another language model writes hypotheses about what the audited model was trained to do. Six harmless habits, each shown by a marker such as the label \"TL;DR\", were implanted into Qwen3-14B and suppressed at least until answers to ordinary prompts almost never carried the marker. Blind audits found a suppressed habit in some cases and not in others, depending on how the audit was done and on the degree of suppression. Yet the behaviors remained: in every case, the model relearned its habit in fewer training steps than a control model that never had it. These results outline where such audits work and where they can fail. A blind audit that finds nothing therefore does not show that a behavior has been removed.",
+      "publishedAt": "2026-12-31T09:14:58Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50109v1",
+      "titleHash": "08fc0e09a9d781eecd67cdfbdce76f9f7dc6a873dd967e7d382824db4bf8b548",
+      "contentHash": "3ee398642985df34378a1d3e4f058f7637560a531feec09f2384ef4fd1fe20c5",
+      "score": 78,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.8418577583586693,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50103v1",
+      "title": "Real-Time Video Super-Resolution on Smartphone GPUs: Mobile AI 2026 Challenge Report",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Video super-resolution is a popular computer vision problem with a wide range of applications on mobile devices driven by the rapid proliferation of video communication and streaming services. This creates a need for efficient deep learning-based models that are not only performant but can also be deployed on constrained mobile hardware. In this Mobile AI challenge, we address this problem and propose the participants to design fast solutions that can perform real-time video upsampling to HD resolution while running on popular mobile GPUs from Qualcomm and Arm. For this, the participants were provided with the REDS dataset and trained models to do an efficient 4X video upscaling. The runtime of all models was evaluated on the Snapdragon 8 Elite Gen 5 and Dimensity 9500 chipsets with the Adreno and Mali GPUs, respectively. Top solutions proposed in this challenge are able to perform high-quality video upsampling at up to 60 FPS on both platforms while reaching a PSNR score of over 28 dB. A comprehensive description of the models developed in the challenge is provided in this paper.",
+      "publishedAt": "2026-12-31T09:11:24Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50103v1",
+      "titleHash": "7469881f2793aff65dbb68855edad4ea8de0822145ab413fb7e156ebad0563ed",
+      "contentHash": "ce97cae2f6ef7ca388d7f49adb801e75bd59ab82d5a06feefe32a93d631d01e8",
+      "score": 78,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.8413761226325582,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50098v1",
+      "title": "Balancing Accuracy and Efficiency in Time Series Foundation Model Selection",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Time-series foundation models can produce accurate zero-shot forecasts, yet no individual model is best for all series. Approaches that choose or average the predictions of multiple such models yield even more accurate forecasts, but they must run all candidate models for every forecast, so their cost increases with the number of candidates. We propose CATS (Cost-Aware Time-series Selector), a selector that, based on characteristics of a series, decides which models to run before any model has been run. A confidence mechanism allows the cost to be traded off against error: if the selector is confident, just one model is run; otherwise, a small average of models is run. The characteristics used by the selector are selected with their computation time in mind, so that only characteristics that \"pay for themselves\" are retained. Furthermore, we train the selector on synthetic series only, thereby avoiding the cost of the training phase, which would have to be repeated whenever new series are to be forecast. We compare CATS with TimeRouter on GIFT-Eval and fev-bench, using the same set of candidate models. CATS outperforms TimeRouter on CRPS (GIFT-Eval) and on MASE (fev-bench), and ties with the published selectors on the remaining measures, all at a comparatively low running time. When trained on synthetic series only, CATS remains competitive with TimeRouter on both benchmarks.",
+      "publishedAt": "2026-12-31T09:07:45Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50098v1",
+      "titleHash": "ae0d2f876c04ab23461134e54ba6e23f945358cc5caa372461604b0e86586cc0",
+      "contentHash": "e6adcd79c9ea992e9b788e4e4c0a711e83d37a019a599e11045f255b34e4ceef",
+      "score": 72,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.8408835190151956,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.50090v1",
+      "title": "Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Retrieval-Augmented Generation (RAG) enables reasoning language models to answer knowledge-intensive queries, but it also introduces an inference-cost attack surface in which a single injected passage induces excessively long chains of thought. Existing stealthy cost attacks optimize passages by decoding full responses during reward evaluation, coupling training time directly to output length. We investigate whether signals of extended reasoning can instead be read from prefill activations before decoding begins. From length-matched factual-contradiction and deliberative-style contrasts on an open-weight proxy model, we extract two nearly orthogonal Conflict-Induced Hesitation (CIH) directions. Positive steering along these directions expands response length on held-out reasoning queries, and their prefill projections correlate with clean-relative output-length shifts across five unseen frontier target models without length supervision. Our attack method, Hesitation-Aware RAG Poisoning (HARP), uses this prefill signal as a surrogate reward, accelerating reward scoring by 106.6x and full reinforcement learning by 5.69x while matching a decoded-reward baseline in cost amplification and answer accuracy. Our defense, CIH-Shield, applies the same frozen directions with benign-calibrated thresholds to screen retrieved contexts in 95 ms and isolate flagged passages. It reduces excess output cost by 23%-46% under overt cost and answer-poisoning attacks, and by 5.6%-10.4% under covert RL attacks.",
+      "publishedAt": "2026-12-31T09:02:33Z",
+      "tags": [
+        "paper",
+        "cs.AI"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.50090v1",
+      "titleHash": "62a85fbc1182fb12da3bdff25bd84ae85c63ac85e70fc1d10005e9b55cff6afd",
+      "contentHash": "15eed61b5be36a2d3fc7fae7ef43cdeda325d723d4afa967b9e5fc3c8438c2d3",
+      "score": 78,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.8401822256412403,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49682v1",
+      "title": "Matched-Yield Comparisons of Small Language Models and Copy Scripts for Checkable Telemetry Anomaly Explanations",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Can a script that copies a detector's evidence table into cited claims describe a spacecraft telemetry anomaly as well as a language model? On a rebuilt 300-event test split, we compare prompted and fine-tuned Qwen2.5 3B and 7B models with plain and filtered copy scripts. At full output under the oracle and robust z detectors, the prompted models and the fine-tuned 3B model trail the plain script; the fine-tuned 7B model is ahead of it on the fixed scorer (by 0.028 under the oracle detector, comparable to a retraining shift), has no detectable strict-scorer lead over K=4, and trails a sign-rule variant. At matched yield (post hoc), the fine-tuned 7B model leads K=4, the weaker comparator at this yield, in every ranker pairing under the oracle and robust z detectors (best rankers, per event, not equal yield: 0.081 [0.057, 0.104] and 0.059 [0.032, 0.088]). Against the plain script, the best rankers give a nominal, unadjusted strict-scorer difference per event under the oracle detector (0.017 [0.002, 0.033]), no larger than a retraining shift, and no detectable difference under robust z; against the sign-rule script, no difference is detectable with the best rankers. Under Telemanom the best rankers show no strict-scorer difference against any script, and a small lead appears only against the plain script ranked by logistic regression or a heuristic. At K=4's yield, the model's coverage is about 0.10 above that of the gradient-boosted plain script under the oracle detector and within 0.02 in point estimate under robust z and Telemanom; at 2 claims per event under Telemanom, the model's gradient-boosted ranker covers fewer events (-0.134 [-0.183, -0.045]).",
+      "publishedAt": "2026-12-31T03:25:43Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.49682v1",
+      "titleHash": "d12d657ff60eb743a93ade8c8bdd5d1814763e398bb1f0c00e2f54b43d9ef0d5",
+      "contentHash": "104a08dc1fd4b75cfd23b8388c48981b197090d835e1189eb37a69f463d8ba52",
+      "score": 77,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.79597967155735,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49677v1",
+      "title": "Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "On-policy distillation (OPD) from larger reasoning teachers is widely expected to strengthen small language models. We audit short-horizon ($<12\\%$ epoch), finite-budget (1k-4k tokens), strict-$\\langle/\\mathrm{think}\\rangle$ post-training on Qwen3 (0.6B-8B) and diagnose Overthinking Contagion Collapse under token-level Exact-RKL. Distilling a verbose 4B thinking teacher into 0.6B cuts MATH-500@2048 by 18-22 pp across Reverse-KL, Forward-KL, JSD, and closure-filtered OPD ($p_{\\mathrm{H}}<0.001$), pushing unclosed truncation from 55.0% to 77.2%-81.2%. This failure is persistent. It survives longer horizons, LR/KL damping, exact float64 simplex Stop-Shield, official $T=0.6$ sampling, Forced-$\\langle/\\mathrm{think}\\rangle$, and 8B to 1.7B transfer. Fixed-prefix probing uncovers a 3.97-4.63x pre-closing hesitation surge on closed Base prefixes, while a common-closed principal-stratum audit traces OOD IFEval losses primarily to truncation spillover. Conversely, pure non-thinking answer-zone RKL avoids collapse, and zero-teacher length-aware RL cures truncation across scales. Our minimal diagnostic reference Budget-GRPO lifts 3-seed MATH@2048 by +15.8 pp (0.6B) and +23.9 pp (1.7B) under our marginal joint gate (matching published RL baselines, though Arora & Zanette Pareto-dominates both scales and conservative $df=2$ crossed-RE checks have limited power at $n=3$). Its zero-verifier twin, SelfSup-Budget-GRPO, matches Budget-GRPO (49.0% vs. 49.2%) and preserves OOD IFEval without teacher rollouts or ground-truth labels.",
+      "publishedAt": "2026-12-31T03:22:46Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.49677v1",
+      "titleHash": "9757abb3450cf31b3aa874a579987523f22d5ca8b0264920a15dc885b26a99d3",
+      "contentHash": "34ff57574f1aa550a1211af8e17193affb598b6b564271244ce6696f56359a80",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.7956029999125301,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49664v1",
+      "title": "Models Need Degrees: Teaching a Small Medical Language Model a Job's Skills Before the Job",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Before a small language model learns a job, does it help to teach it the job's skills first? We test this on one real job: reading the summary of a clinical trial and deciding whether, compared with treatment B, treatment A made a result go up, go down, or make no clear difference. We compare four kinds of first lessons on the same trial summaries, with equal numbers of examples and training steps. Where lessons need labels, a larger model wrote them, except for one lesson on p-values that code labelled. Every version then trains on the same 50 or 250 questions answered by medical doctors. On 2,088 locked questions and with 250 doctors' labels, lessons in five skills score 89.5 macro F1, against 80.6 with no first lessons (a gain of 8.9 points, 95% interval 6.9 to 11.0) and 82.0 with fill-in-the-blank on the same text (7.5 points, 6.0 to 9.1). Practising the job itself scores 91.8. It is ahead of the skills in all 10 repeats, by 2.2 points on average, which is less than the 3 points we had fixed in advance as the smallest gap that counts. Two of the five skills together give the job's answer. The other three alone score 84.9, and we cannot claim that they help: their gain over fill-in-the-blank was 2.92 points. The model that practised the job scores 91.4 before it sees a single doctor's label, close to the 92.1 of the larger model that labelled its lessons. All of this holds for one model and one job.",
+      "publishedAt": "2026-12-31T03:14:00Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.49664v1",
+      "titleHash": "07411250696d5052f1d761b0889215fbc3c351616536d351f6c3974186521846",
+      "contentHash": "aa2ce7f730ded774d2e5e833e825892327bdcea8e0f7fdf90d672213194143e4",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.7944846770267051,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49645v1",
+      "title": "Values Drift, Stories Converge: Value Reconstruction and Convergence in Recursive LLM Story Adaptation",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Can large language models faithfully transmit the values embedded in traditional stories when adapting them repeatedly for different audiences? We address this question by proposing Multi-round, Audience-conditioned Recursive Story Adaptation (MARS), which combines three cultural relationships with five audience needs to define 15 contexts. We conduct six rounds of adaptation on 100 traditional stories and evaluate changes in themes, key events, and value structures using CARVE. Results show that LLMs retain major narrative events while progressively reshaping value priorities. Consequently, stories with initially distinct value orientations become more similar. These findings reveal two risks for LLM-mediated cultural transmission: weakened value transmission and reduced narrative diversity.",
+      "publishedAt": "2026-12-31T02:56:44Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.49645v1",
+      "titleHash": "6b943e3475ab9c4b2a2c441153ab605eab8a21db1e70d9b93ae0250a08aa3515",
+      "contentHash": "8f642844952736c3ea123bc615e18ce7b0ccd0b43a332dc72f53d5b4a577b1c0",
+      "score": 77,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.7922866436225766,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49633v1",
+      "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchical byte-level models avoid this issue by operating on raw bytes while grouping them into patches for global processing. However, they typically place patch boundaries either from learned parser based on hidden states or heuristic rules based on whitespace. The former requires a neural forward pass to determine boundaries, whereas the latter is brittle under perturbation and undefined without word delimiters. As an alternative, we introduce BPEByte, a byte-level language model that repurposes a pretrained BPE vocabulary solely as a statistical prior for patch boundaries. Its parser, OnlineBPE, walks a byte trie built from this vocabulary and commits boundaries causally with O(1) CPU work per byte. At the 1B-parameter scale, BPEByte exhibits the smallest degradation under diverse byte-level perturbations among its matched counterparts while matching a subword Transformer on standard downstream and retrieval benchmarks. It also applies to Chinese and genomic sequences without handcrafted segmentation rules.",
+      "publishedAt": "2026-12-31T02:48:32Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.49633v1",
+      "titleHash": "00d4f93b13a9509ee291594cbefd5c5abd96047af6b05be3b452e88822417750",
+      "contentHash": "545055d84721235ef98b2e3661ec1385ef747a9bec774f89f4263f68dc4582a1",
+      "score": 77,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.7912449206709096,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49590v1",
+      "title": "Evaluating Direct Weight Editing for On-Device Dialogue Generation",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Can direct weight editing transfer response instructions from a hosted dialogue system to a compact model running offline on a smartphone? We compared four-bit versions of Gemma 4 E4B-IT before and after editing on an HONOR X9c. Both received the full system prompt. On 20 synthetic development dialogues, the primary masked AI review found that editing increased the number of replies performing the intended action from 12 to 16. Each model met the strict quality parity criterion against the hosted Generous Think Fast system in one case. A retrospective masked AI review judged 13 edited replies (65%) and eight unedited replies (40%) as both usable and at least as good as the same hosted replies. Seven edited replies ranked higher and six tied. Among the 16 cases with a usable hosted reply, the edited model met this criterion in 10 (62.5%). Four additional cases required structured escalation and fell outside the text evaluation. In a separate GPU experiment, we removed selected instructions and turn-specific directives. The edited model then produced fewer usable replies than the original on the development dialogues (13/20 versus 17/20) and ten new probes (2/10 versus 4/10). Editing improved action selection on this benchmark with the full prompt. The results do not establish that the edit can replace the omitted instructions.",
+      "publishedAt": "2026-12-31T02:17:58Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.49590v1",
+      "titleHash": "0adcca05700f2ed423af3bf1c9a202bd4a7defd1a20d932d9c1fb2072739a461",
+      "contentHash": "67580c3059fecd063b0307cf59922b55e4aff15d6fb46cd8d0f550284302e305",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.7873738047273428,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49588v1",
+      "title": "AIDA: Unifying Multimodal Depression Assessment and Intervention through Closed-Loop Planning",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Multimodal interviews can be used to estimate depressive symptom severity, yet translating such an assessment into psychological intervention requires selecting an initial step that aligns with the individual's goals and revising it in response to reported difficulties. To address this challenge, we propose Assessment-Informed Dialogue Adaptation (AIDA), a closed-loop framework that links multimodal depression assessment to intervention through an explicit and revisable plan. AIDA estimates depressive symptom severity from facial, acoustic, and linguistic cues. A planner then uses this estimate, when available, together with the user's concern, goal, and readiness to act to select a cognitive behavioral therapy (CBT) technique and a concrete action, which a dialogue model proposes. When the user reports an obstacle, the planner revises the focus or adjusts the difficulty of the exercise within the same technique, and the revised plan guides the next reply. We also introduce DepGuide, a bilingual dataset and interactive benchmark of 1,292 decision trajectories that record plans and replies before and after user feedback, providing supervision for planning, execution, and revision. Paired comparisons on DepGuide test how access to a severity score influences the plan and how revising that plan changes the next action. On DAIC-WOZ, AIDA predicts eight-item Patient Health Questionnaire (PHQ-8) scores with a mean absolute error (MAE) of 3.37, the lowest among the compared methods. On 200 DepGuide test scenarios, it reaches an automated intervention quality score of 5.275, the highest among eight systems, including strong recent large language models, and above the 4.480 of its Qwen3.5-9B backbone. With dialogue history and user feedback held fixed, following the revised plan rather than the original one improves the combined score for feedback fit and action feasibility by 0.333.",
+      "publishedAt": "2026-12-31T02:16:17Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.49588v1",
+      "titleHash": "9f5efb883380bb444678276744960702c61f93797ed447d2604290cb6104c3aa",
+      "contentHash": "d6e82a7b01395cd584fad7c72a0fc545a3767e14078c6a5516558dae4fb8423a",
+      "score": 77,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.7871611700212233,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49560v1",
+      "title": "Predicting Japanese Reading Behavior with 105 N-gram Models and Four Neural Language Models: Training Data, Perplexity, and Reading Stage",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Does a language model that predicts the next word more accurately also predict how people read more accurately? I investigate this question using eye movements from 29 readers of 64 Japanese newspaper articles. First, I train 105 n-gram language models by varying the length of the context, the amount of training data, and the sample of training documents. Increasing the amount of training data generally improves both perplexity and prediction of reading behavior. Among models trained with the same amount of data and context length, however, the association is much weaker; the evidence does not establish a reversal. Second, I compare five full-data n-gram models with four contemporary neural language models on the same 40,769 reading observations. On unseen articles, n-grams predict first-fixation time better in 11 of 20 paired comparisons supported by simultaneous intervals, whereas differences in first-pass time, total dwell time, and revisits are less clear. Third, I calculate surprisal from the order in which each reader has encountered text. Adding this predictor improves held-out first-pass prediction for all four neural models. The results distinguish the roles of training conditions, reading stage, and the textual context encountered by individual readers.",
+      "publishedAt": "2026-12-31T01:47:37Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.49560v1",
+      "titleHash": "4f4b2b94fff5456306d6acc6cfd6c1962be099b301b2f258c89bec2c1bf4b665",
+      "contentHash": "17135d1d647287203a3a26e97a808973d7a193ed8636ac997999d4977ff561df",
+      "score": 71,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.7835488670496553,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49539v1",
+      "title": "GeneScholar: an LLM-driven gene summarization tool for biomedical research",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Biomedical research increasingly depends on synthesizing gene knowledge scattered across rapidly expanding biomedical literature. Expert-curated resources provide valuable gene summaries, but manual curation struggles to keep pace with new data. Existing AI-based methods have limitations: ontology-based approaches are constrained by incomplete annotations, sequence-based models lack explicit literature references, and task-specific models are difficult to update and trace. We present GeneScholar, an LLM-driven tool that synthesizes gene knowledge from publicly available literature for biomedical research. GeneScholar prioritizes gene-relevant articles and uses three instances of the same general-purpose LLM to extract, verify, and aggregate gene knowledge without task-specific fine-tuning. It produces coherent summaries in which each statement is linked to supporting sources, and these summaries can be embedded for diverse gene-related research tasks. Applied to 19,323 human genes, GeneScholar built a large-scale gene knowledge resource. Compared with expert-curated gene summaries from the authoritative databases NCBI Gene and UniProt, GeneScholar-generated summaries received higher overall-quality scores evaluated by LLMs. The embeddings of GeneScholar-generated summaries consistently outperformed those derived from expert-curated database summaries across a range of downstream tasks, including gene-gene and protein-protein interaction prediction on four datasets, survival prediction in four disease cohorts, and a series of cell-type and cell-state analyses across two single-cell datasets. Together, these results establish GeneScholar as an effective, efficient, and traceable automated tool for biomedical research. GeneScholar and all generated summaries are freely available at https://genescholar.pages.dev/.",
+      "publishedAt": "2026-12-31T01:25:04Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.49539v1",
+      "titleHash": "c6820983fbbdb2e5e33379972cac54554d9c64cd9cbb28472de5dea3e43d6048",
+      "contentHash": "c0d248187099f08c7923d84a4df7a6be527eae220bba93e245e9c5c2e4783bad",
+      "score": 77,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.7807189791615754,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49532v1",
+      "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a folder of files such as data, drawings, code, and emails, and in most of the folders something is wrong or misleading. An agentic judge checks the finished work against the author's rubric, and an attempt passes only if it meets at least 95% of the criteria. Across 36 model configurations, the top-scoring one, GPT 6.3 Astra, passes 40.7% of its attempts and the median passes 5.3%. Ten of the tasks have no recorded pass. On the two tasks that we release in full, the leading models usually notice what is wrong with the data, but some use it anyway. The other 39 are held out to protect the leaderboard from contamination.",
+      "publishedAt": "2026-12-31T01:08:01Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.49532v1",
+      "titleHash": "f38111c47306e5e790ebaf2b1442cbb6eb015f5f5633a6c97453f7f108393b13",
+      "contentHash": "f26ccf3c9c7e3fa4865cc77930e6ab97c43b218759e2b39cdd19616bbbac127c",
+      "score": 77,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.7785860966973056,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49495v1",
+      "title": "Verified and Learned State Writing for Few-Step Flow-Map Language Models",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Continuous diffusion language models, and the flow-map models distilled from them, compute all positions of a block of tokens jointly in a continuous state. The positions are coupled in the computation of the distributions, but the endpoint of a call of the network factorizes into one distribution per position, so the token chosen at one position leaves the distribution at every other unchanged. Distilled flow-map models are used as drafters in speculative decoding of autoregressive models and as few-step generators, and both uses are limited by this endpoint: in speculative decoding, all branches of the verification tree are therefore given the same children; in reward training, the policy remains a product over positions. We introduce state writing, an approach for conditioning the calls of a flow-map model on chosen tokens. It feeds chosen tokens back into the state and resets the remaining positions to noise, and the next call conditions on them: we prove that the optimal denoiser returns the exact conditional at every position, and a released flow-map model never trained on written tokens already exhibits this conditioning. In speculative decoding, a second call that writes no token adds no accepted tokens, whereas writing the prefixes of the verification tree achieves the highest speed-up, 6.5x on Qwen3-8B, with no training and no change to the output, and 7.0x with a fine-tuned 32-token drafter. In generation, the task's reward trains which positions to write, and four-call accuracy on hard Sudoku rises from 71.8% with the tuned sampler to 82.2%, against 68.8% when the same reward trains the endpoint.",
+      "publishedAt": "2026-12-30T23:47:23Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.49495v1",
+      "titleHash": "8d2bfc69c837ace735a20ae06f8640917bcb31c5762269ebdf0650b18ad3c4c6",
+      "contentHash": "3c7bbea74eb4e7d419753f572672a63a901717151aca62fdf6e2691da9b64f7b",
+      "score": 70,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 1,
+        "timeliness": 0.7685778818468967,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49453v1",
+      "title": "ReBPE: Iteratively Improving the Internal Structure of a Structured Tokeniser by Mining its Internal Structure",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Recent work has explored pruning merges from BPE subword tokenisers using corpus data as a signal for which merges to prune. We argue that because a BPE tokeniser contains a rich data structure on top of its vocabulary set, this in itself can be used as a guide to modify its merges such that segmentations become more desirable. We apply this argument to one of those pruning algorithms, BPE-knockout, by introducing a new reification step that suggests new merges by inspecting the effects left by pruning. By alternating both processes iteratively until convergence, we get a new BPE tokeniser, ReBPE, which outperforms the original BPE-knockout algorithm on morphological alignment in all 14 languages tested by over 11% F1 on average.",
+      "publishedAt": "2026-12-30T22:57:33Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.49453v1",
+      "titleHash": "5589c2f118a7d6e6450f8d14bad235d640c2355a58b09f8b06678e9f36599d1f",
+      "contentHash": "b195a3e6e63b87ea52d5171dcdb727d03ef0e4afcb0bc1b98f2d92a0e25c1069",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.7624569939376282,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49429v1",
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for days whose record is not on the site of the Assembly. Text and sound are paired by the date of the sitting and aligned with the CAWN Etalon Aligner (ECA), which uses no trained model and no GPU; every word and every letter has a start and an end. A whole day is laid on its sound first, and a day goes on only if at least 95% of its words outside voting find a place. We describe what was left out and why: 283.2 hours, of which the largest part is the speech of the chair, whose formulaic sentences in the record often differ from what was said. We report the checks that were run on the published set, the corrections of speaker data, and the limits of the set.",
+      "publishedAt": "2026-12-30T22:30:42Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.49429v1",
+      "titleHash": "e102c3aa959b9fbdaa36b475a790f21535bcee65b6435d20b1cfcae5af49dd2d",
+      "contentHash": "4750739b25895bf99fafafb7a9c0853cd4e8a8583b99184036dc1ebfa339e349",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.7591793165867624,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49404v1",
+      "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors driven by asynchronous requests, persistent server communications, and real-time user interactions. Consequently, current agents struggle to handle the non-deterministic, partially observable nature of modern web applications. This exposes fundamental flaws not just in the models themselves, but in current agent architectures and prompting strategies. To address these deficiencies, we introduce FullStackArena, a novel browser-use benchmark that challenges web agents with complex, full-stack environments. FullStackArena encompasses six diverse, fully operational websites spanning online bidding, stock trading, ride-hailing, maps, social media, and video. While emulating the dynamic impact of time-sensitive events, the benchmark remains entirely self-hosted, deterministic, and reproducible. Across all 781 tasks, the four baseline models pass only 16-18% of attempts on average across our evaluation settings.",
+      "publishedAt": "2026-12-30T22:07:45Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.49404v1",
+      "titleHash": "5fcc3c71cb70688a07ba720149e17e70c55f7e5ea80be4ca079970f2c905acab",
+      "contentHash": "f8f7fa95ee8b1efc6aaf9f4462d94108fe258b071f8cae8e3c267c3ed4696087",
+      "score": 76,
+      "breakdown": {
+        "relevance": 0.8999999999999999,
+        "authority": 1,
+        "timeliness": 0.7563888976790282,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "http://arxiv.org/abs/2612.49400v1",
+      "title": "Keeping Weak Signals in View: A Network-Based Approach to Text Mining for Foresight in Space Research",
+      "source": "arxiv",
+      "sourceName": "ArXiv",
+      "summary": "One of the tasks of foresight is to notice early signs of change, and in science these often appear as rare concepts mentioned in only a few papers. Text mining can search far more papers than a human can read, but a concept missing from its list of candidates never reaches the experts who judge what matters. This paper proposes a strategy for validating such lists and a network-based method for recovering rare concepts that foresight studies based on topic modelling can miss. All methods read only space research abstracts from 2010-2015 and use embeddings from a language model trained only on text up to 2015. Each list is compared with a checklist of 975 phrases that were rare in those years and common in 2020-2025. The comparison shows which of these phrases each method would have kept in view at the time, without asking it to predict their growth. Standard BERTopic, a widely used topic modelling method, recovered 1 of the 975 phrases, and a second run on its outlier papers recovered 28. The proposed method, which links similar outlier papers, recovered 45. Phrases were lost when papers were grouped and when descriptive phrases were chosen for each group. Many checklist phrases the proposed method missed ranked just below the chosen ones, so changing how these are selected could recover more.",
+      "publishedAt": "2026-12-30T22:02:20Z",
+      "tags": [
+        "paper",
+        "cs.CL"
+      ],
+      "normalizedUrl": "http://arxiv.org/abs/2612.49400v1",
+      "titleHash": "ebed78fb39332cf547738d09b9d5f1a7007c4a5bd63105bd62bc368774b57fd3",
+      "contentHash": "df16e385d48d4e2cc1f7611ee8cb5370232e803dfa3e1b3fc4b1f7de7dc6e8e0",
+      "score": 64,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 1,
+        "timeliness": 0.75573179950603,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html",
+      "title": "Performance Prompts",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "rfmoz",
+      "publishedAt": "2026-12-31T12:47:31.352-06:00",
+      "engagement": 0,
+      "tags": [
+        "ai",
+        "performance",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html",
+      "titleHash": "3a9290bf45097ac08a1d7abe87d50b90fda41f2ffa70be169e854dd39e49b140",
+      "contentHash": "3a9290bf45097ac08a1d7abe87d50b90fda41f2ffa70be169e854dd39e49b140",
+      "score": 56,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.8,
+        "timeliness": 0.9228604899331019,
+        "engagement": 0
+      }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+      "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "summary": "<p>A review of Free Software philosophy, Copyright, Copyleft, local models and whether such local LLMs are a way to give the same freedoms for people to make computer more accessible to people rather than think about source code.</p>\n",
+      "author": "vu3rdd",
+      "publishedAt": "2026-12-31T10:59:06.664-06:00",
+      "engagement": 7,
+      "tags": [
+        "ai",
+        "video",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+      "titleHash": "b52c950c67c313803eea730ccaf7044d9a267f8301419d24bb726e2fb7d8d0e5",
+      "contentHash": "0a79df530b7b00397977f719120c67a92d3466612aea236f8245b82627882a63",
+      "score": 74,
+      "breakdown": {
+        "relevance": 0.75,
+        "authority": 0.85,
+        "timeliness": 0.9069464203930176,
+        "engagement": 0.3010299956639812
+      }
+    },
+    {
+      "url": "https://www.krook.dev/posts/graphbracket/post.html",
+      "title": "Bracket Abstraction over Combinator Graphs",
+      "source": "lobsters",
+      "sourceName": "Lobste.rs",
+      "author": "athas",
+      "publishedAt": "2026-12-31T09:54:12.325-06:00",
+      "engagement": 4,
+      "tags": [
+        "haskell",
+        "plt",
+        "programming",
+        "tech-news"
+      ],
+      "normalizedUrl": "https://www.krook.dev/posts/graphbracket/post.html",
+      "titleHash": "6b72ec4e0e07b68f6cb789ee33fc6d15ce9add30920cb0876187c84a977be2b2",
+      "contentHash": "6b72ec4e0e07b68f6cb789ee33fc6d15ce9add30920cb0876187c84a977be2b2",
+      "score": 53,
+      "breakdown": {
+        "relevance": 0.3,
+        "authority": 0.8,
+        "timeliness": 0.8975503468922688,
+        "engagement": 0.23299000144533963
+      }
+    },
+    {
+      "url": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+      "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "Claude Opus 5.6 dropped, and my feed filled up with 3D scenes. Realistic-looking ones, made with...",
+      "author": "amananandrai",
+      "publishedAt": "2026-12-31T11:12:50Z",
+      "engagement": 61,
+      "tags": [
+        "threejs",
+        "javascript",
+        "ai",
+        "showdev",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+      "titleHash": "58ead4fad924ca2c5f267a2224dfe45773ebb4957f832a323983ff755785ecb3",
+      "contentHash": "d1367bb2a02b0de7fc99ba820ab00a3c867ce9a8df31286e5238a05f18e97c90",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.6,
+        "timeliness": 0.8579302973572258,
+        "engagement": 0.597463896499418
+      }
+    },
+    {
+      "url": "https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g",
+      "title": "Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree",
+      "source": "devto",
+      "sourceName": "Dev.to",
+      "summary": "This is a sequel to Pip the Robot Who Forgot Everything, a storybook guide to agent memory. You can...",
+      "author": "amananandrai",
+      "publishedAt": "2026-12-29T02:15:00Z",
+      "engagement": 79,
+      "tags": [
+        "ai",
+        "agents",
+        "security",
+        "beginners",
+        "dev"
+      ],
+      "normalizedUrl": "https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g",
+      "titleHash": "9d50acf5f2af213620ec7f0c5037096253efb7a3c61fd3e3b027d153422183fe",
+      "contentHash": "039f15d2c76928713ef0c257edd92695dee9c2cbca726d784d5c63c62f8953da",
+      "score": 58,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.6,
+        "timeliness": 0.4957783654427872,
+        "engagement": 0.6343633289973145
+      }
+    },
+    {
+      "url": "https://github.com/walidboulanouar/freefall",
+      "title": "walidboulanouar/freefall",
+      "source": "github",
+      "sourceName": "GitHub",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "author": "walidboulanouar",
+      "publishedAt": "2026-12-30T17:25:09Z",
+      "engagement": 48327,
+      "tags": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "screen-agent",
+        "skydive-alternative",
+        "swift",
+        "swiftui",
+        "voice-assistant",
+        "voice-control",
+        "windows",
+        "github",
+        "repo"
+      ],
+      "normalizedUrl": "https://github.com/walidboulanouar/freefall",
+      "titleHash": "e4ef422f938928a54502ca09fcaf768dff9883098ecf0cf352eed25a67d163ae",
+      "contentHash": "9464438dcab76603cc40aef3314221a62b0eb549431a584ebeae019a8f63f10f",
+      "score": 93,
+      "breakdown": {
+        "relevance": 1,
+        "authority": 0.95,
+        "timeliness": 0.7228576253970171,
+        "engagement": 1
+      }
+    },
+    {
+      "url": "https://huggingface.co/facebook/stem-fission",
+      "title": "facebook/stem-fission",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "audio-to-audio · 379 likes · 0 downloads",
+      "engagement": 379,
+      "tags": [
+        "model",
+        "audio-to-audio"
+      ],
+      "normalizedUrl": "https://huggingface.co/facebook/stem-fission",
+      "titleHash": "6559b012c95853d3ee82dc7c764b8684c89813f6ed20400c6833e3121e8f3ae1",
+      "contentHash": "92bd174194e2e6bdd74e9e0310c53291706bc59844492340342b28d8d897c877",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.8599278655389367
+      }
+    },
+    {
+      "url": "https://huggingface.co/riverai-org/River-1-Base",
+      "title": "riverai-org/River-1-Base",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "text-generation · 216 likes · 0 downloads",
+      "engagement": 216,
+      "tags": [
+        "model",
+        "text-generation"
+      ],
+      "normalizedUrl": "https://huggingface.co/riverai-org/River-1-Base",
+      "titleHash": "4014c8cca61c92313131550ab0b94c5fa256b4e9b2ac4e54964d93af68a8bf3b",
+      "contentHash": "c3b62bb04d4217155686f0ae3dd6429e7e9c09ff5ee83971721a73e60a7ff611",
+      "score": 65,
+      "breakdown": {
+        "relevance": 0.6,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.7788199112828432
+      }
+    },
+    {
+      "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+      "title": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+      "source": "huggingface",
+      "sourceName": "Hugging Face",
+      "summary": "image-text-to-text · 390 likes · 230707 downloads",
+      "engagement": 390,
+      "tags": [
+        "model",
+        "image-text-to-text"
+      ],
+      "normalizedUrl": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+      "titleHash": "106476bfb727a34c29cd2e563bb820b9ba81c913ca96309b915aa0ad5de65e0f",
+      "contentHash": "06e806a507401f21df47933d4c50bcca5fa02ced7dc815cbb7456dacdc17642b",
+      "score": 60,
+      "breakdown": {
+        "relevance": 0.44999999999999996,
+        "authority": 0.85,
+        "timeliness": 0.4,
+        "engagement": 0.8640589191319555
+      }
+    }
+  ]
+}
